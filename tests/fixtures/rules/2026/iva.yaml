@@ -1,0 +1,48 @@
+# FAKE TEST FIXTURE - invented numbers, not real tax rules
+year: 2026
+area: iva
+params:
+  iva.rates:
+    value:
+      general: 0.21
+      reduced: 0.1
+      super_reduced: 0.04
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 90-91 LIVA (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 90-91 LIVA'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  iva.place_of_supply_b2b_services:
+    value: 'FAKE rule text: B2B services to a business abroad are not subject in Spain'
+    unit: text
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 69.Uno.1 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 69.Uno.1'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  iva.deduction_right_non_subject_exports:
+    value: 'FAKE rule text: input VAT deductible for non-subject B2B services abroad'
+    unit: text
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 94.Uno.2 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 94.Uno.2'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02

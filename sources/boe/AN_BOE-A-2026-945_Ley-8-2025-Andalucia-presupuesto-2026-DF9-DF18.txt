@@ -1,0 +1,29 @@
+# Text extract of BOE-A-2026-945 (Ley 8/2025, de 22 de diciembre, del Presupuesto de la Comunidad Autonoma de Andalucia para 2026: DF 9 (apartados uno y dos: arts. 10 y 11 de la Ley 5/2021) y DF 18 (entrada en vigor y efectos)). Source: https://www.boe.es/buscar/act.php?id=BOE-A-2026-945
+# Plain text of the daily-journal XML (https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-945), tags stripped; only the passages relevant to IRPF and their effects/entry-into-force are kept, verbatim (BOE typography, incl. NBSP / em space).
+
+Disposición final novena. Modificación de la Ley 5/2021, de 20 de octubre, de Tributos Cedidos de la Comunidad Autónoma de Andalucía.
+La Ley 5/2021, de 20 de octubre, de Tributos Cedidos de la Comunidad Autónoma de Andalucía, queda modificada en los siguientes términos:
+Uno. Se modifica el artículo 10, relativo al impuesto sobre la renta de las personas físicas, quedando redactado como sigue:
+«Artículo 10. Deducción autonómica por cantidades invertidas en el alquiler de vivienda habitual.
+1. Tendrán derecho a aplicar en la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas una deducción del 15%, con un límite máximo de 1.200 euros anuales, de las cantidades satisfechas en el período impositivo por alquiler de la que constituya su vivienda habitual, los contribuyentes que a la fecha de devengo del impuesto sean menores de 35 años o mayores de 65 años o que tengan la consideración de víctima de violencia doméstica, víctima del terrorismo o de personas afectadas, siempre que concurran los siguientes requisitos:
+a) Que la suma de las bases imponibles general y del ahorro no sea superior a 25.000 euros en tributación individual o a 30.000 euros en caso de tributación conjunta.
+b) Que el contribuyente identifique al arrendador o arrendadora de la vivienda haciendo constar su número de identificación fiscal (NIF) en la correspondiente autoliquidación.
+2. No obstante, cuando a la fecha del devengo del impuesto el contribuyente tenga la consideración de persona con discapacidad, siempre que concurran los requisitos de los párrafos a) y b) del apartado anterior, la deducción prevista en este artículo será del 15%, con el límite de 1.500 euros anuales, de las cantidades satisfechas en el período impositivo por alquiler de la que constituya su vivienda habitual.
+3. En caso de tributación conjunta, el requisito que origine el derecho a aplicar esta deducción deberá cumplirlo, al menos, uno de los cónyuges o, en su caso, el padre o la madre en el supuesto de familias monoparentales.
+4. Cuando haya más de un contribuyente con derecho a la aplicación de la deducción, la misma se aplicará sobre la base de las cantidades que cada declarante hubiera satisfecho, con los límites máximos de deducción previstos en los apartados 1 y 2, para cada caso.»
+Dos. Se suprime el apartado 4 del artículo 11, relativo al impuesto sobre la renta de las personas físicas, y se renumeran los apartados siguientes, quedando el artículo 11 redactado como sigue:
+«Artículo 11. Deducción por nacimiento, adopción de hijos o acogimiento familiar de menores.
+1. Los contribuyentes tendrán derecho a aplicar en la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas una deducción de 200 euros por cada hijo nacido, adoptado o por cada menor en régimen de acogimiento familiar simple, permanente o preadoptivo, administrativo o judicial, en el periodo impositivo en el que se produzca el nacimiento, la adopción o el acogimiento.
+2. No obstante, el importe de la deducción será de 400 euros si el contribuyente reside en un municipio con problemas de despoblación.
+3. En el caso de partos, adopciones o acogimientos múltiples, la cuantía correspondiente de la deducción se incrementará en 200 euros por cada hijo o, en su caso, por cada menor.
+4. Cuando sean dos los contribuyentes que tengan derecho a la aplicación de la deducción, su importe se distribuirá por partes iguales.
+5. Esta deducción es incompatible con la aplicación de la deducción autonómica por adopción de hijos en el ámbito internacional regulada en el artículo 12 y con la aplicación de la deducción para familia numerosa del artículo 14.
+6. En caso de acogimiento familiar, únicamente podrá aplicar la deducción el contribuyente que no haya recibido ayudas de la Administración de la Comunidad Autónoma de Andalucía vinculadas con el acogimiento. Asimismo, será necesario que el menor conviva con el contribuyente al menos 90 días durante el período impositivo en el que se produzca el acogimiento.
+No dará lugar a esta deducción el supuesto de acogimiento familiar preadoptivo cuando se haya producido la adopción del menor durante el periodo impositivo, sin perjuicio de la aplicación, en su caso, de la deducción por adopción.»
+
+[...]
+Disposición final decimoctava. Entrada en vigor.
+La presente ley entrará en vigor el 1 de enero de 2026, excepto lo siguiente:
+a)
+La disposición final sexta, por la que se modifica el artículo 67 y el apartado 11 de la disposición adicional decimoctava de la Ley 9/2010, de 30 de julio, de Aguas de Andalucía, que entrará en vigor el mismo día de su publicación en el «Boletín Oficial de la Junta de Andalucía».
+b) Los apartados uno, dos, tres, cuatro y cinco de la disposición final novena, relativos al impuesto sobre la renta de las personas físicas, que entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial de la Junta de Andalucía» y que surtirán efectos desde el día 1 de enero de 2025.

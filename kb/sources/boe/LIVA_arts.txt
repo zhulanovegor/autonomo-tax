@@ -1,0 +1,159 @@
+source: BOE consolidated BOE-A-1992-28740, fetched 2026-12-02 via BOE open-data API
+
+## a69 (vigencia 20150101)
+Artículo 69. Lugar de realización de las prestaciones de servicios. Reglas generales.
+Uno. Las prestaciones de servicios se entenderán realizadas en el territorio de aplicación del Impuesto, sin perjuicio de lo dispuesto en el apartado siguiente de este artículo y en los artículos 70 y 72 de esta Ley, en los siguientes casos:
+1.º Cuando el destinatario sea un empresario o profesional que actúe como tal y radique en el citado territorio la sede de su actividad económica, o tenga en el mismo un establecimiento permanente o, en su defecto, el lugar de su domicilio o residencia habitual, siempre que se trate de servicios que tengan por destinatarios a dicha sede, establecimiento permanente, domicilio o residencia habitual, con independencia de dónde se encuentre establecido el prestador de los servicios y del lugar desde el que los preste.
+2.º Cuando el destinatario no sea un empresario o profesional actuando como tal, siempre que los servicios se presten por un empresario o profesional y la sede de su actividad económica o establecimiento permanente desde el que los preste o, en su defecto, el lugar de su domicilio o residencia habitual, se encuentre en el territorio de aplicación del Impuesto.
+Dos. Por excepción de lo dispuesto en el número 2.º del apartado Uno del presente artículo, no se entenderán realizados en el territorio de aplicación del Impuesto los servicios que se enumeran a continuación cuando el destinatario de los mismos no sea un empresario o profesional actuando como tal y esté establecido o tenga su domicilio o residencia habitual fuera de la Comunidad, salvo en el caso de que dicho destinatario esté establecido o tenga su domicilio o residencia habitual en las Islas Canarias, Ceuta o Melilla:
+a) Las cesiones y concesiones de derechos de autor, patentes, licencias, marcas de fábrica o comerciales y los demás derechos de propiedad intelectual o industrial, así como cualesquiera otros derechos similares.
+b) La cesión o concesión de fondos de comercio, de exclusivas de compra o venta o del derecho a ejercer una actividad profesional.
+c) Los de publicidad.
+d) Los de asesoramiento, auditoría, ingeniería, gabinete de estudios, abogacía, consultores, expertos contables o fiscales y otros similares, con excepción de los comprendidos en el número 1.º del apartado Uno del artículo 70 de esta Ley.
+e) Los de tratamiento de datos y el suministro de informaciones, incluidos los procedimientos y experiencias de carácter comercial.
+f) Los de traducción, corrección o composición de textos, así como los prestados por intérpretes.
+g) Los de seguro, reaseguro y capitalización, así como los servicios financieros, citados respectivamente por el artículo 20, apartado Uno, números 16.º y 18.º, de esta Ley, incluidos los que no estén exentos, con excepción del alquiler de cajas de seguridad.
+h) Los de cesión de personal.
+i) El doblaje de películas.
+j) Los arrendamientos de bienes muebles corporales, con excepción de los que tengan por objeto cualquier medio de transporte y los contenedores.
+k) La provisión de acceso a las redes de gas natural situadas en el territorio de la Comunidad o a cualquier red conectada a dichas redes, a la red de electricidad, de calefacción o de refrigeración, y el transporte o distribución a través de dichas redes, así como la prestación de otros servicios directamente relacionados con cualesquiera de los servicios comprendidos en esta letra.
+l) Las obligaciones de no prestar, total o parcialmente, cualquiera de los servicios enunciados en este apartado.
+Tres. A efectos de esta Ley, se entenderá por:
+1.º Sede de la actividad económica: lugar en el que los empresarios o profesionales centralicen la gestión y el ejercicio habitual de su actividad empresarial o profesional.
+2.º Establecimiento permanente: cualquier lugar fijo de negocios donde los empresarios o profesionales realicen actividades empresariales o profesionales.
+En particular, tendrán esta consideración:
+a) La sede de dirección, sucursales, oficinas, fábricas, talleres, instalaciones, tiendas y, en general, las agencias o representaciones autorizadas para contratar en nombre y por cuenta del sujeto pasivo.
+b) Las minas, canteras o escoriales, pozos de petróleo o de gas u otros lugares de extracción de productos naturales.
+c) Las obras de construcción, instalación o montaje cuya duración exceda de doce meses.
+d) Las explotaciones agrarias, forestales o pecuarias.
+e) Las instalaciones explotadas con carácter de permanencia por un empresario o profesional para el almacenamiento y posterior entrega de sus mercancías.
+f) Los centros de compras de bienes o de adquisición de servicios.
+g) Los bienes inmuebles explotados en arrendamiento o por cualquier título.
+3.º Servicios de telecomunicación: aquellos servicios que tengan por objeto la transmisión, emisión y recepción de señales, textos, imágenes y sonidos o información de cualquier naturaleza, por hilo, radio, medios ópticos u otros medios electromagnéticos, incluyendo la cesión o concesión de un derecho al uso de medios para tal transmisión, emisión o recepción e, igualmente, la provisión de acceso a redes informáticas.
+4.º Servicios prestados por vía electrónica: aquellos servicios que consistan en la transmisión enviada inicialmente y recibida en destino por medio de equipos de procesamiento, incluida la compresión numérica y el almacenamiento de datos, y enteramente transmitida, transportada y recibida por cable, radio, sistema óptico u otros medios electrónicos y, entre otros, los siguientes:
+a) El suministro y alojamiento de sitios informáticos.
+b) El mantenimiento a distancia de programas y de equipos.
+c) El suministro de programas y su actualización.
+d) El suministro de imágenes, texto, información y la puesta a disposición de bases de datos.
+e) El suministro de música, películas, juegos, incluidos los de azar o de dinero, y de emisiones y manifestaciones políticas, culturales, artísticas, deportivas, científicas o de ocio.
+f) El suministro de enseñanza a distancia.
+A estos efectos, el hecho de que el prestador de un servicio y su destinatario se comuniquen por correo electrónico no implicará, por sí mismo, que el servicio tenga la consideración de servicio prestado por vía electrónica.
+5.º Servicios de radiodifusión y televisión: aquellos servicios consistentes en el suministro de contenidos de audio y audiovisuales, tales como los programas de radio o de televisión suministrados al público a través de las redes de comunicaciones por un prestador de servicios de comunicación, que actúe bajo su propia responsabilidad editorial, para ser escuchados o vistos simultáneamente siguiendo un horario de programación.
+Se modifica el apartado 2 y se añade el 3.5º por el art. 1.12 y 13 de la Ley 28/2014, de 27 de noviembre. Ref. BOE-A-2014-12329.
+Se modifica el apartado 2 k) por el art 79.8 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
+Se modifica por el art. 1.6 de la Ley 2/2010, de 1 de marzo. Ref. BOE-A-2010-3366.
+Esta modificación surte efectos desde el 1 de enero de 2010, según establece la disposición final 4.
+
+## a84 (vigencia 20230101)
+Artículo 84. Sujetos pasivos.
+Uno. Serán sujetos pasivos del Impuesto:
+1.º Las personas físicas o jurídicas que tengan la condición de empresarios o profesionales y realicen las entregas de bienes o presten los servicios sujetos al Impuesto, salvo lo dispuesto en los números siguientes.
+2.º Los empresarios o profesionales para quienes se realicen las operaciones sujetas al Impuesto en los supuestos que se indican a continuación:
+a) Cuando las mismas se efectúen por personas o entidades no establecidas en el territorio de aplicación del Impuesto.
+No obstante, lo dispuesto en esta letra no se aplicará en los siguientes casos:
+a’) Cuando se trate de prestaciones de servicios en las que el destinatario tampoco esté establecido en el territorio de aplicación del Impuesto, salvo cuando se trate de prestaciones de servicios comprendidas en el número 1.º del apartado uno del artículo 69 de esta Ley.
+b’) Cuando se trate de las entregas de bienes a que se refiere el artículo 68, apartados tres y cinco de esta Ley.
+c’) Cuando se trate de entregas de bienes que estén exentas del Impuesto por aplicación de lo previsto en los artículos 20 bis, 21, números 1.º, 2.º y 7.º, o 25 de esta Ley, así como de entregas de bienes referidas en este último artículo que estén sujetas y no exentas del Impuesto.
+d’) Cuando se trate de prestaciones de servicios de arrendamientos de bienes inmuebles que estén sujetas y no exentas del Impuesto.
+e’) Cuando se trate de prestaciones de servicios de intermediación en el arrendamiento de bienes inmuebles.
+b) Cuando se trate de entregas de oro sin elaborar o de productos semielaborados de oro, de ley igual o superior a 325 milésimas.
+c) Cuando se trate de:
+– Entregas de desechos nuevos de la industria, desperdicios y desechos de fundición, residuos y demás materiales de recuperación constituidos por metales férricos y no férricos, sus aleaciones, escorias, cenizas y residuos de la industria que contengan metales o sus aleaciones.
+– Las operaciones de selección, corte, fragmentación y prensado que se efectúen sobre los productos citados en el guion anterior.
+– Entregas de desechos, desperdicios o recortes de plástico.
+– Entregas de desperdicios o desechos de papel, cartón o vidrio.
+– Entregas de desperdicios o artículos inservibles de trapos, cordeles, cuerdas o cordajes.
+– Entregas de productos semielaborados resultantes de la transformación, elaboración o fundición de los metales no férricos referidos en el primer guion, con excepción de los compuestos por níquel. En particular, se considerarán productos semielaborados los lingotes, bloques, placas, barras, grano, granalla y alambrón.
+En todo caso, se considerarán comprendidas en los párrafos anteriores las entregas de los materiales definidos en el anexo de esta ley.
+d) Cuando se trate de prestaciones de servicios que tengan por objeto derechos de emisión, reducciones certificadas de emisiones y unidades de reducción de emisiones de gases de efecto invernadero a que se refieren la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero y el Real Decreto 1031/2007, de 20 de julio, por el que se desarrolla el marco de participación en los mecanismos de flexibilidad del Protocolo de Kioto.
+e) Cuando se trate de las siguientes entregas de bienes inmuebles:
+– Las entregas efectuadas como consecuencia de un proceso concursal.
+– Las entregas exentas a que se refieren los apartados 20.º y 22.º del artículo 20.Uno en las que el sujeto pasivo hubiera renunciado a la exención.
+– Las entregas efectuadas en ejecución de la garantía constituida sobre los bienes inmuebles, entendiéndose, asimismo, que se ejecuta la garantía cuando se transmite el inmueble a cambio de la extinción total o parcial de la deuda garantizada o de la obligación de extinguir la referida deuda por el adquirente.
+f) Cuando se trate de ejecuciones de obra, con o sin aportación de materiales, así como las cesiones de personal para su realización, consecuencia de contratos directamente formalizados entre el promotor y el contratista que tengan por objeto la urbanización de terrenos o la construcción o rehabilitación de edificaciones.
+Lo establecido en el párrafo anterior será también de aplicación cuando los destinatarios de las operaciones sean a su vez el contratista principal u otros subcontratistas en las condiciones señaladas.
+g) Cuando se trate de entregas de los siguientes productos definidos en el apartado décimo del anexo de esta Ley:
+– Plata, platino y paladio, en bruto, en polvo o semilabrado; se asimilarán a los mismos las entregas que tengan por objeto dichos metales resultantes de la realización de actividades de transformación por el empresario o profesional adquirente. En todo caso ha de tratarse de productos que no estén incluidos en el ámbito de aplicación del régimen especial aplicable a los bienes usados, objetos de arte, antigüedades y objetos de colección.
+– Teléfonos móviles.
+– Consolas de videojuegos, ordenadores portátiles y tabletas digitales.
+Lo previsto en estos dos últimos guiones solo se aplicará cuando el destinatario sea:
+a') Un empresario o profesional revendedor de estos bienes, cualquiera que sea el importe de la entrega.
+b') Un empresario o profesional distinto de los referidos en la letra anterior, cuando el importe total de las entregas de dichos bienes efectuadas al mismo, documentadas en la misma factura, exceda de 10.000 euros, excluido el Impuesto sobre el Valor Añadido.
+A efectos del cálculo del límite mencionado, se atenderá al importe total de las entregas realizadas cuando, documentadas en más de una factura, resulte acreditado que se trate de una única operación y que se ha producido el desglose artificial de la misma a los únicos efectos de evitar la aplicación de esta norma.
+La acreditación de la condición del empresario o profesional a que se refieren las dos letras anteriores deberá realizarse con carácter previo o simultáneo a la adquisición, en las condiciones que se determinen reglamentariamente.
+Las entregas de dichos bienes, en los casos en que sean sujetos pasivos del Impuesto sus destinatarios conforme a lo establecido en este número 2.°, deberán documentarse en una factura mediante serie especial.
+3.º Las personas jurídicas que no actúen como empresarios o profesionales pero sean destinatarias de las operaciones sujetas al Impuesto que se indican a continuación realizadas por empresarios o profesionales no establecidos en el territorio de aplicación del mismo:
+a) Las entregas subsiguientes a las adquisiciones intracomunitarias a que se refiere el artículo 26, apartado Tres, de esta Ley, cuando hayan comunicado al empresario o profesional que las realiza el número de identificación que, a efectos del Impuesto sobre el Valor Añadido, tengan asignado por la Administración española.
+b) Las prestaciones de servicios a que se refieren los artículos 69 y 70 de esta Ley.
+4.° Sin perjuicio de lo dispuesto en los números anteriores, los empresarios o profesionales, así como las personas jurídicas que no actúen como empresarios o profesionales, que sean destinatarios de entregas de gas y electricidad o las entregas de calor o de frío a través de las redes de calefacción o de refrigeración que se entiendan realizadas en el territorio de aplicación del impuesto conforme a lo dispuesto en el artículo 68.Seis de esta Ley, siempre que la entrega la efectúe un empresario o profesional no establecido en el citado territorio y le hayan comunicado el número de identificación que a efectos del impuesto sobre el valor añadido tengan asignado por la Administración española.
+Dos. A los efectos de lo dispuesto en este artículo, se considerarán establecidos en el territorio de aplicación del Impuesto los sujetos pasivos que tengan en el mismo la sede de su actividad económica, su domicilio fiscal o un establecimiento permanente que intervenga en la realización de las entregas de bienes y prestaciones de servicios sujetas al Impuesto.
+Se entenderá que dicho establecimiento permanente interviene en la realización de entregas de bienes o prestaciones de servicios cuando ordene sus factores de producción materiales y humanos o uno de ellos con la finalidad de realizar cada una de ellas.
+Tres. Tienen la consideración de sujetos pasivos las herencias yacentes, comunidades de bienes y demás entidades que, careciendo de personalidad jurídica, constituyan una unidad económica o un patrimonio separado susceptible de imposición, cuando realicen operaciones sujetas al Impuesto.
+Se modifica el apartado uno.2º por el art. 75.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#a7-7
+Se modifica el número 4º del apartado uno, con efectos de 1 de julio de 2021, por el art. 10.13 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#ad
+Se modifica la letra c´) del apartado 1.2º por el art. 214.8 del Real Decreto-ley 3/2020, de 4 de febrero. Ref. BOE-A-2020-1651#a2-26
+Esta modificación entra en vigor el 1 de marzo de 2020, según establece la disposición final 16.3 del citado Real Decreto-ley.
+Se añade la letra g) al apartado 1.2º por el art. 1.19 de la Ley 28/2014, de 27 de noviembre. Ref. BOE-A-2014-12329.
+Esta modificación es aplicable a partir del 1 de abril de 2015 según establece la disposición final 5.b).
+Se modifica el apartado 1.2.e) y se añade la letra f) por el art. 5.4 de la Ley 7/2012, de 29 de octubre. Ref. BOE-A-2012-13416.
+Se modifica el apartado 1.4º por el art. 69 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
+Se añade el apartado 1.2º.e) por la nueva disposición final 11 bis de la Ley 22/2003, de 9 de julio, en la redacción dada por el art. único.118 de la Ley 38/2011, de 10 de octubre. Ref. BOE-A-2011-15938.
+Se modifica por el art. 1.10 de la Ley 2/2010, de 1 de marzo. Ref. BOE-A-2010-3366.
+Esta modificación surte efecto desde el 1 de enero de 2010 según establece la disposición final 4.
+Se añade la letra d) al apartado 1.2º por la disposición final 3.2 de la Ley 11/2009, de 26 de octubre. Ref. BOE-A-2009-17000.
+Se añade el apartado 1.4º, con efectos desde el 1 de enero de 2005, por el art. 1º.6 de la Ley 22/2005, de 18 de noviembre. Ref. BOE-A-2005-19003.
+Se añade el párrafo c) al apartado 1.2º por el art. 7.3.2 de la Ley 62/2003, de 30 de diciembre. Ref. BOE-A-2003-23936.
+Se modifica por el art. 5.5 de la ley 24/2001, de 27 de diciembre. Ref. BOE-A-2001-24965.
+Se modifica el apartado 2º b) por el art. 6.5 de la Ley 55/1999, de 29 de diciembre. Ref. BOE-A-1999-24786.
+Se modifica el apartado 1.2º.a) por el art. 28.12 del Real Decreto-Ley 12/1995, de 28 de diciembre. Ref. BOE-A-1995-27964
+Se modifica por el art. 6 de la Ley 22/1993, de 29 de diciembre. Ref. BOE-A-1993-31153
+Se añade el apartado 1.3º por el art. 1.5 del Real Decreto-Ley 7/1993, de 21 de mayo. Ref. BOE-A-1993-13663
+
+## a94 (vigencia 20210701)
+Artículo 94. Operaciones cuya realización origina el derecho a la deducción.
+Uno. Los sujetos pasivos a que se refiere el apartado uno del artículo anterior podrán deducir las cuotas del Impuesto sobre el Valor Añadido comprendidas en el artículo 92 en la medida en que los bienes o servicios, cuya adquisición o importación determinen el derecho a la deducción, se utilicen por el sujeto pasivo en la realización de las siguientes operaciones:
+1.º Las efectuadas en el ámbito espacial de aplicación del impuesto que se indican a continuación:
+a) Las entregas de bienes y prestaciones de servicios sujetas y no exentas del Impuesto sobre el Valor Añadido.
+b) Las prestaciones de servicios cuyo valor esté incluido en la base imponible de las importaciones de bienes, de acuerdo con lo establecido en el artículo 83 de esta Ley.
+c) Las operaciones exentas en virtud de lo dispuesto en los artículos 20 bis, 21, 22, 23, 24 y 25 de esta Ley, así como las demás exportaciones definitivas de bienes fuera de la Comunidad que no se destinen a la realización de las operaciones a que se refiere el número 2.º de este apartado.
+Téngase en cuenta que esta actualización de la letra c) del apartado uno.1º, establecida por el art. 10.14 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#ad, entra en vigor el 1 de julio de 2021, según determina su disposición final octava.
+Redacción anterior:
+"c) Las operaciones exentas en virtud de lo dispuesto en los artículos 21, 22, 23, 24 y 25 de esta Ley, así como las demás exportaciones definitivas de bienes fuera de la Comunidad que no se destinen a la realización de las operaciones a que se refiere el número 2.º de este apartado."
+d) Los servicios prestados por agencias de viajes que estén exentos del impuesto en virtud de lo establecido en el artículo 143 de esta Ley.
+2.º Las operaciones realizadas fuera del territorio de aplicación del impuesto que originarían el derecho a la deducción si se hubieran efectuado en el interior del mismo.
+3.º Las operaciones de seguro, reaseguro, capitalización y servicios relativos a las mismas, así como las bancarias o financieras, que estarían exentas si se hubiesen realizado en el territorio de aplicación del impuesto, en virtud de lo dispuesto en el artículo 20, apartado uno, números 16.º y 18.º de esta Ley, siempre que el destinatario de tales prestaciones esté establecido fuera de la Comunidad o que las citadas operaciones estén directamente relacionadas con exportaciones fuera de la Comunidad y se efectúen a partir del momento en que los bienes se expidan con tal destino, cualquiera que sea el momento en que dichas operaciones se hubiesen concertado.
+A efectos de lo dispuesto en el párrafo anterior, las personas o entidades que no tengan la condición de empresarios o profesionales se considerarán no establecidas en la Comunidad cuando no esté situado en dicho territorio ningún lugar de residencia habitual o secundaria, ni el centro de sus intereses económicos, ni presten con habitualidad en el mencionado territorio servicios en régimen de dependencia derivados de relaciones laborales o administrativas.
+Dos. Los sujetos pasivos comprendidos en el apartado dos del artículo anterior únicamente podrán deducir el impuesto soportado o satisfecho por la adquisición de los medios de transporte que sean objeto de la entrega a que se refiere el artículo 25, apartado dos, de esta Ley, hasta la cuantía de la cuota del impuesto que procedería repercutir si la entrega no estuviese exenta.
+Tres. En ningún caso procederá la deducción de las cuotas en cuantía superior a la que legalmente corresponda ni antes de que se hubiesen devengado con arreglo a derecho.
+Se modifica la letra c) del apartado uno.1º, con efectos de 1 de julio de 2021, por el art. 10.14 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#ad
+
+## a95 (vigencia 19980101)
+Artículo 95. Limitaciones del derecho a deducir.
+Uno. Los empresarios o profesionales no podrán deducir las cuotas soportadas o satisfechas por las adquisiciones o importaciones de bienes o servicios que no se afecten, directa y exclusivamente, a su actividad empresarial o profesional.
+Dos. No se entenderán afectos directa y exclusivamente a la actividad empresarial o profesional, entre otros:
+1.º Los bienes que se destinen habitualmente a dicha actividad y a otras de naturaleza no empresarial ni profesional por períodos de tiempo alternativos.
+2.º Los bienes o servicios que se utilicen simultáneamente para actividades empresariales o profesionales y para necesidades privadas.
+3.º Los bienes o derechos que no figuren en la contabilidad o registros oficiales de la actividad empresarial o profesional del sujeto pasivo.
+4.º Los bienes y derechos adquiridos por el sujeto pasivo que no se integren en su patrimonio empresarial o profesional.
+5.º Los bienes destinados a ser utilizados en la satisfacción de necesidades personales o particulares de los empresarios o profesionales, de sus familiares o del personal dependiente de los mismos, con excepción de los destinados al alojamiento gratuito en los locales o instalaciones de la empresa del personal encargado de la vigilancia y seguridad de los mismos, y a los servicios económicos y socio-culturales del personal al servicio de la actividad.
+Tres. No obstante lo dispuesto en los apartados anteriores, las cuotas soportadas por la adquisición, importación, arrendamiento o cesión de uso por otro título de los bienes de inversión que se empleen en todo o en parte en el desarrollo de la actividad empresarial o profesional podrán deducirse de acuerdo con las siguientes reglas:
+1.ª Cuando se trate de bienes de inversión distintos de los comprendidos en la regla siguiente, en la medida en que dichos bienes vayan a utilizarse previsiblemente, de acuerdo con criterios fundados, en el desarrollo de la actividad empresarial o profesional.
+2.ª Cuando se trate de vehículos automóviles de turismo y sus remolques, ciclomotores y motocicletas, se presumirán afectados al desarrollo de la actividad empresarial o profesional en la proporción del 50 por 100.
+A estos efectos, se considerarán automóviles de turismo, remolques, ciclomotores y motocicletas los definidos como tales en el anexo del Real Decreto Legislativo 339/1990, de 2 de marzo, por el que se aprueba el texto articulado de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial, así como los definidos como vehículos mixtos en dicho anexo y, en todo caso, los denominados vehículos todo terreno o tipo "jeep''.
+No obstante lo dispuesto en esta regla 2.ª, los vehículos que se relacionan a continuación se presumirán afectados al desarrollo de la actividad empresarial o profesional en la proporción del 100 por 100:
+a) Los vehículos mixtos utilizados en el transporte de mercancías.
+b) Los utilizados en la prestación de servicios de transporte de viajeros mediante contraprestación.
+c) Los utilizados en la prestación de servicios de enseñanza de conductores o pilotos mediante contraprestación.
+d) Los utilizados por sus fabricantes en la realización de pruebas, ensayos, demostraciones o en la promoción de ventas.
+e) Los utilizados en los desplazamientos profesionales de los representantes o agentes comerciales.
+f) Los utilizados en servicios de vigilancia.
+3.ª Las deducciones a que se refieren las reglas anteriores deberán regularizarse cuando se acredite que el grado efectivo de utilización de los bienes en el desarrollo de la actividad empresarial o profesional es diferente del que se haya aplicado inicialmente.
+La mencionada regularización se ajustará al procedimiento establecido en el capítulo I del título VIII de esta Ley para la deducción y regularización de las cuotas soportadas por la adquisición de los bienes de inversión, sustituyendo el porcentaje de operaciones que originan derecho a la deducción respecto del total por el porcentaje que represente el grado de utilización en el desarrollo de la actividad empresarial o profesional.
+4.ª El grado de utilización en el desarrollo de la actividad empresarial o profesional deberá acreditarse por el sujeto pasivo por cualquier medio de prueba admitido en derecho. No será medio de prueba suficiente la declaración-liquidación presentada por el sujeto pasivo ni la contabilización o inclusión de los correspondientes bienes de inversión en los registros oficiales de la actividad empresarial o profesional.
+5.ª A efectos de lo dispuesto en este apartado, no se entenderán afectos en ninguna proporción a una actividad empresarial o profesional los bienes que se encuentren en los supuestos previstos en los números 3.º y 4.º del apartado dos de este artículo.
+Cuatro. Lo dispuesto en el apartado anterior será también de aplicación a las cuotas soportadas o satisfechas por la adquisición o importación de los siguientes bienes y servicios directamente relacionados con los bienes a que se refiere dicho apartado:
+1.º Accesorios y piezas de recambio para los mencionados bienes.
+2.º Combustibles, carburantes, lubrificantes y productos energéticos necesarios para su funcionamiento.
+3.º Servicios de aparcamiento y utilización de vías de peaje.
+4.º Rehabilitación, renovación y reparación de los mismos.
+Se modifican los apartado 3 y 4 por el art. 6.12 de la Ley 66/1997, de 30 de diciembre. Ref. BOE-A-1997-28053

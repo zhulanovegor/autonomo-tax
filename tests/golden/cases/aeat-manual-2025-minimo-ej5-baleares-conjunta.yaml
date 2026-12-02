@@ -1,0 +1,23 @@
+id: aeat-manual-2025-minimo-ej5-baleares-conjunta
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 5 (Illes Balears): conjunta", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-5.html", locator: "Solución 3"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "illes_balears"
+  tributacion: "conjunta_matrimonio"
+  contribuyentes: 
+    - edad: 66
+      discapacidad_pct: 33
+    - edad: 56
+  hijos: 
+    - edad: 24
+    - edad: 22
+    - edad: 21
+expected:
+  minimo_personal_familiar_estatal: 18800
+  minimo_personal_familiar_autonomico: 20440
+  reduccion_base_tributacion_conjunta: 3400
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 18.800 (estatal) | 20.440 (autonómico). ... puede reducirse la base imponible en 3.400 euros anuales"
+notes: "Hijo mayor de 26 años no da derecho. Autonómico: 7.370 + 9.770 + 3.300 = 20.440."
+skip_reason: null

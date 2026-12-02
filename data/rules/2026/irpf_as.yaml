@@ -1,0 +1,492 @@
+# Generated 2026-12-02 by rules-agent-regional from the saved BOE snapshots in sources/boe/ (AS_*.txt and BOE-A-2006-20764).
+# Every quote was machine-checked as an exact substring of source.file (whitespace-normalised, version in force at 31 Dec of the year).
+# Region: Principado de Asturias (as). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2026
+area: irpf_as
+params:
+  irpf.as.general_scale:
+    value:
+    - up_to: 12450
+      rate: 0.09
+    - up_to: 17707.2
+      rate: 0.12
+    - up_to: 33007.2
+      rate: 0.14
+    - up_to: 53407.2
+      rate: 0.192
+    - up_to: 70000
+      rate: 0.215
+    - up_to: 90000
+      rate: 0.225
+    - up_to: 175000
+      rate: 0.25
+    - up_to: null
+      rate: 0.26
+    unit: brackets
+    source:
+      boe_id: BOE-A-2015-945
+      article: art. 2 (redacción art. único.1 Ley 3/2025 de Asturias)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a2
+      file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+      block: a2
+      version: '2025-12-03'
+      quote: |-
+        – | 0,00 | 12 450,00 | 9,00
+        12 450,00 | 1 120,50 | 5 257,20 | 12,00
+        17 707,20 | 1 751,36 | 15 300,00 | 14,00
+        33 007,20 | 3 893,36 | 20 400,00 | 19,20
+        53 407,20 | 7 810,16 | 16 592,80 | 21,50
+        70 000,00 | 11 377,62 | 20 000,00 | 22,50
+        90 000,00 | 15 877,62 | 85 000,00 | 25,00
+        175 000,00 | 37 127,62 | En adelante | 26,00
+    also_sources:
+    - boe_id: BOE-A-2025-25707
+      article: Ley 3/2025 de Asturias, disposición final única (entrada en vigor)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-25707
+      file: sources/boe/AS_BOE-A-2025-25707_Ley-3-2025-Asturias-IRPF-escala-minimos-efectos.txt
+      quote: 'La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».'
+    - boe_id: BOE-A-2006-20764
+      article: art. 12.2 LIRPF (devengo el 31 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a12
+      file: sources/boe/AS_BOE-A-2006-20764_LIRPF-art12-devengo.txt
+      block: a12
+      version: '2007-01-01'
+      quote: 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    needs_human_review: true
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: also_sources now DF unica Ley 3/2025 (or DF tercera Ley 5/2025) + LIRPF art.12.2, all verbatim in fresh text; no retroactive block (correct, there is no effects clause); needs_human_review kept: legal basis is in force at devengo 31-12-2025. Values unchanged and correct."}
+    derived_fields:
+    - up_to
+    note: 'Ley 3/2025 del Principado (publicada en el BOPA el 2-12-2025, en vigor el 3-12-2025; BOE 16-12-2025) rebaja el primer tramo (10 % -> 9 %), sube el cuarto (18,5 % -> 19,2 %) y el último (25,5 % -> 26 %). Se aplica al ejercicio 2025 por estar en vigor en el devengo (31-12-2025). Antes: escala de 2015 (10 / 12 / 14 / 18,5 / 21,5 / 22,5 / 25 / 25,5). El BOE imprime los miles con espacio ("12 450,00"), que el parser numérico del verificador no lee: los up_to se declaran en derived_fields y se contrastaron aparte contra el quote. Sin cláusula expresa de retroactividad (no hay `retroactive`): se aplica porque la ley estaba en vigor en el devengo (31-12, art. 12.2 LIRPF); base jurídica más débil que una cláusula de efectos, revisión humana pendiente.'
+  irpf.as.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "LIRPF art.76 v2024-12-22 fresh (BOE API); cuotas 0/570/5.190/22.440/35.940 recomputed exact; bounds/rates match; same text in force 2025-2027"}
+    note: 'Autonomic savings scale is fixed by state law for all common-regime regions (no regional savings scale exists: art. 76 LIRPF applies to every common-regime community). State (art. 66) + autonomic (art. 76) = 19/21/23/27/30%.'
+  irpf.as.min_taxpayer:
+    value:
+      base: 6105
+      over_65: 1265
+      over_75: 1540
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2015-945
+      article: art. 2 bis.1-2 (Ley 3/2025 de Asturias)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a2-2
+      file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+      block: a2-2
+      version: '2025-12-03'
+      quote: 1. El mínimo del contribuyente será, con carácter general, de 6.105 euros anuales.
+      quote_more:
+      - 2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.265 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.540 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2025-25707
+      article: Ley 3/2025 de Asturias, disposición final única (entrada en vigor)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-25707
+      file: sources/boe/AS_BOE-A-2025-25707_Ley-3-2025-Asturias-IRPF-escala-minimos-efectos.txt
+      quote: 'La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».'
+    - boe_id: BOE-A-2006-20764
+      article: art. 12.2 LIRPF (devengo el 31 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a12
+      file: sources/boe/AS_BOE-A-2006-20764_LIRPF-art12-devengo.txt
+      block: a12
+      version: '2007-01-01'
+      quote: 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    needs_human_review: true
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: also_sources now DF unica Ley 3/2025 (or DF tercera Ley 5/2025) + LIRPF art.12.2, all verbatim in fresh text; no retroactive block (correct, there is no effects clause); needs_human_review kept: legal basis is in force at devengo 31-12-2025. Values unchanged and correct."}
+    note: 'Mínimos propios de Asturias (+10 % sobre los estatales, máximo permitido) introducidos por Ley 3/2025 (en vigor 3-12-2025, aplicable al ejercicio 2025 por estar en vigor en el devengo). over_65/over_75 y asistencia = incrementos ADICIONALES. Sin mínimos propios antes de esta ley (año 2025 anterior: importes estatales). Sin cláusula expresa de retroactividad (no hay `retroactive`): se aplica porque la ley estaba en vigor en el devengo (31-12, art. 12.2 LIRPF); base jurídica más débil que una cláusula de efectos, revisión humana pendiente.'
+  irpf.as.min_descendants:
+    value:
+      first: 2640
+      second: 2970
+      third: 4400
+      fourth_plus: 4950
+      under_3_extra: 3080
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2015-945
+      article: art. 2 ter (Ley 3/2025 de Asturias)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a2-3
+      file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+      block: a2-3
+      version: '2025-12-03'
+      quote: |-
+        2.640 euros anuales por el primero.
+        2.970 euros anuales por el segundo.
+        4.400 euros anuales por el tercero.
+        4.950 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - 2. Cuando el descendiente sea menor de 3 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 3.080 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2025-25707
+      article: Ley 3/2025 de Asturias, disposición final única (entrada en vigor)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-25707
+      file: sources/boe/AS_BOE-A-2025-25707_Ley-3-2025-Asturias-IRPF-escala-minimos-efectos.txt
+      quote: 'La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».'
+    - boe_id: BOE-A-2006-20764
+      article: art. 12.2 LIRPF (devengo el 31 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a12
+      file: sources/boe/AS_BOE-A-2006-20764_LIRPF-art12-devengo.txt
+      block: a12
+      version: '2007-01-01'
+      quote: 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    needs_human_review: true
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: also_sources now DF unica Ley 3/2025 (or DF tercera Ley 5/2025) + LIRPF art.12.2, all verbatim in fresh text; no retroactive block (correct, there is no effects clause); needs_human_review kept: legal basis is in force at devengo 31-12-2025. Values unchanged and correct."}
+    note: 'Mínimos propios de Asturias (+10 % sobre los estatales, máximo permitido) introducidos por Ley 3/2025 (en vigor 3-12-2025, aplicable al ejercicio 2025 por estar en vigor en el devengo). over_65/over_75 y asistencia = incrementos ADICIONALES. Sin mínimos propios antes de esta ley (año 2025 anterior: importes estatales). Sin cláusula expresa de retroactividad (no hay `retroactive`): se aplica porque la ley estaba en vigor en el devengo (31-12, art. 12.2 LIRPF); base jurídica más débil que una cláusula de efectos, revisión humana pendiente.'
+  irpf.as.min_ascendants:
+    value:
+      over_65: 1265
+      over_75: 1540
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2015-945
+      article: art. 2 quater (Ley 3/2025 de Asturias)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a2-4
+      file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+      block: a2-4
+      version: '2025-12-03'
+      quote: 1. El mínimo por ascendientes será de 1.265 euros anuales, por cada uno de ellos mayor de 65 años
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.540 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2025-25707
+      article: Ley 3/2025 de Asturias, disposición final única (entrada en vigor)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-25707
+      file: sources/boe/AS_BOE-A-2025-25707_Ley-3-2025-Asturias-IRPF-escala-minimos-efectos.txt
+      quote: 'La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».'
+    - boe_id: BOE-A-2006-20764
+      article: art. 12.2 LIRPF (devengo el 31 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a12
+      file: sources/boe/AS_BOE-A-2006-20764_LIRPF-art12-devengo.txt
+      block: a12
+      version: '2007-01-01'
+      quote: 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    needs_human_review: true
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: also_sources now DF unica Ley 3/2025 (or DF tercera Ley 5/2025) + LIRPF art.12.2, all verbatim in fresh text; no retroactive block (correct, there is no effects clause); needs_human_review kept: legal basis is in force at devengo 31-12-2025. Values unchanged and correct."}
+    note: 'Mínimos propios de Asturias (+10 % sobre los estatales, máximo permitido) introducidos por Ley 3/2025 (en vigor 3-12-2025, aplicable al ejercicio 2025 por estar en vigor en el devengo). over_65/over_75 y asistencia = incrementos ADICIONALES. Sin mínimos propios antes de esta ley (año 2025 anterior: importes estatales). Sin cláusula expresa de retroactividad (no hay `retroactive`): se aplica porque la ley estaba en vigor en el devengo (31-12, art. 12.2 LIRPF); base jurídica más débil que una cláusula de efectos, revisión humana pendiente.'
+  irpf.as.min_disability:
+    value:
+      d33: 3300
+      d65: 9900
+      assistance: 3300
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2015-945
+      article: art. 2 quinquies (Ley 3/2025 de Asturias)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a2-5
+      file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+      block: a2-5
+      version: '2025-12-03'
+      quote: 2. El mínimo por discapacidad del contribuyente será de 3.300 euros anuales cuando sea una persona con discapacidad y 9.900 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.300 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+      - 3. El mínimo por discapacidad de ascendientes o descendientes será de 3.300 euros anuales por cada uno de los descendientes o ascendientes que generen derecho
+      - El mínimo será de 9.900 euros anuales, por cada uno de ellos que acredite un grado de discapacidad igual o superior al 65 por ciento.
+    also_sources:
+    - boe_id: BOE-A-2025-25707
+      article: Ley 3/2025 de Asturias, disposición final única (entrada en vigor)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-25707
+      file: sources/boe/AS_BOE-A-2025-25707_Ley-3-2025-Asturias-IRPF-escala-minimos-efectos.txt
+      quote: 'La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».'
+    - boe_id: BOE-A-2006-20764
+      article: art. 12.2 LIRPF (devengo el 31 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a12
+      file: sources/boe/AS_BOE-A-2006-20764_LIRPF-art12-devengo.txt
+      block: a12
+      version: '2007-01-01'
+      quote: 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    needs_human_review: true
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: also_sources now DF unica Ley 3/2025 (or DF tercera Ley 5/2025) + LIRPF art.12.2, all verbatim in fresh text; no retroactive block (correct, there is no effects clause); needs_human_review kept: legal basis is in force at devengo 31-12-2025. Values unchanged and correct."}
+    note: 'Mínimos propios de Asturias (+10 % sobre los estatales, máximo permitido) introducidos por Ley 3/2025 (en vigor 3-12-2025, aplicable al ejercicio 2025 por estar en vigor en el devengo). over_65/over_75 y asistencia = incrementos ADICIONALES. Sin mínimos propios antes de esta ley (año 2025 anterior: importes estatales). Sin cláusula expresa de retroactividad (no hay `retroactive`): se aplica porque la ley estaba en vigor en el devengo (31-12, art. 12.2 LIRPF); base jurídica más débil que una cláusula de efectos, revisión humana pendiente.'
+  irpf.as.deductions:
+    value:
+    - id: as_ded_alquiler_vivienda_habitual
+      name: Arrendamiento de vivienda habitual
+      amount_or_pct:
+        pct: 0.1
+        cap: 500
+        pct_reduced_areas_or_groups: 0.3
+        cap_reduced_areas_or_groups: 1500
+      limit:
+        cap_eur: 500
+        cap_eur_reduced: 1500
+      income_limit:
+        individual: 35000
+        joint: 45000
+        measure: base imponible
+      conditions:
+      - 10 % con máximo de 500 euros (general)
+      - 30 % con máximo de 1.500 euros si reside en concejos en riesgo de despoblamiento o en crisis demográfica (Decreto 83/2025) o es joven de hasta 35 años, familia numerosa, familia monoparental o mujer víctima de violencia de género
+      - Si dos o más contribuyentes tienen derecho respecto de los mismos bienes, el máximo se prorratea por partes iguales
+      article: art. 7 (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 7 (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a7
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a7
+        version: '2025-12-31'
+        quote: 1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+        quote_more:
+        - 3. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, cualquiera que sea la ubicación del inmueble, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+        - 2. Siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta, el porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblamiento o en crisis demográfica
+    - id: as_ded_adopcion_internacional
+      name: Adopción internacional de menores
+      amount_or_pct:
+        per_child: 1500
+      limit: null
+      income_limit: null
+      conditions:
+      - El menor debe convivir con el declarante
+      - La adopción se entiende realizada en el ejercicio de inscripción en el Registro Civil español
+      - Si hay varios contribuyentes en declaración individual, se prorratea por partes iguales
+      article: art. 9
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 9
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a9
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a9
+        version: '2022-12-30'
+        quote: el contribuyente podrá practicar una deducción de 1.500 euros por cada hijo adoptado en el período impositivo, siempre que el menor conviva con el declarante.
+    - id: as_ded_partos_multiples
+      name: Partos múltiples o dos o más adopciones constituidas en la misma fecha
+      amount_or_pct:
+        per_child: 1000
+      limit: null
+      income_limit: null
+      conditions:
+      - Solo si el menor convive con el progenitor o adoptante
+      - Se prorratea por partes iguales en declaraciones individuales de cónyuges o parejas
+      article: art. 10
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 10
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a10
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a10
+        version: '2022-12-30'
+        quote: los contribuyentes tendrán derecho a la aplicación de una deducción de 1.000 euros por hijo nacido o adoptado en el período impositivo en que se lleve a cabo el nacimiento o adopción.
+    - id: as_ded_familia_numerosa
+      name: Familias numerosas
+      amount_or_pct:
+        general: 1000
+        especial: 2000
+      limit: null
+      income_limit:
+        individual: 35000
+        joint: 45000
+        applies_to: familias equiparadas a numerosa de categoría general (uno o dos ascendientes con dos hijos)
+        measure: base imponible
+      conditions:
+      - Unidad familiar con título de familia numerosa a la fecha de devengo
+      - Solo si convive con el resto de la unidad familiar
+      - El límite de base imponible solo rige para la equiparación a categoría general (uno o dos ascendientes con dos hijos)
+      article: art. 11
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 11
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a11
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a11
+        version: '2023-12-29'
+        quote: a) 1000 euros para familias numerosas de categoría general. b) 2000 euros para familias numerosas de categoría especial.
+        quote_more:
+        - En este supuesto solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+    - id: as_ded_guarderia_0_3_anos
+      name: Gastos de descendientes en centros de cero a tres años
+      amount_or_pct:
+        pct: 0.15
+        cap_per_child: 500
+        pct_rural: 0.3
+        cap_per_child_rural: 1000
+      limit:
+        cap_eur_per_child: 500
+        cap_eur_per_child_rural: 1000
+      income_limit:
+        individual: 26000
+        joint: 37000
+        rural_individual: 35000
+        rural_joint: 45000
+        measure: base imponible
+      conditions:
+      - Rural = residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica (Decreto 83/2025)
+      - Minorada por ayudas del Principado asociadas a estos gastos
+      - Incompatible con la deducción del art. 14 duodecies
+      article: art. 14 bis (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 14 bis (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a14bis
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a14bis
+        version: '2025-12-31'
+        quote: 1. Los contribuyentes podrán deducir el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 500 euros anuales por cada descendiente que no supere la citada edad.
+        quote_more:
+        - 2. El porcentaje de deducción será del 30 por ciento con un límite de 1.000 euros anuales para contribuyentes con residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica
+        - 3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta. No obstante, para contribuyentes con residencia en concejos en riesgo de despoblación, los límites de base imponible serán de 35.000 en tributación individual y 45.000 euros en tributación conjunta.
+    - id: as_ded_cuidado_descendientes_hasta_25
+      name: Cuidado de descendientes o adoptados de hasta 25 años
+      amount_or_pct:
+        per_descendant: 600
+      limit: null
+      income_limit:
+        individual: 35000
+        joint: 45000
+        measure: base imponible
+      conditions:
+      - Descendiente que genera derecho al mínimo por descendientes (art. 58 LIRPF); hasta los 26 años aunque no genere derecho al mínimo, si cumple los demás requisitos
+      - Convivencia con el descendiente; prorrateo por partes iguales
+      - Incompatible con la deducción por gastos de 0 a 3 años (art. 14 bis)
+      article: art. 14 duodecies (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 14 duodecies (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a1-16
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a1-16
+        version: '2025-12-31'
+        quote: 1. Los contribuyentes podrán deducir 600 euros por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+        quote_more:
+        - 2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+    - id: as_ded_nacimiento_adopcion_segundo_hijo_concejos_rurales
+      name: Nacimiento o adopción de segundo y sucesivos hijos en concejos en riesgo de despoblamiento o en crisis demográfica
+      amount_or_pct:
+        per_child: 300
+      limit: null
+      income_limit:
+        individual: 35000
+        joint: 45000
+        measure: base imponible
+      conditions:
+      - El menor convive con el declarante y este reside habitualmente en un concejo en riesgo de despoblamiento o en crisis demográfica (Decreto 83/2025)
+      - Prorrateo por partes iguales en declaración individual
+      article: art. 14 quáter (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 14 quáter (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a1-8
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a1-8
+        version: '2025-12-31'
+        quote: 1. El contribuyente podrá practicar una deducción de 300 euros por cada segundo hijo y sucesivos, nacido o adoptado en el período impositivo
+        quote_more:
+        - 3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+    - id: as_ded_inicio_actividad_autonomo_concejos_rurales
+      name: Inicio de actividad como trabajador autónomo o por cuenta propia (residencia en concejos en riesgo de despoblamiento o en crisis demográfica)
+      amount_or_pct:
+        amount: 1000
+      limit: null
+      income_limit:
+        individual: 35000
+        joint: 45000
+        measure: base imponible
+      conditions:
+      - Inicio de actividad en el Principado de Asturias; fecha de inicio = alta en RETA o mutualidad; el alta debe mantenerse al menos un año salvo fallecimiento
+      - No son autónomos a estos efectos los autónomos colaboradores ni los socios de sociedades mercantiles de capital
+      - No aplicable si se cesó en la misma actividad en los seis meses anteriores
+      - En tributación conjunta, se multiplica por el número de contribuyentes con derecho
+      article: art. 14 quinquies (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+      source:
+        boe_id: BOE-A-2015-945
+        article: art. 14 quinquies (redacción Ley 5/2025, versión 2025-12-31; aplicable desde 1-1-2025)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a1-9
+        file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+        block: a1-9
+        version: '2025-12-31'
+        quote: 1. Tendrán derecho a practicar una deducción de 1.000 euros los contribuyentes que comiencen el ejercicio de una actividad en el Principado de Asturias como trabajadores autónomos o por cuenta propia
+        quote_more:
+        - 5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+        - 3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+    unit: list
+    source:
+      boe_id: BOE-A-2015-945
+      article: catálogo de deducciones autonómicas (ver cada item); fuente del primer item
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-945#a7
+      file: sources/boe/AS_BOE-A-2015-945_DLeg-2-2014-tributos-cedidos-Asturias.txt
+      block: a7
+      version: '2025-12-31'
+      quote: 1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+    also_sources:
+    - boe_id: BOE-A-2026-2888
+      article: Ley 5/2025 de Asturias, disposición final tercera (entrada en vigor; art. 39.1-17 el día de su publicación en el BOPA)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2026-2888
+      file: sources/boe/AS_BOE-A-2026-2888_Ley-5-2025-Asturias-presupuesto-2026-IRPF-efectos.txt
+      quote: 'La presente ley entrará en vigor el día 1 de enero de 2026, salvo los apartados uno a diecisiete del artículo 39, que entrarán en vigor el mismo día de su publicación en el «Boletín Oficial del Principado de Asturias».'
+    - boe_id: BOE-A-2006-20764
+      article: art. 12.2 LIRPF (devengo el 31 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a12
+      file: sources/boe/AS_BOE-A-2006-20764_LIRPF-art12-devengo.txt
+      block: a12
+      version: '2007-01-01'
+      quote: 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    needs_human_review: true
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: also_sources now DF unica Ley 3/2025 (or DF tercera Ley 5/2025) + LIRPF art.12.2, all verbatim in fresh text; no retroactive block (correct, there is no effects clause); needs_human_review kept: legal basis is in force at devengo 31-12-2025. Values unchanged and correct."}
+    derived_fields:
+    - individual
+    - joint
+    note: 'Solo se catalogan las deducciones relevantes al perfil: alquiler, adopción/partos múltiples, familia numerosa, guardería 0-3, cuidado de descendientes y la deducción de autónomos (art. 14 quinquies, solo concejos rurales). Asturias no tiene deducción propia por discapacidad del contribuyente (solo el mínimo). Versiones 2025-12-31 de la Ley 5/2025 (aplicable al IRPF desde 1-1-2025, ver also_sources). Los importes con espacio de miles ("35 000") no los lee el verificador: las claves individual/joint están en derived_fields y se contrastaron aparte contra los quotes. Sin cláusula expresa de retroactividad (no hay `retroactive`): se aplica porque la ley estaba en vigor en el devengo (31-12, art. 12.2 LIRPF); base jurídica más débil que una cláusula de efectos, revisión humana pendiente.'

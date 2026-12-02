@@ -1,0 +1,21 @@
+# The 15 common-regime autonomous communities (docs/CONTRACT.md section 8).
+# The engine validates `region` against this file. `boe_id` = BOE id of the region's consolidated
+# tax law (tramo autonomico del IRPF); watched by updater/monitor.py (tracked.yaml `regional_norms`).
+# `indirect_tax`: iva everywhere except Canarias (IGIC, Modelo 420): modelo_303 refuses for `igic`.
+# Out of scope (not listed on purpose): Pais Vasco, Navarra (foral systems), Ceuta, Melilla (IPSI, 60% bonificacion).
+regions:
+  an: {name: "Andalucía", boe_id: BOE-A-2021-17915, indirect_tax: iva}
+  ar: {name: "Aragón", boe_id: BOA-d-2005-90006, indirect_tax: iva}
+  as: {name: "Principado de Asturias", boe_id: BOE-A-2015-945, indirect_tax: iva}
+  ib: {name: "Illes Balears", boe_id: BOE-A-2014-6925, indirect_tax: iva}
+  cn: {name: "Canarias", boe_id: BOC-j-2009-90008, indirect_tax: igic}
+  cb: {name: "Cantabria", boe_id: BOCT-c-2008-90028, indirect_tax: iva}
+  cl: {name: "Castilla y León", boe_id: BOCL-h-2013-90254, indirect_tax: iva}
+  cm: {name: "Castilla-La Mancha", boe_id: BOE-A-2014-1368, indirect_tax: iva}
+  ct: {name: "Cataluña", boe_id: BOE-A-2024-6951, indirect_tax: iva}
+  ex: {name: "Extremadura", boe_id: BOE-A-2018-8159, indirect_tax: iva}
+  ga: {name: "Galicia", boe_id: BOE-A-2011-18161, indirect_tax: iva}
+  md: {name: "Comunidad de Madrid", boe_id: BOCM-m-2010-90068, indirect_tax: iva}
+  mc: {name: "Región de Murcia", boe_id: BOE-A-2011-10542, indirect_tax: iva}
+  ri: {name: "La Rioja", boe_id: BOE-A-2017-13750, indirect_tax: iva}
+  vc: {name: "Comunitat Valenciana", boe_id: BOE-A-1998-8202, indirect_tax: iva}

@@ -1,0 +1,48 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/cuadro-resumen-minimo-personal-familiar.html
+
+ Cuadro-resumen del mínimo personal, por descendientes, por ascendientes y por discapacidad
+Mínimo del contribuyente
+ | 
+5.550 euros anuales, en general.
++ 1.150 euros anuales, si tiene más de 65 años.
++ 1.400 euros anuales, si tiene más de 75 años.
+ | 
+Discapacidad del contribuyente:
+3.000 euros anuales, si el grado de discapacidad es igual o mayor del 33 por 100.
+9.000 euros anuales, si el grado de discapacidad es igual o superior al 65 por 100.
++ 3.000 euros anuales, si necesita ayuda de terceras personas o movilidad reducida o tiene un grado de discapacidad igual o superior al 65 por 100.
+ | 
+Mínimo por descendientes
+ | 
+2.400 euros anuales por el 1º.
+2.700 euros anuales por el 2º.
+4.000 euros anuales por el 3º.
+4.500 euros anuales por el 4º y siguientes.
++ 2.800 euros anuales, por descendiente menor de tres años.
+(*) En caso de fallecimiento del descendiente 2.400 euros.
+ | 
+Discapacidad del descendiente:
+3.000 euros anuales, si el grado de discapacidad es igual o mayor del 33 por 100.
+9.000 euros anuales, si el grado de discapacidad es igual o superior al 65 por 100.
++ 3.000 euros anuales, si necesita ayuda de terceras personas o movilidad reducida o tiene un grado de discapacidad igual o superior al 65 por 100.
+ | 
+Mínimo por ascendientes
+ | 
+1.150 euros anuales por cada ascendiente
++ 1.400 euros anuales, si tiene más de 75 años.
+(*) En caso de fallecimiento del ascendiente 1.150 euros.
+ | 
+Discapacidad del ascendiente:
+3.000 euros anuales, si el grado de discapacidad es igual o mayor del 33 por 100.
+9.000 euros anuales, si el grado de discapacidad es igual o superior al 65 por 100.
++ 3.000 euros anuales, si necesita ayuda de terceras personas o movilidad reducida o tiene un grado de discapacidad igual o superior al 65 por 100.
+ | 
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

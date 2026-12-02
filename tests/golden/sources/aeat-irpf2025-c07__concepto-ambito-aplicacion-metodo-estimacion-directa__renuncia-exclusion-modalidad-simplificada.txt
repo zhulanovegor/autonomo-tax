@@ -1,0 +1,27 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/concepto-ambito-aplicacion-metodo-estimacion-directa/renuncia-exclusion-modalidad-simplificada.html
+
+ Renuncia o exclusión de la modalidad simplificada
+• Renuncia a la modalidad simplificada y revocación a la renuncia
+Normativa: Art. 29.1 Reglamento IRPF
+Tal y como se ha indicado el método de estimación directa simplificada es un método voluntario, lo que implica que el contribuyente puede renunciar a la aplicación del mismo para la determinación del rendimiento neto de sus actividades económicas.
+La renuncia deberá efectuarse durante el mes de diciembre anterior al inicio del año natural en que deba surtir efecto. En el año en que se inicia la actividad, la renuncia debe efectuarse con anterioridad al ejercicio efectivo de la misma.
+Una vez presentada, la renuncia tendrá efectos para un período mínimo de tres años. Transcurrido este plazo, se entenderá prorrogada tácitamente para cada uno de los años siguientes en que pudiera resultar aplicable la modalidad, salvo que en el plazo citado anteriormente se revoque aquella.
+Tanto la renuncia como su revocación se efectuarán en la correspondiente declaración censal, de acuerdo con lo previsto en los artículos 9 y siguientes del Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de desarrollo de las normas comunes de los procedimientos de aplicación de los tributos, aprobado por Real Decreto 1065/2007, de 27 de julio (BOE del 5 de septiembre).
+La declaración podrá presentarse en un único modelo de declaración censal 036 aprobado por la Orden EHA/1274/2007, de 26 de abril (BOE de 10 de mayo), modificada por última vez recientemente por la Orden HAC/1526/2024, de 11 de diciembre (BOE de 9 de enero).
+Téngase en cuenta que a partir del 3 de febrero de 2025, como consecuencia del desarrollo de nuevas herramientas de asistencia en materia censal junto con la mejora producida en los programas de ayuda a la cumplimentación, se suprime la declaración censal simplificada (modelo 037) al entender que la simplificación que representaba este modelo en la presentación de las declaraciones censales de alta, baja y modificación en el censo de empresarios, profesionales y retenedores, puede ofrecerse a través del propio modelo 036. Véase a estos efectos la Orden HAC/1526/2024, de 11 de diciembre (BOE de 9 de enero).
+• Exclusión de la modalidad simplificada
+Normativa: Art. 29.2 Reglamento IRPF 
+La exclusión de la modalidad simplificada se produce por el hecho de que el importe neto de la cifra de negocios correspondiente al conjunto de las actividades desarrolladas por el contribuyente supere la cuantía de 600.000 euros anuales.
+La exclusión producirá efectos desde el inicio del año inmediato posterior a aquel en que se produzca dicha circunstancia. En consecuencia, en el año en que se supera el importe de 600.000 euros anuales, se permanece en la modalidad simplificada del método de estimación directa.
+• Consecuencias de la renuncia o exclusión de la modalidad simplificada
+Normativa: Art. 29.3 Reglamento IRPF 
+La renuncia o exclusión de la modalidad simplificada tiene como consecuencia que el rendimiento neto de todas las actividades económicas desarrolladas por el contribuyente deba determinarse durante un período mínimo de los tres años siguientes por la modalidad normal de este método.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

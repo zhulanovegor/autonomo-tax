@@ -1,0 +1,23 @@
+id: aeat-manual-2025-eds-reduccion-actividades-artisticas
+source: {doc: "Manual práctico Renta 2025 — EDS, Ejemplo: reducción por rendimientos de actividades artísticas", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-3-determinacion-rendimiento-neto-total/reduccion-rendimientos-actividades-artisticas/ejemplo-red_actvs_artisticas.html", locator: "Ejemplo > Solución"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "state_only"
+  modalidad: "estimacion_directa"
+  ingresos: 500000
+  gastos_deducibles: 110000
+  rendimientos_netos_previos: 
+    2022: 125000
+    2023: 145000
+    2024: 105000
+  actividad_artistica_grupo_869: true
+expected:
+  ingresos: 500000
+  gastos_deducibles: 110000
+  rendimiento_neto: 390000
+  reduccion_actividades_artisticas: 45000
+tolerance: 1.0
+quote: "Cálculo del rendimiento neto correspondiente a 2025: 500.000 – 110.000 = 390.000 euros. ... aplica el límite de 150.000 euros. Por tanto, doña P.O.R minorará sus rendimientos netos de actividades económicas en el 30% de 150.000 euros = 45.000 euros."
+notes: "Clave reduccion_actividades_artisticas no está en la lista estándar (nueva reducción 2025, distinta de 32.2/32.3). Media 125.000, 130% = 162.500, exceso 227.500 > tope 150.000. Si la calculadora no implementa esta reducción, marcar como no soportado."
+skip_reason: "out of scope: feature not modelled (pension-plan / patrimonio protegido reductions arts. 51-54, art. 64 alimentos, artistic-activity reduction) — not relevant for this profile"

@@ -1,0 +1,133 @@
+# FAKE TEST FIXTURE - invented numbers, not real tax rules
+year: 2026
+area: irpf_state
+params:
+  irpf.state.general_scale:
+    value:
+    - up_to: 10000
+      rate: 0.1
+    - up_to: 20000
+      rate: 0.2
+    - up_to: null
+      rate: 0.3
+    unit: brackets
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 63.1 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 63.1'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.savings_scale:
+    value:
+    - up_to: 5000
+      rate: 0.1
+    - up_to: null
+      rate: 0.2
+    unit: brackets
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 66.1 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 66.1'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.joint_reduction_marriage:
+    value: 3000
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 84.2.3 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 84.2.3'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.joint_reduction_single_parent:
+    value: 2000
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 84.2.4 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 84.2.4'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.min_taxpayer:
+    value:
+      base: 5000
+      over_65: 1000
+      over_75: 1500
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 57 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 57'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.min_descendants:
+    value:
+      first: 2000
+      second: 2500
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 58 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 58'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.min_ascendants:
+    value:
+      over_65: 1000
+      over_75: 1500
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 59 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 59'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  irpf.state.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 60 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 60'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02

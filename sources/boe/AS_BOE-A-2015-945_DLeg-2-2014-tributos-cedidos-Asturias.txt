@@ -1,0 +1,369 @@
+# Consolidated text snapshot of BOE-A-2015-945 (DLeg 2/2014 Asturias tributos cedidos - IRPF blocks). Source: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/<block>
+# Plain text, tags stripped; table rows rendered as 'cell | cell | ...'. Every version in force over time is kept with its fecha_vigencia.
+
+=== BLOCK a2 :: Artículo 2 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a2
+--- VERSION fecha_vigencia=2014-10-30 publicada_en=BOE-A-2015-945 (2014-10-29)
+Artículo 2. Escala autonómica aplicable a la base liquidable general.
+La escala autonómica aplicable a la base liquidable general del Impuesto sobre la Renta de las Personas Físicas es la siguiente:
+Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje
+0,00 | 0,00 | 17.707,20 | 12,00
+17.707,20 | 2.124,86 | 15.300,00 | 14,00
+33.007,20 | 4.266,86 | 20.400,00 | 18,50
+53.407,20 | 8.040,86 | 16.592,80 | 21,50
+70.000,00 | 11.608,32 | 20.000,00 | 22,50
+90.000,00 | 16.108,32 | 85.000,00 | 25,00
+175.000,00 | 37.358,32 | en adelante | 25,50
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1764 (2014-12-31)
+Artículo 2. Escala autonómica aplicable a la base liquidable general.
+La escala autonómica aplicable a la base liquidable general del Impuesto sobre la Renta de las Personas Físicas será la siguiente:
+Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje
+– | 0,00 | 12.450,00 | 10,00
+12.450,00 | 1.245,00 | 5.257,20 | 12,00
+17.707,20 | 1.875,86 | 15.300,00 | 14,00
+33.007,20 | 4.017,86 | 20.400,00 | 18,50
+53.407,20 | 7.791,86 | 16.592,80 | 21,50
+70.000,00 | 11.359,32 | 20.000,00 | 22,50
+90.000,00 | 15.859,32 | 85.000,00 | 25,00
+175.000,00 | 37.109,32 | En adelante | 25,50.»
+Se modifica por el art. 39.1 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.
+--- VERSION fecha_vigencia=2025-12-03 publicada_en=BOE-A-2025-25707 (2025-12-02)
+Artículo 2. Escala autonómica aplicable a la base liquidable general.
+La escala autonómica aplicable a la base liquidable general del impuesto sobre la renta de las personas físicas será la siguiente:
+Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje
+– | 0,00 | 12 450,00 | 9,00
+12 450,00 | 1 120,50 | 5 257,20 | 12,00
+17 707,20 | 1 751,36 | 15 300,00 | 14,00
+33 007,20 | 3 893,36 | 20 400,00 | 19,20
+53 407,20 | 7 810,16 | 16 592,80 | 21,50
+70 000,00 | 11 377,62 | 20 000,00 | 22,50
+90 000,00 | 15 877,62 | 85 000,00 | 25,00
+175 000,00 | 37 127,62 | En adelante | 26,00
+Se modifica por el art. único.1 de la Ley 3/2025, de 19 de noviembre. Ref. BOE-A-2025-25707
+Se modifica por el art. 39.1 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.
+
+=== BLOCK a2-2 :: Artículo 2 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a2-2
+--- VERSION fecha_vigencia=2025-12-03 publicada_en=BOE-A-2025-25707 (2025-12-02)
+Artículo 2 bis. Mínimo del contribuyente.
+1. El mínimo del contribuyente será, con carácter general, de 6.105 euros anuales.
+2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.265 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.540 euros anuales.
+Se añade por el art. único.2 de la Ley 3/2025, de 19 de noviembre. Ref. BOE-A-2025-25707
+
+=== BLOCK a2-3 :: Artículo 2 ter :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a2-3
+--- VERSION fecha_vigencia=2025-12-03 publicada_en=BOE-A-2025-25707 (2025-12-02)
+Artículo 2 ter. Mínimo por descendientes.
+1. El mínimo por descendientes será, por cada uno de ellos menor de 25 años o con discapacidad cualquiera que sea su edad, siempre que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros, de:
+2.640 euros anuales por el primero.
+2.970 euros anuales por el segundo.
+4.400 euros anuales por el tercero.
+4.950 euros anuales por el cuarto y siguientes.
+A estos efectos, se asimilarán a los descendientes aquellas personas vinculadas al contribuyente por razón de tutela y acogimiento, en los términos previstos en la legislación civil aplicable. Asimismo, se asimilará a la convivencia con el contribuyente la dependencia respecto de este último, salvo cuando resulte de aplicación lo dispuesto en los artículos 64 y 75 de la “Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio”.
+2. Cuando el descendiente sea menor de 3 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 3.080 euros anuales.
+En los supuestos de adopción o acogimiento, tanto preadoptivo como permanente, dicho aumento se producirá, con independencia de la edad del menor, en el período impositivo en que se inscriba en el Registro Civil y en los dos siguientes. Cuando la inscripción no sea necesaria, el aumento se podrá practicar en el período impositivo en que se produzca la resolución judicial o administrativa correspondiente y en los dos siguientes.
+Se añade por el art. único.2 de la Ley 3/2025, de 19 de noviembre. Ref. BOE-A-2025-25707
+
+=== BLOCK a2-4 :: Artículo 2 quater :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a2-4
+--- VERSION fecha_vigencia=2025-12-03 publicada_en=BOE-A-2025-25707 (2025-12-02)
+Artículo 2 quater. Mínimo por ascendientes.
+1. El mínimo por ascendientes será de 1.265 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+Entre otros casos, se considerará que conviven con el contribuyente los ascendientes con discapacidad que, dependiendo del mismo, sean internados en centros especializados.
+2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.540 euros anuales.
+Se añade por el art. único.2 de la Ley 3/2025, de 19 de noviembre. Ref. BOE-A-2025-25707
+
+=== BLOCK a2-5 :: Artículo 2 quinquies :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a2-5
+--- VERSION fecha_vigencia=2025-12-03 publicada_en=BOE-A-2025-25707 (2025-12-02)
+Artículo 2 quinquies. Mínimo por discapacidad.
+1. El mínimo por discapacidad será la suma del mínimo por discapacidad del contribuyente y del mínimo por discapacidad de ascendientes y descendientes.
+2. El mínimo por discapacidad del contribuyente será de 3.300 euros anuales cuando sea una persona con discapacidad y 9.900 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.300 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+3. El mínimo por discapacidad de ascendientes o descendientes será de 3.300 euros anuales por cada uno de los descendientes o ascendientes que generen derecho a la aplicación del mínimo a que se refieren los artículos 58 y 59 de la "Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio", que sean personas con discapacidad, cualquiera que sea su edad. El mínimo será de 9.900 euros anuales, por cada uno de ellos que acredite un grado de discapacidad igual o superior al 65 por ciento.
+Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.300 euros anuales por cada ascendiente o descendiente que acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+4. A los efectos de este impuesto, tendrán la consideración de personas con discapacidad los contribuyentes que acrediten, en las condiciones que reglamentariamente se establezcan, un grado de discapacidad igual o superior al 33 por ciento.
+En particular, se considerará acreditado un grado de discapacidad igual o superior al 33 por ciento en el caso de los pensionistas de la Seguridad Social que tengan reconocida una pensión de incapacidad permanente total, absoluta o gran invalidez, y en el caso de los pensionistas de clases pasivas que tengan reconocida una pensión de jubilación o retiro por incapacidad permanente para el servicio o inutilidad. Igualmente, se considerará acreditado un grado de discapacidad igual o superior al 65 por ciento cuando se trate de personas cuya incapacidad sea declarada judicialmente, aunque no alcance dicho grado.
+Se añade por el art. único.2 de la Ley 3/2025, de 19 de noviembre. Ref. BOE-A-2025-25707
+
+=== BLOCK a7 :: Artículo 7 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a7
+--- VERSION fecha_vigencia=2014-10-30 publicada_en=BOE-A-2015-945 (2014-10-29)
+Artículo 7. Deducción por arrendamiento de vivienda habitual.
+1. Podrá deducirse de la cuota íntegra autonómica el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual del contribuyente, con un máximo de 455 euros y siempre que concurran los siguientes requisitos:
+a) Que la base imponible, no exceda de 25.009 euros en tributación individual ni de 35.240 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+2. El porcentaje de deducción será del 15 por ciento con el límite de 606 euros en caso de alquiler de vivienda habitual en el medio rural, entendiéndose como tal la vivienda que se ubique en suelo no urbanizable según la normativa urbanística vigente en el Principado de Asturias, y la que se encuentre en concejos de población inferior a 3.000 habitantes, con independencia de la clasificación del suelo.
+--- VERSION fecha_vigencia=2021-01-01 publicada_en=BOE-A-2021-905 (2020-12-31)
+Artículo 7. Deducción por arrendamiento de vivienda habitual.
+1. Podrá deducirse de la cuota íntegra autonómica el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual del contribuyente, con un máximo de 455 euros y siempre que concurran los siguientes requisitos:
+a) Que la base imponible no exceda de 25.009 euros en tributación individual ni de 35.240 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+2. El porcentaje de deducción será del 15 por ciento con el límite de 606 euros en caso de alquiler de vivienda habitual en el medio rural, entendiéndose como tal la vivienda que se ubique en suelo no urbanizable según la normativa urbanística vigente en el Principado de Asturias, y la que se encuentre en concejos de población inferior a 3.000 habitantes, con independencia de la clasificación del suelo.
+3. El porcentaje de deducción será del 20 por ciento con el límite de 700 euros en caso de alquiler de vivienda habitual por contribuyentes con residencia habitual en zonas rurales en riesgo de despoblación. En el supuesto en que el inmueble se ubique en medio rural en los términos previstos en el apartado 2 anterior y a su vez en una zona rural en riesgo de despoblación, se aplicará el porcentaje y límite previsto en el presente apartado.
+4. los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+Se modifica por el art. 39.2 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 7. Deducción por arrendamiento de vivienda habitual.
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que concurran los siguientes requisitos:
+a) Que la base imponible no exceda de 26.000 euros en tributación individual ni de 37.000 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+2. El porcentaje de deducción será del 20 por ciento con el límite de 1.000 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblación, siempre que concurran los siguientes requisitos:
+a) Que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+3. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+4. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+Se modifica por el art. 38.3 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica por el art. 39.2 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+--- VERSION fecha_vigencia=2023-12-29 publicada_en=BOE-A-2024-1776 (2023-12-29)
+Artículo 7. Deducción por arrendamiento de vivienda habitual.
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que concurran los siguientes requisitos:
+a) Que la base imponible no exceda de 26 000 euros en tributación individual ni de 37 000 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+2. El porcentaje de deducción será del 20 por ciento con el límite de 1000 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblación, siempre que concurran los siguientes requisitos:
+a) Que la base imponible no exceda de 35 000 euros en tributación individual ni de 45 000 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+3. El porcentaje de deducción será del 20 por ciento con el límite de 1000 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, siempre que concurran los siguientes requisitos:
+a) Que la base imponible no exceda de 26 000 euros en tributación individual ni de 37 000 euros en tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+4. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20 000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+5. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+Se modifica por el art. 39.4 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se modifica por el art. 38.3 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica por el art. 39.2 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+--- VERSION fecha_vigencia=2024-12-31 publicada_en=BOE-A-2025-3124 (2024-12-31)
+Artículo 7. Deducción por arrendamiento de vivienda habitual.
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+2. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblamiento, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+3. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, cualquiera que sea la ubicación del inmueble, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+4. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblamiento, aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+5. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+6. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+7. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+Se modifica por el 39.1 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124
+Se modifica por el art. 39.4 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se modifica por el art. 38.3 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica por el art. 39.2 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+--- VERSION fecha_vigencia=2025-12-31 publicada_en=BOE-A-2026-2888 (2025-12-31)
+Artículo 7. Deducción por arrendamiento de vivienda habitual.
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+2. Siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta, el porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+3. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, cualquiera que sea la ubicación del inmueble, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+4. (Suprimido)
+5. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+6. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+7. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+Se modifica el apartado 2 y se suprime el 4 por el art. 39.2 y 3 de la Ley 5/2025, de 31 de diciembre. Ref. BOE-A-2026-2888
+Se modifica por el 39.1 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124
+Se modifica por el art. 39.4 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se modifica por el art. 38.3 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica por el art. 39.2 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+
+=== BLOCK a9 :: Artículo 9 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a9
+--- VERSION fecha_vigencia=2014-10-30 publicada_en=BOE-A-2015-945 (2014-10-29)
+Artículo 9. Deducción por adopción internacional de menores.
+1. En los supuestos de adopción internacional de menores, en los términos establecidos en la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, el contribuyente podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 1.010 euros por cada hijo adoptado en el período impositivo siempre que el menor conviva con el declarante. La presente deducción será compatible con la aplicación de las restantes deducciones autonómicas.
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+3. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 9. Deducción por adopción internacional de menores.
+1. En los supuestos de adopción internacional de menores, en los términos establecidos en la Ley 54/2007, de 28 de diciembre, de Adopción internacional, el contribuyente podrá practicar una deducción de 1.500 euros por cada hijo adoptado en el período impositivo, siempre que el menor conviva con el declarante.
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria, se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+3. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+Se modifica por el art. 38.4 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+
+=== BLOCK a10 :: Artículo 10 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a10
+--- VERSION fecha_vigencia=2014-10-30 publicada_en=BOE-A-2015-945 (2014-10-29)
+Artículo 10. Deducción por partos múltiples.
+1. Como consecuencia de partos múltiples o de dos o más adopciones constituidas en la misma fecha, los contribuyentes tendrán derecho a la aplicación de una deducción de 505 euros por hijo nacido o adoptado en el período impositivo en que se lleve a cabo el nacimiento o adopción.
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+3. Esta deducción únicamente será de aplicación cuando el menor conviva con el progenitor o adoptante. En el supuesto de matrimonios o uniones de hecho la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos cuando éstos opten por la presentación de declaración individual. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 10. Deducción por partos múltiples.
+1. Como consecuencia de partos múltiples o de dos o más adopciones constituidas en la misma fecha, los contribuyentes tendrán derecho a la aplicación de una deducción de 1.000 euros por hijo nacido o adoptado en el período impositivo en que se lleve a cabo el nacimiento o adopción.
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria, se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+3. Esta deducción únicamente será de aplicación cuando el menor conviva con el progenitor o adoptante. En el supuesto de matrimonios o uniones de hecho la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos cuando éstos opten por la presentación de declaración individual. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+Se modifica por el art. 38.5 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+
+=== BLOCK a11 :: Artículo 11 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a11
+--- VERSION fecha_vigencia=2014-10-30 publicada_en=BOE-A-2015-945 (2014-10-29)
+Artículo 11. Deducción para familias numerosas.
+1. Los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, tendrán derecho a una deducción de:
+a) 505 euros para familias numerosas de categoría general.
+b) 1.010 euros para familias numerosas de categoría especial.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+3. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+4. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 11. Deducción para familias numerosas.
+1. Los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, tendrán derecho a una deducción de:
+a) 1.000 euros para familias numerosas de categoría general.
+b) 2.000 euros para familias numerosas de categoría especial.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+3. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+Se modifica por el art. 38.6 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+--- VERSION fecha_vigencia=2023-12-29 publicada_en=BOE-A-2024-1776 (2023-12-29)
+Artículo 11. Deducción para familias numerosas.
+1. Los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, tendrán derecho a una deducción de:
+a) 1000 euros para familias numerosas de categoría general.
+b) 2000 euros para familias numerosas de categoría especial.
+Se equiparan a familia numerosa de categoría general, a los efectos de la presente deducción, las familias que a fecha de devengo del impuesto estén constituidas por uno o dos ascendientes con dos hijos, sean o no comunes. En este supuesto solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+3. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+Se modifica por el art. 39.6 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se modifica por el art. 38.6 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+
+=== BLOCK a14bis :: Artículo 14 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a14bis
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1764 (2014-12-31)
+Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+1. Los contribuyentes podrán deducir el 15% de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 330 euros anuales por cada descendiente que no supere la citada edad.
+2. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+Se añade por el art. 13.2 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.
+--- VERSION fecha_vigencia=2021-01-01 publicada_en=BOE-A-2021-905 (2020-12-31)
+Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+1. Los contribuyentes podrán deducir de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 330 euros anuales por cada descendiente que no supere la citada edad. Dicho porcentaje de deducción será del 30 por ciento con un límite de 660 euros anuales para contribuyentes con residencia habitual en zonas rurales en riesgo de despoblación.
+2. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+5. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+Se modifica por el art. 39.3 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+Se añade por el art. 13.2 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+1. Los contribuyentes podrán deducir el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 500 euros anuales por cada descendiente que no supere la citada edad. Dicho porcentaje de deducción será del 30 por ciento con un límite de 1.000 euros anuales para contribuyentes con residencia habitual en concejos en riesgo de despoblación.
+2. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta. No obstante, para contribuyentes con residencia en concejos en riesgo de despoblación, los límites de base imponible serán de 35.000 en tributación individual y 45.000 euros en tributación conjunta.
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+5. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las ayudas percibidas en el período impositivo procedentes del Principado de Asturias asociadas a los gastos generados por el cuidado de hijos de cero a tres años.
+6. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+7. La presente deducción será incompatible con la prevista en el artículo 14 duodecies del presente texto refundido.
+Se modifica por el art. 38.9 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica por el art. 39.3 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+Se añade por el art. 13.2 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.
+--- VERSION fecha_vigencia=2025-12-31 publicada_en=BOE-A-2026-2888 (2025-12-31)
+Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+1. Los contribuyentes podrán deducir el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 500 euros anuales por cada descendiente que no supere la citada edad.
+2. El porcentaje de deducción será del 30 por ciento con un límite de 1.000 euros anuales para contribuyentes con residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta. No obstante, para contribuyentes con residencia en concejos en riesgo de despoblación, los límites de base imponible serán de 35.000 en tributación individual y 45.000 euros en tributación conjunta.
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+5. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las ayudas percibidas en el período impositivo procedentes del Principado de Asturias asociadas a los gastos generados por el cuidado de hijos de cero a tres años.
+6. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+7. La presente deducción será incompatible con la prevista en el artículo 14 duodecies del presente texto refundido.
+Se modifican los apartados 1 y 2 por el art. 39.4 de la Ley 5/2025, de 31 de diciembre. Ref. BOE-A-2026-2888
+Se modifica por el art. 38.9 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica por el art. 39.3 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+Se añade por el art. 13.2 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.
+
+=== BLOCK a1-8 :: Artículo 14 quáter :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a1-8
+--- VERSION fecha_vigencia=2020-01-01 publicada_en=BOE-A-2020-1203 (2019-12-31)
+Artículo 14 quáter. Deducción por nacimiento o adopción de segundo y sucesivos hijos en zonas rurales en riesgo de despoblación.
+1. El contribuyente podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 100 euros por cada hijo nacido o adoptado en el período impositivo siempre que el menor conviva con el declarante y que el mismo tenga su residencia habitual en zonas rurales en riesgo de despoblación. La presente deducción será compatible con la aplicación de las restantes deducciones autonómicas.
+2. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y estos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+4. Por resolución de la Consejería de Hacienda se determinarán las zonas rurales en riesgo de despoblación a las que resultará de aplicación el presente beneficio fiscal.
+Se añade por el art. 37.1 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 14 quáter. Deducción por nacimiento o adopción de segundo y sucesivos hijos en concejos en riesgo de despoblación.
+1. El contribuyente podrá practicar una deducción de 300 euros por cada segundo hijo y sucesivos, nacido o adoptado en el período impositivo, siempre que el menor conviva con el declarante y que el mismo tenga su residencia habitual en concejos en riesgo de despoblación.
+2. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y estos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos aplicándose a aquellos que cumplan los requisitos para aplicarse el beneficio fiscal. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+4. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+Se modifica por el art. 38.11 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se añade por el art. 37.1 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+--- VERSION fecha_vigencia=2025-12-31 publicada_en=BOE-A-2026-2888 (2025-12-31)
+Artículo 14 quáter. Deducción por nacimiento o adopción de segundo y sucesivos hijos en concejos en riesgo de despoblamiento o en crisis demográfica.
+1. El contribuyente podrá practicar una deducción de 300 euros por cada segundo hijo y sucesivos, nacido o adoptado en el período impositivo, siempre que el menor conviva con el declarante y que el mismo tenga su residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+2. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y estos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos aplicándose a aquellos que cumplan los requisitos para aplicarse el beneficio fiscal. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+4. (Suprimido)
+Se modifican la rúbrica y el apartado 1 y se suprime el 4 por el art. 39.5 a 7 de la Ley 5/2025, de 31 de diciembre. Ref. BOE-A-2026-2888
+Se modifica por el art. 38.11 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se añade por el art. 37.1 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+
+=== BLOCK a1-9 :: Artículo 14 quinquies :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a1-9
+--- VERSION fecha_vigencia=2020-01-01 publicada_en=BOE-A-2020-1203 (2019-12-31)
+Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en zonas rurales en riesgo de despoblación.
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación que comience el ejercicio de una actividad en el Principado de Asturias como trabajador autónomo o por cuenta propia podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 1.000 euros.
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+6. Por resolución de la Consejería de Hacienda se determinarán las zonas rurales en riesgo de despoblación a las que resultará de aplicación el presente beneficio fiscal.
+Se añade por el art. 37.2 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+--- VERSION fecha_vigencia=2021-01-01 publicada_en=BOE-A-2021-905 (2020-12-31)
+Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en zonas rurales en riesgo de despoblación.
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación que comience el ejercicio de una actividad en el Principado de Asturias como trabajador autónomo o por cuenta propia podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 1.000 euros.
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+6. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+Se modifica el apartado 6 por el art. 39.4 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+Se añade por el art. 37.2 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en concejos en riesgo de despoblación.
+1. El contribuyente con residencia habitual en concejos en riesgo de despoblación que comience el ejercicio de una actividad en el Principado de Asturias como trabajador autónomo o por cuenta propia podrá practicar una deducción de 1.000 euros.
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta. En el supuesto de tributación conjunta, si más de un contribuyente de la unidad familiar cumpliese los requisitos para la aplicación de la deducción, el importe de la misma será el resultado de multiplicar la deducción de 1.000 euros por el número de contribuyentes con derecho a deducción.
+6. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+Se modifica por el art. 38.12 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica el apartado 6 por el art. 39.4 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+Se añade por el art. 37.2 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+--- VERSION fecha_vigencia=2025-12-31 publicada_en=BOE-A-2026-2888 (2025-12-31)
+Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en concejos en riesgo de despoblamiento o en crisis demográfica.
+1. Tendrán derecho a practicar una deducción de 1.000 euros los contribuyentes que comiencen el ejercicio de una actividad en el Principado de Asturias como trabajadores autónomos o por cuenta propia cuando su residencia habitual se ubique en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta. En el supuesto de tributación conjunta, si más de un contribuyente de la unidad familiar cumpliese los requisitos para la aplicación de la deducción, el importe de la misma será el resultado de multiplicar la deducción de 1.000 euros por el número de contribuyentes con derecho a deducción.
+6. (Suprimido)
+Se modifican la rúbrica y el apartado 1 y se suprime el 6 por el art. 39.8 a 10 de la Ley 5/2025, de 31 de diciembre. Ref. BOE-A-2026-2888
+Se modifica por el art. 38.12 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+Se modifica el apartado 6 por el art. 39.4 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905
+Se añade por el art. 37.2 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203
+
+=== BLOCK a1-16 :: Artículo 14 duodecies :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-945/texto/bloque/a1-16
+--- VERSION fecha_vigencia=2022-12-30 publicada_en=BOE-A-2023-3293 (2022-12-30)
+Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+1. Los contribuyentes podrán deducir 300 euros por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+3. La deducción en el período impositivo en el que el descendiente cumpla veintiséis años se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+Se añade por el art. 38.17 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+--- VERSION fecha_vigencia=2023-12-29 publicada_en=BOE-A-2024-1776 (2023-12-29)
+Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+1. Los contribuyentes podrán deducir las siguientes cantidades por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+300 euros por el primer descendiente.
+600 euros por el segundo descendiente y sucesivos.
+La deducción será igualmente aplicable hasta que el descendiente cumpla los 26 años de edad, aun cuando no genere derecho a la aplicación del mínimo por descendientes, siempre que cumplan los restantes requisitos definidos en el citado artículo 58.
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+3. En el período impositivo en el que el descendiente cumpla veintiséis años el importe de la deducción se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el descendiente. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+Se modifica por el art. 39.10 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se añade por el art. 38.17 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+--- VERSION fecha_vigencia=2024-12-31 publicada_en=BOE-A-2025-3124 (2024-12-31)
+Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+1. Los contribuyentes podrán deducir las siguientes cantidades por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto:
+500 euros por el primer descendiente.
+600 euros por el segundo descendiente y sucesivos.
+La deducción será igualmente aplicable hasta que el descendiente cumpla los 26 años de edad, aun cuando no genere derecho a la aplicación del mínimo por descendientes, siempre que cumplan los restantes requisitos definidos en el citado artículo 58.
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+3. En el período impositivo en el que el descendiente cumpla veintiséis años el importe de la deducción se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el descendiente. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+Se modifica el apartado 1 por el 39.4 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124
+Se modifica por el art. 39.10 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se añade por el art. 38.17 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+--- VERSION fecha_vigencia=2025-12-31 publicada_en=BOE-A-2026-2888 (2025-12-31)
+Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+1. Los contribuyentes podrán deducir 600 euros por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+La deducción será igualmente aplicable hasta que el descendiente cumpla los 26 años de edad, aun cuando no genere derecho a la aplicación del mínimo por descendientes, siempre que cumplan los restantes requisitos definidos en el citado artículo 58.
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+3. En el período impositivo en el que el descendiente cumpla veintiséis años el importe de la deducción se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el descendiente. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+Se modifica el apartado 1 por el art. 39.16 de la Ley 5/2025, de 31 de diciembre. Ref. BOE-A-2026-2888
+Se modifica el apartado 1 por el 39.4 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124
+Se modifica por el art. 39.10 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776
+Se añade por el art. 38.17 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293
+

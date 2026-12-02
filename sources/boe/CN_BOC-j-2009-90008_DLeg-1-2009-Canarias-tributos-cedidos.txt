@@ -1,0 +1,500 @@
+# Consolidated text snapshot of BOC-j-2009-90008 (Decreto Legislativo 1/2009 Canarias, texto refundido tributos cedidos). Source: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/<block>
+# Plain text, tags stripped; table rows rendered as 'cell | cell | ...'. Every version in force over time is kept with its fecha_vigencia. Snapshot date 2026-12-02.
+=== BLOCK a8 :: Artículo 8 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a8
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 8. Deducción por traslado de residencia.
+1. Los contribuyentes que trasladen su residencia habitual desde la isla en la que ésta figurare a cualquiera de las demás islas del Archipiélago para realizar una actividad laboral por cuenta ajena o una actividad económica, siempre que permanezcan en la isla de destino durante el año en que se produzca el traslado y los tres siguientes, podrán practicar una deducción de 300 euros en la cuota íntegra autonómica en el período impositivo en el que se produzca el cambio de residencia y en el siguiente, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas en cada uno de los dos ejercicios en que sea aplicable la deducción.
+2. En el supuesto de tributación conjunta, la deducción de trescientos euros se aplicará, en cada uno de los dos períodos impositivos en que sea aplicable la deducción, por cada uno de los contribuyentes que traslade su residencia en los términos previstos en el apartado anterior, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas que corresponda a los contribuyentes que generen derecho a la aplicación de la deducción.
+3. El incumplimiento de las condiciones de la deducción regulada en el apartado anterior dará lugar a la integración de las cantidades deducidas en la cuota íntegra autonómica del ejercicio en que se produce el incumplimiento, con los correspondientes intereses de demora.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 8. Deducción por traslado de residencia.
+1. Los contribuyentes que trasladen su residencia habitual desde la isla en la que ésta figurare a cualquiera de las demás islas del Archipiélago para realizar una actividad laboral por cuenta ajena o una actividad económica, siempre que permanezcan en la isla de destino durante el año en que se produzca el traslado y los tres siguientes, podrán practicar una deducción de 300 euros en la cuota íntegra autonómica en el período impositivo en el que se produzca el cambio de residencia y en el siguiente, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas en cada uno de los dos ejercicios en que sea aplicable la deducción.
+2. En el supuesto de tributación conjunta, la deducción de trescientos euros se aplicará, en cada uno de los dos períodos impositivos en que sea aplicable la deducción, por cada uno de los contribuyentes que traslade su residencia en los términos previstos en el apartado anterior, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas que corresponda a los contribuyentes que generen derecho a la aplicación de la deducción.
+3. El incumplimiento de las condiciones de la deducción regulada en el apartado anterior dará lugar a la integración de las cantidades deducidas en la cuota íntegra autonómica del ejercicio en que se produce el incumplimiento, con los correspondientes intereses de demora.
+4. Sólo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 39.000 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 52.000 euros.
+Se añade el apartado 4 por el art. 45.4 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 8. Deducción por traslado de residencia.
+1. Los contribuyentes que trasladen su residencia habitual desde la isla en la que esta figurare a cualquiera de las demás islas del archipiélago para realizar una actividad laboral por cuenta ajena o una actividad económica, siempre que permanezcan en la isla de destino durante el año en que se produzca el traslado y los tres siguientes, podrán practicar una deducción de 300 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia y en el siguiente, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas en cada uno de los dos ejercicios en que sea aplicable la deducción.
+2. En el supuesto de tributación conjunta, la deducción de 300 euros se aplicará, en cada uno de los dos periodos impositivos en que sea aplicable la deducción, a cada uno de los contribuyentes que traslade su residencia en los términos previstos en el apartado anterior, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas que corresponda a los contribuyentes que generen derecho a la aplicación de la deducción.
+3. El incumplimiento de las condiciones de la deducción regulada en el apartado anterior dará lugar a la integración de las cantidades deducidas en la cuota íntegra autonómica del ejercicio en que se produce el incumplimiento, con los correspondientes intereses de demora.
+4. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 45.500 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 60.500 euros.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.3 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se añade el apartado 4 por el art. 45.4 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 8. Deducción por traslado de residencia.
+1. Los contribuyentes que trasladen su residencia habitual desde la isla en la que esta figurare a cualquiera de las demás islas del archipiélago para realizar una actividad laboral por cuenta ajena o una actividad económica, siempre que permanezcan en la isla de destino durante el año en el que se produzca el traslado y los tres siguientes, podrán practicar una deducción de 300 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia y en el siguiente, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas en cada uno de los dos ejercicios en que sea aplicable la deducción.
+2. En el supuesto de tributación conjunta, la deducción de 300 euros se aplicará, en cada uno de los dos periodos impositivos en los que sea aplicable la deducción, a cada uno de los contribuyentes que traslade su residencia en los términos previstos en el apartado anterior, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas que corresponda a las personas contribuyentes que generen derecho a la aplicación de la deducción.
+3. El incumplimiento de las condiciones de la deducción regulada en el apartado anterior dará lugar a la integración de las cantidades deducidas en la cuota íntegra autonómica del ejercicio en el que se produce el incumplimiento, con los correspondientes intereses de demora.
+4. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en el que se origina el derecho a la deducción por importe superior a 46.455 euros; y en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 61.770 euros.
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.3 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.3 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se añade el apartado 4 por el art. 45.4 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a10 :: Artículo 10 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a10
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 10. Deducciones por nacimiento o adopción de hijos.
+Los contribuyentes podrán deducirse la cantidad que en cada caso corresponda de las siguientes:
+a) Por cada hijo nacido o adoptado en el período impositivo que se integre en la unidad familiar del contribuyente:
+— 200 euros, cuando se trate del primero o segundo hijo integrado en la unidad familiar.
+— 400 euros, cuando se trate del tercero.
+— 600 euros, cuando se trate del cuarto.
+— 700 euros, cuando se trate del quinto o sucesivos.
+b) En caso de que el hijo nacido o adoptado tenga una minusvalía física, psíquica o sensorial igual o superior al 65 por 100, siempre que dicho hijo haya convivido con el contribuyente ininterrumpidamente desde su nacimiento o adopción hasta el final del período impositivo, la cantidad a deducir será la que proceda de entre las siguientes, además de la que proceda por la aplicación del apartado a) anterior:
+— 400 euros, cuando se trate del primer o segundo hijo que padezca dicha discapacidad.
+— 800 euros, cuando se trate del tercer o posterior hijo que padezca dicha discapacidad, siempre que sobrevivan los anteriores discapacitados.
+c) Cuando ambos progenitores o adoptantes tengan derecho a la deducción y no opten por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+d) Para determinar el número de orden del hijo nacido o adoptado se atenderá a los hijos que convivan con el contribuyente a la fecha de devengo del impuesto, computándose a dichos efectos tanto los hijos naturales como los adoptivos.
+e) A los efectos previstos en el presente artículo se considerará que conviven con el contribuyente, entre otros, los hijos nacidos o adoptados que, dependiendo del mismo, estén internados en centros especializados.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 10. Deducciones por nacimiento o adopción de hijos.
+1. Los contribuyentes podrán deducirse la cantidad que en cada caso corresponda de las siguientes:
+a) Por cada hijo nacido o adoptado en el período impositivo que conviva con el contribuyente:
+– 200 euros, cuando se trate del primero o segundo hijo.
+– 400 euros, cuando se trate del tercero.
+– 600 euros, cuando se trate del cuarto.
+– 700 euros, cuando se trate del quinto o sucesivos.
+b) En caso de que el hijo nacido o adoptado tenga una minusvalía física, psíquica o sensorial igual o superior al 65 por ciento, siempre que dicho hijo haya convivido con el contribuyente ininterrumpidamente desde su nacimiento o adopción hasta el final del período impositivo, la cantidad a deducir será la que proceda de entre las siguientes, además de la que proceda por la aplicación del apartado a) anterior:
+– 400 euros, cuando se trate del primer o segundo hijo que padezca dicha discapacidad.
+– 800 euros, cuando se trate del tercer o posterior hijo que padezca dicha discapacidad, siempre que sobrevivan los anteriores discapacitados.
+c) Cuando ambos progenitores o adoptantes tengan derecho a la deducción y no opten por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+d) Para determinar el número de orden del hijo nacido o adoptado se atenderá a los hijos que convivan con el contribuyente a la fecha de devengo del impuesto, computándose a dichos efectos tanto los hijos naturales como los adoptivos.
+e) A los efectos previstos en el presente artículo se considerará que conviven con el contribuyente, entre otros, los hijos nacidos o adoptados que, dependiendo del mismo, estén internados en centros especializados.
+2. Sólo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 39.000 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 52.000 euros.
+Se modifica por el art. 45.5 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 10. Deducciones por nacimiento o adopción de hijos.
+1. Los contribuyentes podrán deducirse la cantidad que en cada caso corresponda de las siguientes:
+a) Por cada hijo nacido o adoptado en el periodo impositivo que conviva con el contribuyente:
+– 265 euros, cuando se trate del primer o segundo hijo.
+– 530 euros, cuando se trate del tercero.
+– 796 euros, cuando se trate del cuarto.
+– 928 euros, cuando se trate del quinto o sucesivos.
+b) En caso de que el hijo nacido o adoptado tenga una minusvalía física, psíquica o sensorial igual o superior al 65 %, siempre que dicho hijo haya convivido con el contribuyente ininterrumpidamente desde su nacimiento o adopción hasta el final del periodo impositivo, la cantidad a deducir será la que proceda de entre las siguientes, además de la que proceda por la aplicación del apartado a) anterior:
+– 600 euros, cuando se trate del primer o segundo hijo que padezca dicha discapacidad.
+– 1.100 euros, cuando se trate del tercer o posterior hijo que padezca dicha discapacidad, siempre que sobrevivan los anteriores discapacitados.
+c) Cuando ambos progenitores o adoptantes tengan derecho a la deducción y no opten por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+d) Para determinar el número de orden del hijo nacido o adoptado se atenderá a los hijos que convivan con el contribuyente a la fecha de devengo del impuesto, computándose a dichos efectos tanto los hijos naturales como los adoptivos.
+e) A los efectos previstos en el presente artículo, se considerará que conviven con el contribuyente, entre otros, los hijos nacidos o adoptados que, dependiendo de este, estén internados en centros especializados.
+2. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 45.500 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 60.500 euros.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.5 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por el art. 45.5 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 10. Deducciones por nacimiento o adopción de hijos.
+1. Los contribuyentes podrán deducirse la cantidad que en cada caso corresponda de las siguientes:
+a) Por cada hijo nacido o adoptado en el periodo impositivo que conviva con el contribuyente:
+– 265 euros, cuando se trate del primer o segundo hijo.
+– 530 euros, cuando se trate del tercero.
+– 796 euros, cuando se trate del cuarto.
+– 928 euros, cuando se trate del quinto o sucesivos.
+b) En caso de que el hijo o hija nacido o adoptado tenga una minusvalía física, psíquica o sensorial igual o superior al 65 %, siempre que dicho hijo o hija haya convivido con el contribuyente ininterrumpidamente desde su nacimiento o adopción hasta el final del periodo impositivo, la cantidad a deducir será la que proceda de entre las siguientes, además de la que proceda por la aplicación del apartado a) anterior:
+– 600 euros, cuando se trate del primer o segundo hijo que padezca dicha discapacidad.
+– 1.100 euros, cuando se trate del tercer o posterior hijo que padezca dicha discapacidad, siempre que sobrevivan los anteriores discapacitados.
+c) Cuando ambos progenitores o adoptantes tengan derecho a la deducción y no opten por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+d) Para determinar el número de orden del hijo nacido o adoptado se atenderá a los hijos que convivan con el contribuyente a la fecha de devengo del impuesto, computándose a dichos efectos tanto los hijos naturales como los adoptivos.
+e) A los efectos previstos en el presente artículo, se considerará que conviven con el contribuyente, entre otros, los hijos nacidos o adoptados que, dependiendo de este, estén internados en centros especializados.
+2. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 46.455 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 61.770 euros.
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.5 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.5 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por el art. 45.5 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a11 :: Artículo 11 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a11
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 11. Deducción por contribuyentes con discapacidad y mayores de 65 años.
+Los contribuyentes podrán deducirse las siguientes cantidades, compatibles entre sí, por circunstancias personales:
+a) 300 euros, por cada contribuyente con discapacidad superior al 33 por 100.
+b) 120 euros, por cada contribuyente mayor de 65 años.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 11. Deducción por contribuyentes con discapacidad y mayores de 65 años.
+1. Los contribuyentes podrán deducirse las siguientes cantidades, compatibles entre sí, por circunstancias personales:
+a) 300 euros, por cada contribuyente con discapacidad igual o superior al 33 por ciento.
+b) 120 euros, por cada contribuyente mayor de 65 años.
+2. Sólo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 39.000 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 52.000 euros.
+Se modifica por el art. 45.6 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 11. Deducción por contribuyentes con discapacidad y mayores de 65 años.
+1. Los contribuyentes podrán deducirse las siguientes cantidades, compatibles entre sí, por circunstancias personales:
+a) 400 euros por cada contribuyente con discapacidad igual o superior al 33 %.
+b) 160 euros por cada contribuyente mayor de 65 años.
+2. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 45.500 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 60.500 euros.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.6 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por el art. 45.6 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 11. Deducción por contribuyentes con discapacidad y mayores de 65 años.
+1. Los contribuyentes podrán deducirse las siguientes cantidades, compatibles entre sí, por circunstancias personales:
+a) 400 euros por cada contribuyente con discapacidad igual o superior al 33%.
+b) 160 euros por cada contribuyente mayor de 65 años.
+2. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en el que se origina el derecho a la deducción por importe superior a 46.455 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 61.770 euros.
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.6 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.6 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por el art. 45.6 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a12 :: Artículo 12 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a12
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 12. Deducción por gastos de guardería.
+1. Por los niños menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 15 por 100 de las cantidades satisfechas en el período impositivo por los gastos de guardería de aquéllos, con un máximo de 400 euros anuales por cada niño. La justificación de estos gastos se realizará en el modo previsto reglamentariamente.
+2. Son requisitos para poder practicar esta deducción, que los progenitores o tutores hayan trabajado fuera del domicilio familiar al menos 900 horas en el período impositivo, y que ninguno de ellos haya obtenido rentas superiores a 60.000 euros en este período. En el supuesto de tributación conjunta, este último requisito se entenderá cumplido si la renta de la unidad familiar no excede de 72.000 euros.
+3. Cuando dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+A los efectos de esta deducción se entiende por guardería todo centro autorizado por la Consejería competente del Gobierno de Canarias para la custodia de niños menores de 3 años.
+La deducción y el límite a la misma en el período impositivo en el que el niño cumpla los 3 años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 12. Deducción por gastos de guardería.
+1. Por los niños menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 15 por 100 de las cantidades satisfechas en el período impositivo por los gastos de guardería de aquéllos, con un máximo de 400 euros anuales por cada niño. La justificación de estos gastos se realizará en el modo previsto reglamentariamente.
+2. Son requisitos para poder practicar esta deducción que los progenitores o tutores hayan trabajado fuera del domicilio familiar al menos 900 horas en el período impositivo, y que ninguno de ellos haya obtenido rentas por importe superior a 39.000 euros en el período impositivo. En el supuesto de tributación conjunta, este último requisito se entenderá cumplido si la renta de la unidad familiar no excede de 52.000 euros.
+3. Cuando dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+A los efectos de esta deducción se entiende por guardería todo centro autorizado por la Consejería competente del Gobierno de Canarias para la custodia de niños menores de 3 años.
+La deducción y el límite a la misma en el período impositivo en el que el niño cumpla los 3 años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+Se modifica el apartado 2 por el art. 45.7 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2018-01-01 publicada_en=BOE-A-2018-1684 (2017-12-30)
+Artículo 12. Deducción por gastos de guardería.
+1. Por los niños menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 15 por 100 de las cantidades satisfechas en el periodo impositivo por los gastos de guardería, con un máximo de 400 euros anuales por cada niño.
+Se asimilan a descendientes aquellas personas vinculadas con el contribuyente por razón de tutela o acogimiento no remunerado, en los términos previstos en la legislación vigente.
+A los efectos de esta deducción se entiende por guardería todo centro autorizado por la consejería competente del Gobierno de Canarias para la custodia de niños menores de 3 años.
+El gasto de guardería se deberá justificar a través de factura que debe cumplir todas las condiciones establecidas en el Reglamento por el que se regulan las obligaciones de facturación aprobado por el Real Decreto 1619/2012, de 30 de noviembre. La factura recibida por el contribuyente deberá conservarse durante el plazo de prescripción, admitiéndose copia de la misma en el supuesto de que dos o más contribuyente tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta.
+2. Son requisitos para poder practicar esta deducción que ninguno de los contribuyentes hayan obtenido rentas por importe superior a 39.000 euros en el periodo impositivo. En el supuesto de tributación conjunta, este requisito se entenderá cumplido si la renta de la unidad familiar no excede de 52.000 euros.
+3. Cuando dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+La deducción y el límite a la misma en el periodo impositivo en el que el niño cumpla los 3 años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+Se modifica, con efectos desde el 1 de enero de 2017, por la disposición final 8.9 de la Ley 7/2017, de 27 de diciembre. Ref. BOE-A-2018-1684
+Se modifica el apartado 2 por el art. 45.7 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2024-01-01 publicada_en=BOE-A-2024-10011 (2023-12-30)
+Artículo 12. Deducción por gastos de guardería.
+1. Por los niños menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 15 por 100 de las cantidades satisfechas en el periodo impositivo por los gastos de guardería, con un máximo de 400 euros anuales por cada niño.
+Se asimilan a descendientes aquellas personas vinculadas con el contribuyente por razón de tutela o acogimiento no remunerado, en los términos previstos en la legislación vigente.
+A los efectos de esta deducción se entiende por guardería todo centro autorizado por la consejería competente del Gobierno de Canarias para la custodia de niños menores de 3 años.
+El gasto de guardería se deberá justificar a través de factura que debe cumplir todas las condiciones establecidas en el Reglamento por el que se regulan las obligaciones de facturación aprobado por el Real Decreto 1619/2012, de 30 de noviembre. La factura recibida por el contribuyente deberá conservarse durante el plazo de prescripción, admitiéndose copia de la misma en el supuesto de que dos o más contribuyente tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta.
+2. Son requisitos, para poder practicar esta deducción, que los contribuyentes no hayan obtenido rentas por importe superior a 42.900 euros en el periodo impositivo. En el supuesto de tributación conjunta, este requisito se entenderá cumplido si la renta de la unidad familiar no excede de 57.200 euros.
+3. Cuando dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+La deducción y el límite a la misma en el periodo impositivo en el que el niño cumpla los 3 años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+Se modifica, con efectos desde el 1 de enero de 2023, el apartado 2 por la disposición final 10.2 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011
+Se modifica, con efectos desde el 1 de enero de 2017, por la disposición final 8.9 de la Ley 7/2017, de 27 de diciembre. Ref. BOE-A-2018-1684
+Se modifica el apartado 2 por el art. 45.7 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 12. Deducción por gastos de custodia en guarderías.
+1. Por los descendientes menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 18 % de las cantidades satisfechas en el periodo impositivo por los gastos de custodia en guarderías autorizadas para su apertura y funcionamiento, con un máximo de 530 euros anuales por cada descendiente.
+Se asimilan a descendientes aquellas personas vinculadas con el contribuyente por razón de tutela o acogimiento no remunerado, en los términos previstos en la legislación vigente.
+Los gastos citados se deberán justificar a través de factura que debe cumplir todas las condiciones establecidas en el Reglamento por el que se regulan las obligaciones de facturación aprobado por el Real Decreto 1619/2012, de 30 de noviembre. La factura recibida por el contribuyente deberá conservarse durante el plazo de prescripción, admitiéndose copia de esta en el supuesto de que dos o más contribuyente tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta.
+2. Son requisitos, para poder practicar esta deducción, que los contribuyentes no hayan obtenido rentas por importe superior a 45.500 euros en el periodo impositivo. En el supuesto de tributación conjunta, este requisito se entenderá cumplido si la renta de la unidad familiar no excede de 60.500 euros.
+3. Cuando dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+La deducción y el límite a la misma en el periodo impositivo en el que el niño cumpla los 3 años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+4. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del número de identificación fiscal de la guardería autorizada y del importe abonado en el periodo impositivo.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.9 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica, con efectos desde el 1 de enero de 2023, el apartado 2 por la disposición final 10.2 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011
+Se modifica, con efectos desde el 1 de enero de 2017, por la disposición final 8.9 de la Ley 7/2017, de 27 de diciembre. Ref. BOE-A-2018-1684
+Se modifica el apartado 2 por el art. 45.7 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 12. Deducción por gastos de custodia en guarderías.
+1. Por los descendientes menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 18% de las cantidades satisfechas en el periodo impositivo por los gastos de custodia en guarderías autorizadas para su apertura y funcionamiento, con un máximo de 530 euros anuales por cada descendiente.
+Se asimilan a descendientes aquellas personas vinculadas con el contribuyente por razón de tutela o acogimiento no remunerado, en los términos previstos en la legislación vigente.
+Los gastos citados se deberán justificar a través de factura que debe cumplir todas las condiciones establecidas en el reglamento por el que se regulan las obligaciones de facturación aprobado por el Real Decreto 1619/2012, de 30 de noviembre. La factura recibida por el contribuyente deberá conservarse durante el plazo de prescripción, admitiéndose copia de esta en el supuesto de que dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta.
+2. Son requisitos, para poder practicar esta deducción, que los contribuyentes no hayan obtenido rentas por importe superior a 46.455 euros en el periodo impositivo. En el supuesto de tributación conjunta, este requisito se entenderá cumplido si la renta de la unidad familiar no excede de 61.770 euros.
+3. Cuando dos o más contribuyentes tengan derecho a la deducción y no opten, o no puedan optar, por la tributación conjunta, su importe se prorrateará entre ellos por partes iguales.
+La deducción y el límite a la misma en el periodo impositivo en el que el niño cumpla los 3 años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+4. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del número de identificación fiscal de la guardería autorizada y del importe abonado en el periodo impositivo.
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.8 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.9 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica, con efectos desde el 1 de enero de 2023, el apartado 2 por la disposición final 10.2 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011
+Se modifica, con efectos desde el 1 de enero de 2017, por la disposición final 8.9 de la Ley 7/2017, de 27 de diciembre. Ref. BOE-A-2018-1684
+Se modifica el apartado 2 por el art. 45.7 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a13 :: Artículo 13 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a13
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 13. Deducción por familia numerosa.
+1. El contribuyente que posea, a la fecha del devengo del impuesto, el título de familia numerosa, expedido por el órgano competente en materia de servicios sociales del Gobierno de Canarias o por los órganos correspondientes del Estado o de otras Comunidades Autónomas, podrá deducirse las siguientes cantidades según corresponda:
+— 200 euros, cuando se trate de familia numerosa de categoría general.
+— 400 euros, cuando se trate de familia numerosa de categoría especial.
+Cuando alguno de los cónyuges o descendientes a los que sea de aplicación el mínimo personal y familiar del impuesto tenga un grado de minusvalía física, psíquica o sensorial igual o superior al 65 por 100, la deducción anterior será de 500 y 1.000 euros, respectivamente.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+Esta deducción se practicará por el contribuyente con quien convivan los restantes miembros de la familia numerosa. Cuando éstos convivan con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno.
+Esta deducción es compatible con las relativas al nacimiento o adopción de un hijo.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 13. Deducción por familia numerosa.
+1. El contribuyente que posea, a la fecha del devengo del impuesto, el título de familia numerosa, expedido por el órgano competente en materia de servicios sociales del Gobierno de Canarias o por los órganos correspondientes del Estado o de otras Comunidades Autónomas, podrá deducirse las siguientes cantidades según corresponda:
+— 200 euros, cuando se trate de familia numerosa de categoría general.
+— 400 euros, cuando se trate de familia numerosa de categoría especial.
+Cuando alguno de los cónyuges o descendientes a los que sea de aplicación el mínimo personal y familiar del impuesto tenga un grado de minusvalía física, psíquica o sensorial igual o superior al 65 por 100, la deducción anterior será de 500 y 1.000 euros, respectivamente.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+Esta deducción se practicará por el contribuyente con quien convivan los restantes miembros de la familia numerosa. Cuando éstos convivan con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno.
+Esta deducción es compatible con las relativas al nacimiento o adopción de un hijo.
+3. Sólo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 39.000 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 52.000 euros.
+Se añade el apartado 3 por el art. 45.8 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2019-01-01 publicada_en=BOE-A-2019-860 (2018-12-31)
+Artículo 13. Deducción por familia numerosa.
+1. El contribuyente que posea, a la fecha del devengo del impuesto, el título de familia numerosa, expedido por el órgano competente en materia de servicios sociales del Gobierno de Canarias o por los órganos correspondientes del Estado o de otras comunidades autónomas, podrá deducirse las siguientes cantidades según corresponda:
+– 450 euros, cuando se trate de familia numerosa de categoría general.
+– 600 euros, cuando se trate de familia numerosa de categoría especial.
+Cuando alguno de los cónyuges o descendientes a los que sea de aplicación el mínimo personal y familiar del impuesto tenga un grado de minusvalía física, psíquica o sensorial igual o superior al 65 por 100, la deducción anterior será de 1.000 y 1.100 euros, respectivamente.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+Esta deducción se practicará por el contribuyente con quien convivan los restantes miembros de la familia numerosa. Cuando estos convivan con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno.
+Esta deducción es compatible con las relativas al nacimiento o adopción de un hijo.
+Se modifica por la disposición final 8.1 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se añade el apartado 3 por el art. 45.8 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 13. Deducción por familia numerosa.
+1. El contribuyente que posea, a la fecha de devengo del impuesto, el título de familia numerosa, expedido por el órgano competente en materia de servicios sociales del Gobierno de Canarias o por los órganos correspondientes del Estado o de otras comunidades autónomas, podrá deducirse las siguientes cantidades según corresponda:
+– 597 euros, cuando se trate de familia numerosa de categoría general.
+– 796 euros, cuando se trate de familia numerosa de categoría especial.
+Cuando alguno de los cónyuges o descendientes a quienes sea de aplicación el mínimo personal y familiar del impuesto tenga un grado de minusvalía física, psíquica o sensorial igual o superior al 65 %, la deducción anterior será de 1.326 y 1.459 euros, respectivamente.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+Esta deducción se practicará por el contribuyente con quien conviva el resto de miembros de la familia numerosa. Cuando estos convivan con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno.
+Esta deducción es compatible con las relativas al nacimiento o adopción de un hijo.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.10 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por la disposición final 8.1 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se añade el apartado 3 por el art. 45.8 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 13. Deducción por familia numerosa.
+1. El contribuyente que posea, a la fecha de devengo del impuesto, el título de familia numerosa, expedido por el órgano competente en materia de servicios sociales del Gobierno de Canarias o por los órganos correspondientes de otras comunidades autónomas, podrá deducirse las siguientes cantidades según corresponda:
+– 597 euros, cuando se trate de familia numerosa de categoría general.
+– 796 euros, cuando se trate de familia numerosa de categoría especial.
+Cuando alguno de los cónyuges o descendientes a quienes sea de aplicación el mínimo personal y familiar del impuesto tenga un grado de minusvalía física, psíquica o sensorial igual o superior al 65%, la deducción anterior será de 1.326 y 1.459 euros, respectivamente.
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas. Esta deducción se practicará por el contribuyente con quien conviva el resto de miembros de la familia numerosa. Cuando estos convivan con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno. Esta deducción es compatible con las relativas al nacimiento o adopción de un hijo.
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.9 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.10 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por la disposición final 8.1 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se añade el apartado 3 por el art. 45.8 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta adicción tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a15 :: Artículo 15 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a15
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 15. Deducción por alquiler de vivienda habitual.
+Los contribuyentes podrán deducirse el 15 por 100 de las cantidades satisfechas en el período impositivo, con un máximo de 500 euros anuales, por el alquiler de su vivienda habitual, siempre que concurran los siguientes requisitos:
+a) Que no hayan obtenido rentas superiores a 20.000 euros en el período impositivo. Este importe se incrementará en 10.000 euros en el supuesto de opción por la tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por 100 de las rentas obtenidas en el período impositivo.
+c) A estos efectos el concepto de vivienda habitual será el contenido en la correspondiente Ley del Impuesto sobre la Renta de las Personas Físicas.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 15. Deducción por alquiler de vivienda habitual.
+1. Los contribuyentes podrán deducirse el 15 por 100 de las cantidades satisfechas en el período impositivo, con un máximo de 500 euros anuales, por el alquiler de su vivienda habitual, siempre que concurran los siguientes requisitos:
+a) Que no hayan obtenido rentas superiores a 20.000 euros en el período impositivo. Este importe se incrementará en 10.000 euros en el supuesto de opción por la tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por 100 de las rentas obtenidas en el período impositivo.
+A estos efectos el concepto de vivienda habitual será el contenido en la correspondiente Ley del Impuesto sobre la Renta de las Personas Físicas.
+2. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del NIF del arrendador, de la identificación catastral de la vivienda habitual y del canon arrendaticio anual.
+Se modifica por el art. 45.9 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2018-12-05 publicada_en=BOE-A-2019-283 (2018-12-04)
+Artículo 15. Deducción por alquiler de vivienda habitual.
+1. Los contribuyentes podrán deducirse el 20% de las cantidades satisfechas en el período impositivo, con un máximo de 600 euros anuales, por el alquiler de su vivienda habitual, siempre que concurran los siguientes requisitos:
+a) Que no hayan obtenido rentas superiores a 20.000 euros en el período impositivo. Este importe se incrementará en 10.000 euros en el supuesto de opción por la tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10% de las rentas obtenidas en el período impositivo que a estos efectos se descontará, si lo hubiere, el importe de las subvenciones que por este concepto hubiera percibido el arrendatario.
+A estos efectos el concepto de vivienda habitual será el contenido en la correspondiente Ley del impuesto sobre la renta de las personas físicas.
+2. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del NIF del arrendador, de la identificación catastral de la vivienda habitual y del canon arrendaticio anual.
+Se modifica por el art. 1.2 de la Ley 4/2018, de 30 de noviembre. Ref. BOE-A-2019-283
+Se modifica por el art. 45.9 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2024-01-01 publicada_en=BOE-A-2024-10011 (2023-12-30)
+Artículo 15. Deducción por alquiler de vivienda habitual.
+1. Los contribuyentes podrán deducirse el 20% de las cantidades satisfechas en el período impositivo, con un máximo de 600 euros anuales, por el alquiler de su vivienda habitual, siempre que concurran los siguientes requisitos:
+a) Que no hayan obtenido rentas superiores a 20.000 euros en el período impositivo. Este importe se incrementará en 10.000 euros en el supuesto de opción por la tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10% de las rentas obtenidas en el período impositivo que a estos efectos se descontará, si lo hubiere, el importe de las subvenciones que por este concepto hubiera percibido el arrendatario.
+A estos efectos se entiende por vivienda habitual aquella en la que resida el contribuyente por un plazo superior a un año.
+2. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del NIF del arrendador, de la identificación catastral de la vivienda habitual y del canon arrendaticio anual.
+Se modifica, con efectos desde el 1 de enero de 2023, el último párrafo del apartado 1 por la disposición final 10.3 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011
+Se modifica por el art. 1.2 de la Ley 4/2018, de 30 de noviembre. Ref. BOE-A-2019-283
+Se modifica por el art. 45.9 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 15. Deducción por alquiler de vivienda habitual.
+1. Los contribuyentes podrán deducirse el 24 % de las cantidades satisfechas en el periodo impositivo, con un máximo de 740 euros anuales, por el alquiler de su vivienda habitual, siempre que concurran los siguientes requisitos:
+a) Que no hayan obtenido rentas superiores a 45.500 euros en el periodo impositivo. Este importe se incrementará en 15.000 euros en el supuesto de opción por la tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 % de las rentas obtenidas en el periodo impositivo, que a estos efectos se descontará, si lo hubiere, en el importe de las subvenciones que por este concepto hubiera percibido el arrendatario.
+El importe de la deducción prevista tendrá un máximo de 760 euros anuales si el contribuyente tiene una edad inferior a 40 años o una edad igual o superior a 75 años y cumple los anteriores requisitos.
+A estos efectos, se entiende por vivienda habitual aquella en la que resida el contribuyente por un plazo superior a un año.
+2. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del número de identificación fiscal del arrendador, de la identificación catastral de la vivienda habitual y del canon arrendaticio anual.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.14 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica, con efectos desde el 1 de enero de 2023, el último párrafo del apartado 1 por la disposición final 10.3 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011
+Se modifica por el art. 1.2 de la Ley 4/2018, de 30 de noviembre. Ref. BOE-A-2019-283
+Se modifica por el art. 45.9 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 15. Deducción por alquiler de vivienda habitual.
+1. Los contribuyentes podrán deducirse el 24% de las cantidades satisfechas en el periodo impositivo, con un máximo de 740 euros anuales, por el alquiler de su vivienda habitual, siempre que concurran los siguientes requisitos:
+a) Que no hayan obtenido rentas superiores a 46.455 euros en el periodo impositivo.
+Este importe se incrementará en 15.315 euros en el supuesto de opción por la tributación conjunta.
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10% de las rentas obtenidas en el periodo impositivo, que a estos efectos se descontará, si lo hubiere, en el importe de las subvenciones que por este concepto hubiera percibido el arrendatario.
+El importe de la deducción prevista tendrá un máximo de 760 euros anuales si el contribuyente tiene una edad inferior a 40 años o una edad igual o superior a 75 años y cumple los anteriores requisitos.
+A estos efectos, se entiende por vivienda habitual aquella en la que resida el contribuyente por un plazo superior a un año.
+2. La aplicación de la presente deducción queda condicionada a la declaración por parte del contribuyente del número de identificación fiscal del arrendador, de la identificación catastral de la vivienda habitual y del canon arrendaticio anual.
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.12 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.14 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica, con efectos desde el 1 de enero de 2023, el último párrafo del apartado 1 por la disposición final 10.3 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011
+Se modifica por el art. 1.2 de la Ley 4/2018, de 30 de noviembre. Ref. BOE-A-2019-283
+Se modifica por el art. 45.9 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a18 :: Artículo 18 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a18
+--- VERSION fecha_vigencia=2009-04-23 publicada_en=BOE-A-2009-90008 (2009-04-23)
+Artículo 18. Límites.
+La suma de las deducciones previstas en este Capítulo aplicadas sobre la cuota íntegra autonómica en ningún caso podrá superar el importe de la misma.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 18. Límites.
+1. La suma de las deducciones previstas en este capítulo aplicadas sobre la cuota íntegra autonómica en ningún caso podrá superar el importe de la misma.
+2. Sobre un mismo bien no se podrá aplicar más de una de las deducciones previstas en el presente capítulo.
+Se modifica por el art. 45.11 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 18. Límites.
+1. La suma de las deducciones previstas en este capítulo aplicadas sobre la cuota íntegra autonómica en ningún caso podrá superar el importe de esta.
+2. Sobre un mismo bien, por parte de un mismo contribuyente no se podrá aplicar más de una de las deducciones previstas en el presente capítulo.
+3. Las deducciones a la cuota íntegra autonómica reguladas en el presente texto refundido se minorarán en el importe de las ayudas concedidas por las Administraciones públicas en el periodo impositivo de que se trate, que cubran la totalidad o parte de los gastos que dan derecho a la deducción.
+Lo establecido en este apartado será aplicable exclusivamente cuando la ayuda tenga la consideración de renta exenta a los efectos del impuesto sobre la renta de las personas físicas.
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.22 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por el art. 45.11 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+--- VERSION fecha_vigencia=2025-02-05 publicada_en=BOE-A-2025-7592 (2025-02-04)
+Artículo 18. Límites.
+1. La suma de las deducciones previstas en este capítulo aplicadas sobre la cuota íntegra autonómica en ningún caso podrá superar el importe de la misma.
+2. Sobre un mismo bien, por parte de un mismo contribuyente, no se podrá aplicar más de una de las deducciones previstas en el presente capítulo.
+3. Las bases de las deducciones a la cuota íntegra autonómica reguladas en el presente texto refundido, se minorarán en el importe de las ayudas concedidas por las Administraciones Públicas en el periodo impositivo de que se trate, que cubran la totalidad o parte de los gastos que dan derecho a la deducción.
+Lo establecido en este apartado será aplicable cuando la ayuda tenga la consideración de renta exenta a los efectos del Impuesto sobre la Renta de las Personas Físicas.
+Se modifica, con efectos desde el 1 de enero de 2024, por el art. 1.4 del Decreto-ley 1/2025, de 3 de febrero. Ref. BOE-A-2025-7592
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.22 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por el art. 45.11 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+
+=== BLOCK a18bis :: Artículo 18 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a18bis
+--- VERSION fecha_vigencia=2011-12-31 publicada_en=BOE-A-2012-1256 (2011-12-30)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a que se refiere el artículo 74 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, en redacción dada por la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, será la siguiente con efectos desde el 1 de enero de 2011:
+Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable porcentaje
+0 | 0 | 17.707,20 | 12
+17.707,20 | 2.124,86 | 15.300,00 | 14
+33.007,20 | 4.266,86 | 20.400,00 | 18,5
+53.407,20 | 8.040,86 | En adelante | 21,5
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+--- VERSION fecha_vigencia=2012-07-01 publicada_en=BOE-A-2012-9282 (2012-06-26)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a que se refiere el artículo 74.1 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, en redacción dada por la Ley 39/2010, de 22 de diciembre, de Presupuestos Generales del Estado para el año 2011, será la siguiente:
+Base liquidable hasta euros | Cuota íntegra euros | Resto base liquidable hasta euros | Tipo aplicable porcentaje
+0,00 | 0,00 | 17.707,20 | 12,00
+17.707,20 | 2.124,86 | 15.300,00 | 14,00
+33.007,20 | 4.266,86 | 20.400,00 | 18,50
+53.407,20 | 8.040,86 | En adelante | 22,58
+Se modifica por el art. 45.12 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1113 (2014-12-31)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a que se refiere el artículo 74.1 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, en redacción dada por la Ley 39/2010, de 22 de diciembre, de Presupuestos Generales del Estado para el año 2011, será la siguiente:
+Tramos | Base liquidable (desde euros) | Cuota íntegra | Resto base liquidable (hasta euros) | Tipo aplicable (%)
+1 | 0 | 0 | 12.450,00 | 9,5
+2 | 12.450,01 | 1.182,75 | 5.257,20 | 12,00
+3 | 17.707,21 | 1.813,61 | 15.300,00 | 14,00
+4 | 33.007,21 | 3.955,61 | 20.400,00 | 18,50
+5 | 53.407,21 | 7.729,61 | 36.592,80 | 23,50
+6 | 90.000,01 | 16.328,92 | en adelante | 24,00
+Se modifica por la disposición final 2.1 de la Ley 11/2014, de 26 de diciembre. Ref. BOE-A-2015-1113.
+Se modifica por el art. 45.12 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+--- VERSION fecha_vigencia=2019-01-01 publicada_en=BOE-A-2019-860 (2018-12-31)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a que se refiere el artículo 74.1 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las Leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, será la siguiente:
+Tramos | Base liquidable (desde euros) | Cuota íntegra | Resto base liquidable (hasta euros) | Tipo aplicable (%)
+1 | 0 | 0 | 12.450,00 | 9,00
+2 | 12.450,01 | 1.120.50 | 5.257,20 | 11,50
+3 | 17.707,21 | 1.725,08 | 15.300,00 | 14,00
+4 | 33.007,21 | 3.867,08 | 20.400,00 | 18,50
+5 | 53.407,21 | 7.641,08 | 36.592,80 | 23,50
+6 | 90.000,01 | 16.240,39 | En adelante | 24,00
+Se modifica por la disposición final 8.2 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se modifica por la disposición final 2.1 de la Ley 11/2014, de 26 de diciembre. Ref. BOE-A-2015-1113.
+Se modifica por el art. 45.12 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+--- VERSION fecha_vigencia=2020-01-01 publicada_en=BOE-A-2020-1566 (2019-12-31)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a que se refiere el artículo 74.1 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, en redacción dada por la Ley 39/2010, de 22 de diciembre, de Presupuestos Generales del Estado para el año 2011, será la siguiente:
+Tramos | Base liquidable (desde euros) | Cuota íntegra | Resto base liquidable (hasta euros) | Tipo aplicable (%)
+1 | 0 | 0 | 12.450,00 | 9,00
+2 | 12.450,01 | 1.120,50 | 5.257,20 | 11,50
+3 | 17.707,21 | 1.725,08 | 15.300,00 | 14,00
+4 | 33.007,21 | 3.867,08 | 20.400,00 | 18,50
+5 | 53.407,21 | 7.641,08 | 36.592,80 | 23,50
+6 | 90.000,01 | 16.240,39 | 30.000,00 | 25,00
+7 | 120.000,01 | 23.740,39 | en adelante | 26,00
+Se modifica por la disposición final 7.6 de la Ley 19/2019, de 30 de diciembre. Ref. BOE-A-2020-1566
+Se modifica por la disposición final 8.2 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se modifica por la disposición final 2.1 de la Ley 11/2014, de 26 de diciembre. Ref. BOE-A-2015-1113.
+Se modifica por el art. 45.12 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a que se refiere el artículo 74.1 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, en redacción dada por la Ley 39/2010, de 22 de diciembre, de Presupuestos Generales del Estado para el año 2011, será la siguiente:
+Tramos | Base liquidable (desde euros) | Cuota íntegra (en euros) | Resto base liquidable (hasta euros) | Tipo aplicable (%)
+1 | 0 | 0 | 13.465 | 9,00 %
+2 | 13.465 | 1.211,85 | 5.557 | 11,50 %
+3 | 19.022 | 1.850,91 | 16.163 | 14,00 %
+4 | 35.185 | 4.113,73 | 21.197 | 18,50 %
+5 | 56.382 | 8.035,17 | 34.968 | 23,50 %
+6 | 91.350 | 16.252,65 | 29.850 | 25,00 %
+7 | 121.200 | 23.715,15 | en adelante | 26,00 %
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.23 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por la disposición final 7.6 de la Ley 19/2019, de 30 de diciembre. Ref. BOE-A-2020-1566
+Se modifica por la disposición final 8.2 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se modifica por la disposición final 2.1 de la Ley 11/2014, de 26 de diciembre. Ref. BOE-A-2015-1113.
+Se modifica por el art. 45.12 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+--- VERSION fecha_vigencia=2026-01-01 publicada_en=BOE-A-2026-7560 (2025-12-29)
+Artículo 18 bis. Escala autonómica.
+La escala autonómica aplicable a la base liquidable general, a la que se refiere el artículo 74.1 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, en redacción dada por la Ley 39/2010, de 22 de diciembre, de Presupuestos Generales del Estado para el año 2011, será la siguiente:
+Tramos | Base liquidable – Desde euros | Cuota íntegra – En euros | Resto base liquidable – Hasta euros | Tipo aplicable – %
+1 | 0 | 0 | 13.748,00 | 9,00
+2 | 13.748,00 | 1.237,32 | 5.674,00 | 11,50
+3 | 19.422,00 | 1.889,83 | 16.502,00 | 14,00
+4 | 35.924,00 | 4.200,11 | 21.642,00 | 18,50
+5 | 57.566,00 | 8.203,88 | 35.702,00 | 23,50
+6 | 93.268,00 | 16.593,85 | 30.477,00 | 25,00
+7 | 123.745,00 | 24.213,1 | en adelante | 26,00
+Se modifica, con efectos de 1 de enero de 2025, por la disposición final 11.17 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560
+Se modifica, con efectos desde el 1 de enero de 2024, por la disposición final 10.23 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Se modifica por la disposición final 7.6 de la Ley 19/2019, de 30 de diciembre. Ref. BOE-A-2020-1566
+Se modifica por la disposición final 8.2 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860
+Se modifica por la disposición final 2.1 de la Ley 11/2014, de 26 de diciembre. Ref. BOE-A-2015-1113.
+Se modifica por el art. 45.12 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.
+Esta modificación tiene efectos desde el 1 de enero de 2012, según establece la disposición final 9.2.
+Se añade por el art. 3.4 de la Ley 11/2011, de 28 de diciembre. Ref. BOE-A-2012-1256#a3.
+
+=== BLOCK a1-11 :: Artículo 18 quater  :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOC-j-2009-90008/texto/bloque/a1-11
+--- VERSION fecha_vigencia=2025-01-01 publicada_en=BOE-A-2025-4913 (2024-12-30)
+Artículo 18 quater. Mínimo del contribuyente y por descendientes, ascendientes y discapacidad.
+Uno. Mínimo del contribuyente.
+Para el cálculo del gravamen autonómico de la Comunidad Autónoma de Canarias se aplicarán los siguientes importes de mínimo del contribuyente en sustitución de los establecidos en el artículo 57 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio:
+a) El mínimo del contribuyente será, con carácter general, de 5.606 euros anuales.
+b) Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.162 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.414 euros anuales.
+Dos. Mínimo por descendientes.
+Para el cálculo del gravamen autonómico de la Comunidad Autónoma de Canarias se aplicarán los siguientes importes de mínimo por descendientes en sustitución de los establecidos en el artículo 58 de la Ley 35/2006, de 28 de noviembre:
+a) 2.424 euros anuales por el primer descendiente que genere derecho a la aplicación del mínimo por descendientes.
+b) 2.727 euros anuales por el segundo.
+c) 4.040 euros anuales por el tercero.
+d) 4.545 euros anuales por el cuarto y siguientes.
+Cuando el descendiente sea menor de 3 años, la cuantía que corresponda al mínimo por descendientes, de las indicadas en este artículo, se aumentará en 2.828 euros anuales.
+Tres. Mínimo por ascendientes.
+Para el cálculo del gravamen autonómico de la Comunidad Autónoma de Canarias se aplicarán los siguientes importes de mínimo por ascendientes en sustitución de los establecidos en el artículo 59 de la Ley 35/2006, de 28 de noviembre:
+a) 1.162 euros anuales por cada ascendiente que genere derecho a la aplicación del mínimo por ascendientes.
+b) Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere la letra anterior se aumentará en 1.414 euros anuales.
+Cuatro. Mínimo por discapacidad.
+Para el cálculo del gravamen autonómico de la Comunidad Autónoma de Canarias se aplicarán los siguientes importes de mínimo por discapacidad en sustitución de los establecidos en el artículo 60 de la Ley 35/2006, de 28 de noviembre:
+a) El mínimo por discapacidad del contribuyente será de 3.030 euros anuales cuando sea una persona que acredite un grado de discapacidad igual o superior al 33 % y 9.090 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 %.
+b) Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.030 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 %.
+c) El mínimo por discapacidad de ascendientes o descendientes será de 3.030 euros anuales por cada uno de los descendientes o ascendientes que generen derecho a la aplicación del mínimo al que se refieren los artículos 58 y 59 de la Ley 35/2006, de 28 de noviembre, que sean personas con discapacidad, cualquiera que sea su edad. El mínimo será de 9.090 euros anuales, por cada uno de ellos que acrediten un grado de discapacidad igual o superior al 65 %.
+d) Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.030 euros anuales por cada ascendiente o descendiente que acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 %.
+Se añade, con efectos desde el 1 de enero de 2024, por la disposición final 10.24 de la Ley 5/2024, de 26 de diciembre. Ref. BOE-A-2025-4913
+Redactado conforme al apartado tercero de la corrección de errores publicada en el BOC núm. 38, de 24 de febrero de 2025. Ref. BOE-A-2025-5521
+

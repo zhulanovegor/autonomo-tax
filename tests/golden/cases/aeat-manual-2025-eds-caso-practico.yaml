@@ -1,0 +1,50 @@
+id: aeat-manual-2025-eds-caso-practico
+source: {doc: "Manual práctico Renta 2025 — Actividades económicas EDS, Caso práctico (médico radiólogo, simplificada)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/caso-practico.html", locator: "Caso práctico > Solución (tabla)"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "state_only"
+  modalidad: "estimacion_directa_simplificada"
+  actividad: "profesional"
+  plantilla_empleados: 1
+  ingresos_registrados: 
+    honorarios: 124000
+    conferencias_y_publicaciones: 10800
+    variacion_existencias_incremento: 3000
+  autoconsumo_a_precio_mercado: 
+    radiografias: 10
+    precio_unitario: 60
+  gastos_registrados: 
+    sueldos_y_salarios: 18900
+    seguridad_social_empleada: 5900
+    reta_titular: 3300
+    compras_material: 19000
+    gastos_financieros: 1100
+    amortizacion_local: 2900
+    amortizacion_equipamiento: 5000
+    iva_soportado_no_deducible: 1600
+    tributos_no_estatales: 1700
+    congreso: 1000
+    libros_revistas: 1300
+    suministros: 7800
+    limpieza: 4500
+    reparaciones_conservacion: 3800
+    comunidad: 1700
+  sueldo_conyuge_no_deducible: 1200
+  existencias_iniciales: 13100
+  existencias_finales: 16100
+  ingresos_extraordinarios_venta_local_excluidos: 80900
+  gastos_extraordinarios_venta_equipos_excluidos: 7200
+  otras_rentas_no_exentas: 1500
+  inicio_actividad_32_3: false
+  reduccion_32_2_aplicable: false
+expected:
+  ingresos: 138400
+  gastos_deducibles: 78300
+  gastos_dificil_justificacion: 2000
+  rendimiento_neto: 58100
+  rendimiento_neto_reducido: 58100
+tolerance: 1.0
+quote: "Total ingresos 138.400 (valores fiscales); Total gastos 78.300; Conjunto de provisiones deducibles y gastos de difícil justificación 2.000; Rendimiento neto 58.100; Rendimiento neto reducido 58.100. Nota (9): \"5% (138.400 – 78.300) = 3.005 euros\" por lo que se aplica el límite de 2.000 euros."
+notes: "Cap de 2.000 EUR de provisiones/difícil justificación aplicado (5% sin tope = 3.005). Las notas (10) y (11) de la fuente dicen 61.400 pero eso es una errata de la fuente: la tabla es internamente consistente (138.400-78.300-2.000=58.100); se usa la tabla. Se excluyen ingresos/gastos extraordinarios (ganancias patrimoniales). RETA 3.300 deducible. IVA soportado es gasto por actividad exenta (no deducible como IVA)."
+skip_reason: null

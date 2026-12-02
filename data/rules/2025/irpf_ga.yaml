@@ -1,0 +1,381 @@
+# Generated 2026-12-02 by rules-agent-regions from the saved BOE snapshots in sources/boe/ (prefix GA_).
+# Every quote was taken line by line from the consolidated version in force at 31 December of the tax year.
+# Region: Galicia (ga). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md and docs/CONTRACT.md §8.
+year: 2025
+area: irpf_ga
+params:
+  irpf.ga.general_scale:
+    value:
+    - up_to: 12985.35
+      rate: 0.09
+    - up_to: 21068.6
+      rate: 0.1165
+    - up_to: 35200
+      rate: 0.149
+    - up_to: 60000
+      rate: 0.184
+    - up_to: null
+      rate: 0.225
+    unit: brackets
+    source:
+      boe_id: BOE-A-2011-18161
+      article: art. 4 (escala autonómica)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a4
+      file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+      block: a4
+      version: '2023-01-01'
+      quote: |-
+        0,00 | 0,00 | 12.985,35 | 9,00 %
+        12.985,35 | 1.168,68 | 8.083,25 | 11,65 %
+        21.068,60 | 2.110,38 | 14.131,40 | 14,90 %
+        35.200,00 | 4.215,96 | 24.800,00 | 18,40 %
+        60.000,00 | 8.779,16 | En adelante | 22,50 %
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Re-fetched from BOE API: art. 4 a4 v2023-01-01 (Ley 7/2022). Quote present (list-form art. 4 table) in fresh text of version in force at 31-12-2025; every bound/rate in value equals the table; cuotas íntegras recomputed cumulatively at all bounds: OK."
+    note: Scale in the version of 2023-01-01 (Ley 7/2022, de 27 de diciembre, art. 1, efectos desde 1-1-2022); no later amendment of art. 4 in the consolidated text at 2026-12-02, so it applies to 2025, 2026 and 2027 (the 2026 law Ley 5/2025 and the 2025 law Ley 5/2024 did not touch it).
+  irpf.ga.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh LIRPF art. 76 (a76) v2024-12-22 (Ley 7/2024 DF 7.2, efectos 1-1-2025) is the version in force at 31-12-2025; quote present; bounds/rates equal; cuotas recomputed (570/5.190/22.440/35.940): OK."
+    note: Autonomic savings scale is fixed by state law for all common-regime regions (no own savings scale). State (art. 66) + autonomic (art. 76) = 19/21/23/27/30%.
+  irpf.ga.min_taxpayer:
+    value:
+      base: 5789
+      over_65: 1199
+      over_75: 1460
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2011-18161
+      article: art. 4 bis (mínimo personal y familiar propio; Ley 7/2022 art. 2, efectos 1-1-2022)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a4-2
+      file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+      block: a4-2
+      version: '2023-01-01'
+      quote: a) Con carácter general, 5.789 euros anuales.
+      quote_more:
+      - b) Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.199 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.460 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Galicia art. 4 bis (a4-2) v2023-01-01 (Ley 7/2022, efectos 1-1-2022): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Galicia fixes its own amounts for the autonomic scale (art. 4 bis; they replace the state arts. 57-60 for the tramo autonómico, art. 56.3 LIRPF). over_65 / over_75 are the ADDITIONAL amounts.
+  irpf.ga.min_descendants:
+    value:
+      first: 2503
+      second: 2816
+      third: 4172
+      fourth_plus: 4694
+      under_3_extra: 2920
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2011-18161
+      article: art. 4 bis (mínimo personal y familiar propio; Ley 7/2022 art. 2, efectos 1-1-2022)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a4-2
+      file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+      block: a4-2
+      version: '2023-01-01'
+      quote: 1.º 2.503 euros anuales por el primer descendiente.
+      quote_more:
+      - 2.º 2.816 euros anuales por el segundo descendiente.
+      - 3.º 4.172 euros anuales por el tercer descendiente.
+      - 4.º 4.694 euros anuales por el cuarto descendiente y siguientes.
+      - b) Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado a) anterior se aumentará en 2.920 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Galicia art. 4 bis (a4-2) v2023-01-01 (Ley 7/2022, efectos 1-1-2022): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Galicia fixes its own amounts for the autonomic scale (art. 4 bis; they replace the state arts. 57-60 for the tramo autonómico, art. 56.3 LIRPF).
+  irpf.ga.min_ascendants:
+    value:
+      over_65: 1199
+      over_75: 1460
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2011-18161
+      article: art. 4 bis (mínimo personal y familiar propio; Ley 7/2022 art. 2, efectos 1-1-2022)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a4-2
+      file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+      block: a4-2
+      version: '2023-01-01'
+      quote: a) En el supuesto previsto en el apartado 1 del artículo 59 de la Ley 35/2006, de 28 de noviembre, 1.199 euros anuales.
+      quote_more:
+      - b) Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado a) anterior se aumentará en 1.460 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Galicia art. 4 bis (a4-2) v2023-01-01 (Ley 7/2022, efectos 1-1-2022): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Galicia fixes its own amounts for the autonomic scale (art. 4 bis; they replace the state arts. 57-60 for the tramo autonómico, art. 56.3 LIRPF).
+  irpf.ga.min_disability:
+    value:
+      d33: 3129
+      d65: 9387
+      assistance: 3129
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2011-18161
+      article: art. 4 bis (mínimo personal y familiar propio; Ley 7/2022 art. 2, efectos 1-1-2022)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a4-2
+      file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+      block: a4-2
+      version: '2023-01-01'
+      quote: 1.º 3.129 euros anuales cuando el contribuyente sea una persona con discapacidad y 9.387 euros anuales cuando el contribuyente acredite un grado de discapacidad igual o superior al 65 %.
+      quote_more:
+      - 2.º En el supuesto previsto en el párrafo segundo del apartado 1 del artículo 60 de la Ley 35/2006, de 28 de noviembre, los mínimos regulados en este apartado se aumentarán en 3.129 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Galicia art. 4 bis (a4-2) v2023-01-01 (Ley 7/2022, efectos 1-1-2022): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Galicia fixes its own amounts for the autonomic scale (art. 4 bis; they replace the state arts. 57-60 for the tramo autonómico, art. 56.3 LIRPF). Same amounts per disabled ascendant/descendant (art. 4 bis.4.b).
+  irpf.ga.deductions:
+    value:
+    - id: ga_ded_nacimiento_adopcion
+      name: Deducción por nacimiento o adopción de hijos
+      amount_or_pct:
+        per_child_base_above_22000: 300
+        per_child_base_up_to_22000: 360
+        second_child_up_to_22000: 1200
+        third_or_more_up_to_22000: 2400
+        multiple_birth_above_22000_per_child: 360
+        rural_increase_pct: 0.2
+        disability_33_or_more: importes duplicados
+      limit:
+        also_next_two_years: true
+        following_years_mid_band_amount: 300
+      income_limit:
+        measure: base imponible total menos mínimos personal y familiar
+        year_of_birth_low_band_max: 22000
+        following_years_max: 31000
+      conditions:
+      - Hijo nacido o adoptado en el periodo que conviva con el contribuyente en el devengo
+      - Se extiende a los dos periodos siguientes si convive con el contribuyente en cada devengo
+      - 'Con ambos progenitores: por partes iguales en cada declaración'
+      - 'Municipios de menos de 5.000 habitantes (y fusionados): +20 %'
+      - 'Nacido o adoptado con discapacidad >= 33 %: cuantías duplicadas'
+      article: art. 5.Dos
+      source:
+        boe_id: BOE-A-2011-18161
+        article: art. 5.Dos
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a5
+        file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+        block: a5
+        version: '2025-01-01'
+        quote: '1. El contribuyente podrá deducir de la cuota íntegra autonómica por cada hijo nacido o adoptado en el período impositivo, que conviva con el contribuyente en la fecha de devengo del impuesto, la siguiente cuantía:'
+        quote_more:
+        - a) 300 euros, siempre que la base imponible total menos los mínimos personal y familiar para los efectos del IRPF sea mayor o igual de 22.000,01 euros. En caso de parto múltiple, esta deducción ascenderá a 360 euros por cada hijo.
+        - b) 360 euros, siempre que la base imponible total menos los mínimos personal y familiar para los efectos del IRPF sea menor o igual a 22.000 euros. Esta cuantía será de 1.200 euros si se trata del segundo hijo y de 2.400 si se trata del tercer hijo o siguientes.
+        - La cuantía se incrementará en un 20 % para los contribuyentes residentes en municipios de menos de 5.000 habitantes y en los resultantes de procedimientos de la fusión o incorporación.
+        - a) 300 euros, siempre que la base imponible total menos los mínimos personal y familiar para los efectos del IRPF esté comprendida entre 22.000,01 y 31.000 euros.
+        - 4. Las cuantías fijadas por esta deducción se duplicarán en el caso de que el nacido o adoptado tenga reconocido un grado de discapacidad igual o superior al 33 %.
+    - id: ga_ded_familias_con_hijos_numerosa
+      name: Deducción para familias con hijos e hijas (dos descendientes) y familia numerosa
+      amount_or_pct:
+        two_descendants: 250
+        large_family_up_to_two_children: 250
+        large_family_special_category: 400
+        large_family_extra_per_child_beyond_two: 250
+        disability_65_or_more: importes duplicados
+      limit: null
+      income_limit: null
+      conditions:
+      - Dos descendientes que den derecho al mínimo por descendientes, o título de familia numerosa en el devengo
+      - Si el contribuyente o algún descendiente tiene discapacidad >= 65 %, las deducciones se duplican
+      - 'Varios contribuyentes con derecho: prorrateo por partes iguales'
+      - Las deducciones del apartado son incompatibles entre sí
+      article: art. 5.Tres
+      source:
+        boe_id: BOE-A-2011-18161
+        article: art. 5
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a5
+        file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+        block: a5
+        version: '2025-01-01'
+        quote: 1. El contribuyente que, en la fecha de devengo del impuesto, tenga dos descendientes que generen a su favor el derecho a la aplicación del correspondiente mínimo por descendientes establecido por la normativa reguladora del impuesto, podrá deducir de la cuota íntegra autonómica la cantidad de 250 euros.
+        quote_more:
+        - '2. El contribuyente que, en la fecha de devengo del impuesto, posea el título de familia numerosa podrá deducir de la cuota íntegra autonómica:'
+        - a) en caso de que se trate de familias de hasta dos hijos/as, 250 euros, salvo que disfruten del título de categoría especial, en cuyo caso será de 400 euros.
+        - b) en el resto de los casos, la deducción se incrementará en 250 euros adicionales por cada hijo/a.
+        - 4. Las deducciones previstas en este apartado son incompatibles entre sí.
+    - id: ga_ded_cuidado_hijos_menores
+      name: Deducción por cuidado de hijos menores (empleada del hogar o escuela infantil 0-3), incluye autónomos
+      amount_or_pct:
+        pct: 0.3
+        cap: 400
+        cap_two_or_more_children: 600
+      limit:
+        cap_eur: 400
+        cap_two_or_more_children_eur: 600
+        prorated_between_contributors: true
+      income_limit:
+        individual: 22000
+        joint: 31000
+        measure: base imponible total menos mínimos personal y familiar
+      conditions:
+      - Hijos de 3 o menos años en el devengo
+      - Ambos padres con actividad por cuenta propia o ajena y alta en el régimen correspondiente de la Seguridad Social o mutualidad
+      - Empleada del hogar dada de alta en la Seguridad Social
+      - Gasto en persona empleada del hogar o escuelas infantiles de 0-3 años
+      article: art. 5.Cinco
+      source:
+        boe_id: BOE-A-2011-18161
+        article: art. 5
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a5
+        file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+        block: a5
+        version: '2025-01-01'
+        quote: 'podrán deducir de la cuota íntegra autonómica el 30 % de las cantidades satisfechas en el período, con el límite máximo de 400 euros, y 600 euros si tienen dos o más hijos, siempre que concurran los siguientes requisitos:'
+        quote_more:
+        - a) Que en la fecha de devengo del impuesto los hijos tengan tres o menos años de edad.
+        - b) Que ambos padres realicen una actividad por cuenta propia o ajena por la que estén dados de alta en el régimen correspondiente de la Seguridad Social o mutualidad.
+        - d) Que la base imponible total menos los mínimos personal y familiar para efectos del IRPF no exceda 22.000 euros en tributación individual o 31.000 euros en tributación conjunta.
+    - id: ga_ded_discapacidad_ayuda_terceros
+      name: Deducción por contribuyentes con discapacidad >= 65 % y 65 años o más que precisen ayuda de terceras personas
+      amount_or_pct:
+        pct: 0.1
+        cap: 600
+      limit:
+        cap_eur: 600
+      income_limit:
+        individual: 22000
+        joint: 31000
+        measure: base imponible total menos mínimos personal y familiar
+      conditions:
+      - Edad igual o superior a sesenta y cinco años y discapacidad >= 65 %
+      - Acreditar la necesidad de ayuda de terceras personas
+      - No ser usuario de residencias públicas o concertadas de Galicia
+      article: art. 5.Seis
+      source:
+        boe_id: BOE-A-2011-18161
+        article: art. 5
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a5
+        file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+        block: a5
+        version: '2025-01-01'
+        quote: 'Los contribuyentes de edad igual o superior a sesenta y cinco años afectados por un grado de discapacidad igual o superior al 65 % y que precisen ayuda de terceras personas podrán deducir de la cuota íntegra autonómica el 10 % de las cantidades satisfechas a los terceros, con un límite máximo de 600 euros, siempre que:'
+        quote_more:
+        - a) La base imponible total menos los mínimos personal y familiar a efectos del IRPF no exceda de 22.000 euros en tributación individual o de 31.000 euros en tributación conjunta.
+    - id: ga_ded_alquiler_vivienda_habitual
+      name: Deducción por alquiler de vivienda habitual (jóvenes)
+      amount_or_pct:
+        pct: 0.1
+        cap: 300
+        two_or_more_minor_children:
+          pct: 0.2
+          cap: 600
+        disability_33_or_more: importes duplicados
+      limit:
+        cap_eur_per_lease: 300
+        cap_two_or_more_minor_children_eur: 600
+        shared_equally_between_declarants: true
+      income_limit:
+        individual: 22000
+        measure: base imponible del periodo antes de reducciones por mínimo personal o familiar
+      conditions:
+      - Edad igual o inferior a 35 años en el devengo (en conjunta, al menos un cónyuge o el padre o la madre)
+      - Contrato posterior al 1 de enero de 2003
+      - Fianza depositada en el Instituto Gallego de la Vivienda y Suelo (o copia de la denuncia)
+      - 'Arrendatario con discapacidad >= 33 %: cuantías duplicadas'
+      article: art. 5.Siete
+      source:
+        boe_id: BOE-A-2011-18161
+        article: art. 5
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a5
+        file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+        block: a5
+        version: '2025-01-01'
+        quote: 'El contribuyente podrá deducir de la cuota íntegra autonómica el 10 %, con un límite de 300 euros por contrato de arrendamiento, que será del 20 % con un límite de 600 euros si tiene dos o más hijos menores de edad, de las cantidades que hubiese satisfecho durante el período impositivo en concepto de alquiler de su vivienda habitual, con la condición de que concurran los siguientes requisitos:'
+        quote_more:
+        - a) Que su edad, en la fecha de devengo del impuesto, sea igual o inferior a 35 años.
+        - b) Que la fecha del contrato de arrendamiento sea posterior al 1 de enero de 2003.
+        - d) Que la base imponible del período, antes de la aplicación de las reducciones por mínimo personal o familiar, no sea superior a 22.000 euros.
+        - Las cuantías fijadas por esta deducción se duplicarán en el caso de que el arrendatario tenga reconocido un grado de discapacidad igual o superior al 33 %.
+    unit: list
+    source:
+      boe_id: BOE-A-2011-18161
+      article: art. 5 (deducciones en la cuota íntegra autonómica)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-18161#a5
+      file: sources/boe/GA_BOE-A-2011-18161_DLeg-1-2011-tributos-cedidos-Galicia.txt
+      block: a5
+      version: '2025-01-01'
+      quote: Artículo 5. Deducciones en la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "DLeg 1/2011 art. 5 Dos,Tres,Cinco,Seis,Siete: every item quote/quote_more present in fresh text of the version in force at 31-12-2025; every number in value (amounts, %, caps, income limits) found in the item quotes and equal to the text. Ley 5/2025 (a5 v2026-01-01) changes only Dieciséis/Veintidós/Veinticuatro/Veinticinco/Veintiséis: diff of v2025-01-01 vs v2026-01-01 shows none of the catalogued apartados changed."
+    note: 'Galicia art. 5: catalogued Dos (nacimiento/adopción), Tres (familias con hijos y familia numerosa), Cinco (cuidado de hijos menores, autónomos incluidos), Seis (discapacidad + ayuda de terceros), Siete (alquiler). Galicia has no deduction specific to autónomos / starting an activity (Nueve, Diez, Once, Quince, Veintiuno are investor / agrarian items, not catalogued). Retroactivity: Ley 5/2025 (BOE-A-2026-3385) modifies art. 5 apartados dieciséis, veintidós, veinticuatro, veinticinco with effects from 1-1-2025 and veintiséis from 1-1-2023, but none of the catalogued apartados changed, so 2025 and 2026 texts are identical for them.'

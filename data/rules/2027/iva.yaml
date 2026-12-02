@@ -1,0 +1,155 @@
+# Generated 2026-12-02 by rules-agent from the saved BOE snapshots in sources/boe/.
+# Every quote was machine-checked as an exact substring of source.file (whitespace-trimmed lines) when this file was generated.
+# Region: Comunitat Valenciana (vc). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2027
+area: iva
+params:
+  iva.rates:
+    value:
+      general: 0.21
+      reduced: 0.1
+      super_reduced: 0.04
+    unit: fraction
+    source:
+      boe_id: BOE-A-1992-28740
+      article: art. 90.Uno (general 21%)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a90
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a90
+      version: '2012-07-15'
+      quote: Uno. El impuesto se exigirá al tipo del 21 por ciento, salvo lo dispuesto en el artículo siguiente.
+    also_sources:
+    - boe_id: BOE-A-1992-28740
+      article: art. 91.Uno (10%) and 91.Dos (4%)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a91
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a91
+      version: '2026-12-01'
+      quote: 'Uno. Se aplicará el tipo del 10 por ciento a las operaciones siguientes:'
+      quote_more:
+      - 'Dos. Se aplicará el tipo del 4 por ciento a las operaciones siguientes:'
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIVA art.90.Uno 21 %, art.91.Uno 10 %, art.91.Dos 4 % present"}
+    note: Reduced/super-reduced quotes are from art. 91.Uno / 91.Dos (consolidated version 2026-12-01). Temporary rate cuts for specific goods (e.g. food, energy) introduced by RDLs may apply to specific operations; not relevant to B2B services of an autónomo and not modelled.
+  iva.place_of_supply_b2b_services:
+    value:
+      rule: 'Services supplied to a business recipient acting as such are localised where the recipient has its seat/PE/domicile (general rule, art. 69.Uno.1º LIVA). Consequence (a contrario): if the recipient business is established outside the territorio de aplicación del Impuesto, the service is NOT subject to Spanish VAT (reverse charge / not subject), subject to the exceptions of arts. 70 and 72 LIVA (e.g. real-estate-related services, events, etc.)'
+      literal_rule: 'art. 69.Uno.1º: servicios con destinatario empresario/profesional actuando como tal -> se entienden realizados en el TAI sólo si radica en él la sede, EP o domicilio del destinatario.'
+      interpretation_flag: The "not subject abroad" consequence is derived a contrario from the rule; it is not printed in art. 69. Verify exceptions (art. 70) per service type.
+    unit: rule
+    source:
+      boe_id: BOE-A-1992-28740
+      article: art. 69.Uno.1º
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a69
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a69
+      version: '2015-01-01'
+      quote: Cuando el destinatario sea un empresario o profesional que actúe como tal y radique en el citado territorio la sede de su actividad económica, o tenga en el mismo un establecimiento permanente o, en su defecto, el lugar de su domicilio o residencia habitual, siempre que se trate de servicios que tengan por destinatarios a dicha sede, establecimiento permanente, domicilio o residencia habitual
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIVA art.69.Uno.1º v2015-01-01 quote present; a contrario consequence flagged by author"}
+  iva.deduction_right_non_subject_exports:
+    value:
+      rule: 'Art. 94.Uno.2º: el IVA soportado es deducible en la medida en que los bienes/servicios se utilicen en operaciones realizadas fuera del territorio de aplicación del impuesto que originarían derecho a deducción si se hubieran efectuado en su interior (p. ej. servicios B2B a clientes de fuera, no sujetos en España).'
+      related: 'art. 94.Uno.1º.c: exportaciones definitivas y operaciones exentas de arts. 21-25 originan derecho a deducción'
+    unit: rule
+    source:
+      boe_id: BOE-A-1992-28740
+      article: art. 94.Uno.2º
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a94
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a94
+      version: '2021-07-01'
+      quote: 2.º Las operaciones realizadas fuera del territorio de aplicación del impuesto que originarían el derecho a la deducción si se hubieran efectuado en el interior del mismo.
+      quote_more:
+      - c) Las operaciones exentas en virtud de lo dispuesto en los artículos 20 bis, 21, 22, 23, 24 y 25 de esta Ley, así como las demás exportaciones definitivas de bienes fuera de la Comunidad que no se destinen a la realización de las operaciones a que se refiere el número 2.º de este apartado.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIVA art.94.Uno.2º and 1.c) v2021-07-01 present"}
+  iva.annual_regime_2027:
+    value:
+      name: Régimen especial de declaración anual para pequeños empresarios y profesionales (arts. 163 novovicies-163 duotricies LIVA; cap. XII tít. IX)
+      volume_of_operations_threshold: 85000
+      threshold_note: volumen de operaciones del año natural anterior <= 85,000 EUR (no superar); annualised if activity started the previous year; new activity may apply in the current year
+      option:
+        how: declaración censal (with IBAN for direct debit) in December before the year it takes effect, or with the declaración de comienzo de actividad
+        transitional_2027: during March 2027 with effect for 2027 (DT 7ª RIVA); cash-VAT (criterio de caja) users may switch in that window
+        renunciation_min_years: 3
+        tacit_renewal: true
+      period: año natural (single annual declaración-liquidación)
+      payments_on_account:
+        months:
+        - april
+        - july
+        - october
+        count: 3
+        amount: 'previous-year annual cuota / 4 (0 if reference not positive or in start-up); first year of the regime: sum of the previous-year quarterly cuotas declared before end of Q1 / 4'
+        collection: automatic direct debit on 20 April / 20 July / 20 October (no filing); AEAT shows the amount during the first 5 days of Apr/Jul/Oct (art. 61 octodecies RIVA)
+      incompatible_with:
+      - régimen simplificado
+      - grupo de entidades
+      - criterio de caja
+      - periodo de liquidación mensual (REDEME/SII) salvo art. 30 RIVA
+      - cuenta corriente tributaria
+      consequences_if_renounced_or_excluded: régimen general from the next natural year; excluded if volumen de operaciones of previous year > 85,000 EUR (effective next year)
+      otherwise: las reglas generales del Impuesto (arts. 163 duotricies.Tres)
+      applies_from: 2027-01-01
+    unit: rule
+    source:
+      boe_id: BOE-A-1992-28740
+      article: art. 163 novovicies.Uno LIVA
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a1-11
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a1-11
+      version: '2027-01-01'
+      quote: todos sus socios, herederos, comuneros o partícipes sean personas físicas, cuyo volumen de operaciones durante el año natural anterior no haya superado los 85.000 euros.
+      quote_more:
+      - Podrán aplicar el régimen especial de declaración anual los empresarios o profesionales que sean personas físicas o entidades en régimen de atribución de rentas en el Impuesto sobre la Renta de las Personas Físicas
+    also_sources:
+    - boe_id: BOE-A-1992-28740
+      article: art. 163 tricies (opción, renuncia 3 años, exclusión)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a1-12
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a1-12
+      version: '2027-01-01'
+      quote: Esta renuncia tendrá una validez mínima de tres años.
+      quote_more:
+      - 6.º Los empresarios o profesionales cuyo volumen de operaciones en el año inmediato anterior por el total de sus actividades supere los 85.000 euros anuales.
+    - boe_id: BOE-A-1992-28740
+      article: art. 163 duotricies.Dos (pagos a cuenta)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a1-14
+      file: sources/boe/BOE-A-1992-28740_LIVA-Ley-37-1992.txt
+      block: a1-14
+      version: '2027-01-01'
+      quote: Dos. Los empresarios o profesionales acogidos al régimen especial de declaración anual del Impuesto sobre el Valor Añadido estarán obligados a efectuar tres pagos a cuenta de la deuda tributaria correspondiente a cada año natural en los meses de abril, julio y octubre, en los términos y condiciones que se establezcan reglamentariamente.
+      quote_more:
+      - El importe de cada uno de los pagos a cuenta se determinará tomando como referencia la cuota resultante de la autoliquidación anual correspondiente al año natural inmediato anterior, de acuerdo con los importes declarados antes de la finalización del primer trimestre natural del año natural correspondiente, y será el resultado de dividir dicho importe entre cuatro.
+    - boe_id: BOE-A-2026-24701
+      article: DT 7ª RIVA (art. 3.Ocho RDL 43/2026)
+      url: https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701
+      file: sources/boe/BOE-A-2026-24701_RDL-43-2026.txt
+      quote: 1. Durante el año 2027, los empresarios o profesionales podrán optar por la aplicación del régimen especial durante el mes de marzo de dicho año con efectos en el ejercicio 2027.
+      quote_more:
+      - La opción relativa al régimen especial de declaración anual de pequeños empresarios o profesionales deberá ejercitarse al tiempo de presentar la declaración de comienzo de la actividad o, en su caso, durante el mes de diciembre anterior al inicio del año natural en que deba surtir efecto, mediante la presentación de una declaración censal
+      - el ingreso se efectuará mediante su domiciliación en el código internacional de cuenta bancaria (IBAN) consignado los días 20 de abril, 20 de julio y 20 de octubre, respectivamente
+    effective_from: 2027-01-01
+    effective_to: null
+    status: pending_convalidation
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIVA arts.163 novovicies-duotricies (RDL 43/2026 art.3.Dos, efectos 1-1-2027): 85.000 EUR, option, 3 pagos a cuenta Apr/Jul/Oct, DT 7ª RIVA March 2027 window; pending_convalidation correct"}
+    note: 'Introduced by RDL 43/2026 (24-11-2026) art. 3, effects from 2027-01-01; no Congreso convalidation resolution found in BOE up to 2026-12-02 -> pending_convalidation. It is an OPTIONAL regime: an autónomo who does nothing stays in régimen general with quarterly 303. Not usable together with REDEME/SII monthly period unless obliged only by art. 30 RIVA.'

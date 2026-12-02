@@ -1,0 +1,21 @@
+# Copy to ~/.config/autonomo-tax/profile.yaml (never commit the real one).
+# All values below are illustrative placeholders; replace them with your own.
+
+# Autonomous community of tax residence (common-regime regions only).
+# Region codes: an Andalucía | ar Aragón | as Asturias | ib Illes Balears |
+#   cn Canarias (IRPF only; indirect tax is IGIC, modelo_303 refuses) |
+#   cb Cantabria | cl Castilla y León | cm Castilla-La Mancha | ct Cataluña |
+#   ex Extremadura | ga Galicia | md Comunidad de Madrid | mc Región de Murcia |
+#   ri La Rioja | vc Comunitat Valenciana
+# Out of scope: País Vasco, Navarra, Ceuta, Melilla.
+region: md
+
+regime_irpf: eds              # estimación directa simplificada
+regime_iva: general
+alta_date: 2026-01-15         # date of alta in RETA / censo (036/037)
+tarifa_plana: {from: 2026-01-15, monthly: null}   # null = not on tarifa plana / amount unknown
+home_office: {office_m2: 10, total_m2: 80}        # set both to null if no home office
+clients: [{name: main, country: US, eu: false, withholds_irpf: false}]
+family: {married: false, spouse_income: null, children_under_3: 0, children_3_plus: 0}
+birth_year: null
+residency: {first_resident_year: 2026, prior_country: null}   # prior_country: ISO code or null

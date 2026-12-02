@@ -1,0 +1,24 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-1-determinacion-rendimiento-neto/gastos-fiscalmente-deducibles/requisitos-considerar-gasto-deducible.html
+
+ 1. Requisitos para considerar un gasto como deducible
+Tienen la consideración fiscal de deducibles los gastos que cumplan los siguientes requisitos:
+Que estén vinculados a la actividad económica desarrollada. Es decir, que sean propios de la actividad.
+La deducibilidad de los gastos está condicionada por el principio de su correlación con los ingresos, de tal suerte que aquellos respecto de los que se acredite que se han ocasionado en el ejercicio de la actividad, que estén relacionados con la obtención de los ingresos, serán deducibles, en los términos previstos en los preceptos legales antes señalados, mientras que cuando no exista esa vinculación o no se probase suficientemente no podrían considerarse como fiscalmente deducibles de la actividad económica.
+Para el caso de actividad de temporada (restaurante), el importe del alquiler del local satisfecho en el período de tiempo en que la actividad está cerrada, dado su carácter estacional, debe considerarse que tiene correlación con el desarrollo de la actividad de restaurante, pues se efectúan con la intención de volver a reiniciar la actividad en la temporada siguiente. 
+En relación a la deducibilidad de los gastos incurridos con carácter previo al inicio de la actividad, téngase en cuenta que, el artículo 9.4 del RGAT establece que: 
+la declaración de alta en el censo de empresarios, profesionales y retenedores deberá presentarse con anterioridad al inicio de las correspondientes actividades, y
+se entenderá producido el comienzo de una actividad empresarial o profesional desde el momento que se realicen cualesquiera entregas, prestaciones o adquisiciones de bienes o servicios, se efectúen cobros o pagos o se contrate personal laboral, con la finalidad de intervenir en la producción o distribución de bienes o servicios.
+Conforme a lo anterior, solo será posible la deducibilidad de los gastos en que el contribuyente hubiera incurrido con posterioridad al alta e inicio de su actividad.
+Que se encuentren convenientemente justificados.
+De acuerdo con lo dispuesto en el artículo 106.4 de la LGT, los gastos deducibles y las deducciones que se practiquen, cuando estén originados por operaciones realizadas por empresarios o profesionales, deberán justificarse, de forma prioritaria, mediante la factura entregada por el empresario o profesional que haya realizado la correspondiente operación que cumpla los requisitos señalados en la normativa tributaria.
+Ahora bien, y sin perjuicio de lo anterior, la factura no constituye un medio de prueba privilegiado respecto de la existencia de las operaciones, por lo que una vez que la Administración cuestiona fundadamente su efectividad, corresponde al obligado tributario aportar pruebas sobre la realidad de las operaciones.
+Que se hallen registrados en la contabilidad o en los libros-registro que con carácter obligatorio deben llevar los contribuyentes que desarrollen actividades económicas. 
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

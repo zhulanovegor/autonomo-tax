@@ -1,0 +1,10 @@
+{
+  "name": "autonomo-tax",
+  "version": "0.1.0",
+  "description": "Налоги autónomo в Испании (IRPF, cuota RETA, Modelo 130/303, IVA) для 15 регионов общего режима: расчёты и вычеты с первоисточниками (BOE, DGT), автообновление правил. Не налоговая консультация. / Spanish autónomo tax engine (IRPF, RETA, Modelo 130/303, IVA) for the 15 common-regime regions with sourced rules (BOE, DGT) and a knowledge base. Not tax advice: verify with a gestor.",
+  "author": {"name": "autonomo-tax contributors"},
+  "homepage": "https://github.com/zhulanovegor/autonomo-tax",
+  "repository": "https://github.com/zhulanovegor/autonomo-tax",
+  "license": "MIT",
+  "keywords": ["spain", "autonomo", "irpf", "iva", "reta", "modelo-130", "modelo-303", "tax", "freelancer", "mcp"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "autonomo-tax",
+  "owner": {"name": "autonomo-tax contributors"},
+  "metadata": {"description": "Spanish autónomo tax plugin marketplace / Маркетплейс плагина по налогам autónomo в Испании"},
+  "plugins": [
+    {
+      "name": "autonomo-tax",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Spanish autónomo tax engine and knowledge base (15 common-regime regions) / Налоги autónomo в Испании: IRPF, RETA, 130/303, вычеты с источниками",
+      "homepage": "https://github.com/zhulanovegor/autonomo-tax",
+      "keywords": ["spain", "autonomo", "irpf", "iva", "reta", "tax"]
+    }
+  ]
+}

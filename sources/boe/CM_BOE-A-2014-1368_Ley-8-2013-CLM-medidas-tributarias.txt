@@ -1,0 +1,184 @@
+# Consolidated text snapshot of BOE-A-2014-1368 (Ley 8/2013 Castilla-La Mancha, de Medidas Tributarias). Source: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/<block>
+# Plain text, tags stripped; table rows rendered as 'cell | cell | ...'. Every version in force over time is kept with its fecha_vigencia. Snapshot date 2026-12-02.
+=== BLOCK a1 :: Artículo 1 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a1
+--- VERSION fecha_vigencia=2013-11-30 publicada_en=BOE-A-2014-1368 (2013-11-29)
+Artículo 1. Deducción por nacimiento o adopción de hijos.
+Siempre que generen el derecho a la aplicación del mínimo por descendientes establecido en la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, los contribuyentes podrán deducirse de la cuota íntegra autonómica las siguientes cantidades por hijos nacidos o adoptados en el periodo impositivo:
+a) 100 euros en el caso de partos o adopciones de un hijo.
+b) 500 euros en el caso de partos o adopciones de dos hijos.
+c) 900 euros en el caso de partos o adopciones de tres o más hijos.
+
+=== BLOCK a2 :: Artículo 2 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a2
+--- VERSION fecha_vigencia=2013-11-30 publicada_en=BOE-A-2014-1368 (2013-11-29)
+Artículo 2. Deducción por familia numerosa.
+1. Los contribuyentes que a la fecha de devengo del impuesto tengan reconocida la condición de familia numerosa, de conformidad con lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas, podrán deducirse de la cuota íntegra autonómica las siguientes cantidades:
+a) Familias numerosas de categoría general: 200 euros.
+b) Familias numerosas de categoría especial: 400 euros
+2. Las deducciones serán de 300 y 900 euros, respectivamente, cuando alguno de los cónyuges o descendientes a los que sea de aplicación el mínimo personal y familiar del impuesto, tenga acreditado un grado de discapacidad igual o superior al 65 por ciento y generen el derecho a la aplicación del mínimo por discapacidad establecido en la Ley 35/2006, de 28 de noviembre.
+
+=== BLOCK a2-2 :: Artículo 2 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a2-2
+--- VERSION fecha_vigencia=2022-02-08 publicada_en=BOE-A-2022-4919 (2022-01-19)
+Artículo 2 bis. Deducción por familia monoparental.
+1. El padre o la madre que a la fecha de devengo del impuesto formen parte de una familia monoparental, podrán deducirse de la cuota íntegra autonómica la cantidad de 200 euros.
+2. A los efectos de esta deducción, y sin perjuicio del concepto legal que pueda establecer la legislación básica estatal, o en su caso, la normativa regional, tendrá la consideración de familia monoparental la formada por la madre o el padre separados legalmente o sin vínculo matrimonial y las hijas e hijos que convivan y dependan económicamente de forma exclusiva de una u otro y que reúnan alguno de los siguientes requisitos:
+a) Ser menores de edad, con excepción de quienes, con el consentimiento de los padres, vivan independientes de estos.
+b) Ser mayores de edad que tengan establecidas alguna de las medidas de apoyo para el ejercicio de su capacidad jurídica de acuerdo con la legislación civil.
+Se entenderá que hay dependencia económica de forma exclusiva, cuando la madre o el padre tenga derecho a la totalidad del mínimo por descendiente previsto en la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, respecto de las hijas e hijos que integran la familia monoparental y no perciba anualidades por alimentos por las hijas e hijos.
+3. A los efectos de esta deducción, en ningún caso se considerará familia monoparental la persona viuda o en situación equiparada que hubiere sido condenada por sentencia firme por la comisión de un delito doloso de homicidio en cualquiera de sus formas, cuando la víctima fuera su cónyuge o ex-cónyuge o persona que hubiera estado ligada a ella por una análoga relación de afectividad.
+Se añade por el art. 2.1 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+
+=== BLOCK a3-5 :: Artículo 3 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a3-5
+--- VERSION fecha_vigencia=2022-02-08 publicada_en=BOE-A-2022-4919 (2022-01-19)
+Artículo 3 bis. Deducción por gastos de guardería.
+1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por 100 de las cantidades satisfechas en el periodo impositivo por los gastos de custodia de hijas o hijos menores de 3 años en guarderías o centros de educación infantil, con un máximo de 250 euros por cada hija o hijo inscrito en dichas guarderías o centros.
+Para la aplicación de la presente deducción solo se tendrán en cuenta aquellas hijas o aquellos hijos que den derecho a la aplicación del mínimo por descendientes en el artículo 58 de la Ley 35/2006, de 28 de noviembre.
+De las cantidades satisfechas se deben minorar el importe de las becas o ayudas obtenidas de cualquier Administración Pública que cubran todos o parte de los gastos de custodia. Esta minoración se aplicará de forma individual para cada hija o hijo que se beneficie de las becas o ayudas.
+A estos efectos se entenderán por gastos de custodia las cantidades satisfechas a guarderías y centros de educación infantil por la preinscripción y matrícula de dichos menores, la asistencia, en horario general y ampliado, y la alimentación, siempre que se hayan producido por meses completos y no tuvieran la consideración de rendimientos del trabajo en especie exentos por aplicación de lo dispuesto en las letras b) o d) del apartado 3 del artículo 42 de la Ley 35/2006, de 28 de noviembre.
+2. Cuando las hijas o los hijos que den derecho a la deducción convivan con más de un contribuyente, el importe de la deducción se prorrateará conforme al hecho de que aquellas o aquellos den derecho al mínimo por descendientes a más de un contribuyente.
+3. El límite de la misma, en el período impositivo en el que la hija o el hijo cumpla los 3 años de edad, será de 125 euros.
+4. A los efectos de aplicación de esta deducción, se entenderá como guardería o centro de educación infantil todo centro autorizado por la consejería competente en materia de educación que tenga por objeto la custodia o el primer ciclo de educación infantil de niñas y niños menores de 3 años.
+Se añade por el art. 2.2 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+--- VERSION fecha_vigencia=2023-02-01 publicada_en=BOE-A-2023-5959 (2023-01-31)
+Artículo 3 bis. Deducción por gastos de guardería.
+1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 30 por ciento de las cantidades satisfechas en el periodo impositivo por los gastos de custodia de hijas o hijos menores de 3 años en guarderías o centros de educación infantil, con un máximo de 500 euros por cada hija o hijo inscrito en dichas guarderías o centros.
+Para la aplicación de la presente deducción solo se tendrán en cuenta aquellas hijas o aquellos hijos que den derecho a la aplicación del mínimo por descendientes en el artículo 58 de la Ley 35/2006, de 28 de noviembre.
+De las cantidades satisfechas se deben minorar el importe de las becas o ayudas obtenidas de cualquier Administración Pública que cubran todos o parte de los gastos de custodia. Esta minoración se aplicará de forma individual para cada hija o hijo que se beneficie de las becas o ayudas.
+A estos efectos se entenderán por gastos de custodia las cantidades satisfechas a guarderías y centros de educación infantil por la preinscripción y matrícula de dichos menores, la asistencia, en horario general y ampliado, y la alimentación, siempre que se hayan producido por meses completos y no tuvieran la consideración de rendimientos del trabajo en especie exentos por aplicación de lo dispuesto en las letras b) o d) del apartado 3 del artículo 42 de la Ley 35/2006, de 28 de noviembre.
+2. Cuando las hijas o los hijos que den derecho a la deducción convivan con más de un contribuyente, el importe de la deducción se prorrateará conforme al hecho de que aquellas o aquellos den derecho al mínimo por descendientes a más de un contribuyente.
+3. El límite de la misma, en el período impositivo en el que la hija o el hijo cumpla los 3 años de edad, será de 250 euros.
+4. A los efectos de aplicación de esta deducción, se entenderá como guardería o centro de educación infantil todo centro autorizado por la consejería competente en materia de educación que tenga por objeto la custodia o el primer ciclo de educación infantil, de niñas y niños menores de 3 años.
+Se modifica, con efectos desde el periodo impositivo iniciado el 1 de enero de 2022, por el art. 12.2 de la Ley 1/2023, de 27 de enero. Ref. BOE-A-2023-5959
+Se añade por el art. 2.2 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+
+=== BLOCK a4 :: Artículo 4 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a4
+--- VERSION fecha_vigencia=2013-11-30 publicada_en=BOE-A-2014-1368 (2013-11-29)
+Artículo 4. Deducción por discapacidad del contribuyente.
+Los contribuyentes que tengan un grado de discapacidad acreditado igual o superior al 65 por ciento y tengan derecho a la aplicación del mínimo por discapacidad del contribuyente, previsto en la Ley 35/2006, de 28 de noviembre, podrán deducirse de la cuota íntegra autonómica la cantidad de 300 euros.
+
+=== BLOCK a5 :: Artículo 5 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a5
+--- VERSION fecha_vigencia=2013-11-30 publicada_en=BOE-A-2014-1368 (2013-11-29)
+Artículo 5. Deducción por discapacidad de ascendientes o descendientes.
+Los contribuyentes podrán deducirse de la cuota íntegra autonómica la cantidad de 300 euros por cada ascendiente o descendiente, con un grado de discapacidad acreditado igual o superior al 65 por ciento, siempre que estos generen el derecho a la aplicación del mínimo por discapacidad de ascendientes o descendientes, respectivamente, establecido en la Ley 35/2006, de 28 de noviembre.
+
+=== BLOCK a9 :: Artículo 9 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a9
+--- VERSION fecha_vigencia=2013-11-30 publicada_en=BOE-A-2014-1368 (2013-11-29)
+Artículo 9. Deducción por arrendamiento de vivienda habitual por menores de 36 años.
+1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual en Castilla-La Mancha durante el período impositivo, con un máximo de 450 euros.
+2. La anterior deducción podrá llegar hasta el 20 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual durante el período impositivo, con un máximo de 612 euros, en los siguientes supuestos:
+a) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha de hasta 2.500 habitantes.
+b) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha con población superior a 2.500 habitantes y hasta 10.000 habitantes, que se encuentre a una distancia mayor de 30 kilómetros de un municipio con población superior a 50.000 habitantes.
+A estos efectos, para determinar el número de habitantes de cada municipio se tomará el establecido en el padrón municipal de habitantes en vigor a 1 de enero de 2012.
+3. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que a la fecha de devengo del impuesto, el contribuyente tenga su residencia habitual en Castilla-La Mancha y sea menor de treinta y seis años.
+b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 12.500 euros en tributación individual y 25.000 euros en tributación conjunta.
+c) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de identificación fiscal del arrendador de la vivienda.
+d) Que se haya presentado la autoliquidación por el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, modalidad de transmisiones patrimoniales onerosas.
+4. El concepto de vivienda habitual será el fijado por la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas vigente a la fecha de devengo del impuesto.
+--- VERSION fecha_vigencia=2019-12-28 publicada_en=BOE-A-2020-1997 (2019-12-27)
+Artículo 9. Deducción por arrendamiento de vivienda habitual por menores de 36 años.
+1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual en Castilla-La Mancha durante el período impositivo, con un máximo de 450 euros.
+2. La anterior deducción podrá llegar hasta el 20 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual durante el período impositivo, con un máximo de 612 euros, en los siguientes supuestos:
+a) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha de hasta 2.500 habitantes.
+b) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha con población superior a 2.500 habitantes y hasta 10.000 habitantes, que se encuentre a una distancia mayor de 30 kilómetros de un municipio con población superior a 50.000 habitantes.
+A estos efectos, para determinar el número de habitantes de cada municipio se tomará el establecido en el padrón municipal de habitantes en vigor a 1 de enero del año de devengo del impuesto.
+3. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que, a la fecha de devengo del impuesto, el contribuyente tenga su residencia habitual en Castilla-La Mancha y sea menor de treinta y seis años.
+b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 12.500 euros en tributación individual y 25.000 euros en tributación conjunta.
+c) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de identificación fiscal del arrendador de la vivienda.
+4. El concepto de vivienda habitual será el fijado por la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas vigente a la fecha de devengo del impuesto.
+Se modifican los apartados 2 y 3 por el art. 13.1 de la Ley 11/2019, de 20 de diciembre. Ref. BOE-A-2020-1997
+--- VERSION fecha_vigencia=2022-02-08 publicada_en=BOE-A-2022-4919 (2022-01-19)
+Artículo 9. Deducción por arrendamiento de vivienda habitual por menores de 36 años.
+1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual en Castilla-La Mancha durante el período impositivo, con un máximo de 450 euros.
+2. La anterior deducción podrá llegar hasta el 20 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual durante el período impositivo, con un máximo de 612 euros, en los siguientes supuestos:
+a) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha de hasta 2.500 habitantes.
+b) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha con población superior a 2.500 habitantes y hasta 10.000 habitantes, que se encuentre a una distancia mayor de 30 kilómetros de un municipio con población superior a 50.000 habitantes.
+A estos efectos, para determinar el número de habitantes de cada municipio se tomará el establecido en el padrón municipal de habitantes en vigor a 1 de enero del año de devengo del impuesto.
+3. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que el contribuyente sea menor de treinta y seis años a la fecha del devengo del impuesto.
+b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 12.500 euros en tributación individual y 25.000 euros en tributación conjunta.
+c) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de identificación fiscal del arrendador de la vivienda.
+4. El concepto de vivienda habitual será el fijado por la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas vigente a la fecha de devengo del impuesto.
+Se modifica el apartado 3 por el art. 2.3 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+Se modifican los apartados 2 y 3 por el art. 13.1 de la Ley 11/2019, de 20 de diciembre. Ref. BOE-A-2020-1997
+--- VERSION fecha_vigencia=2026-03-31 publicada_en=BOE-A-2026-23387 (2026-03-30)
+Artículo 9. Deducción por arrendamiento de vivienda habitual por menores de 36 años.
+1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual en Castilla-La Mancha durante el período impositivo, con un máximo de 500 euros.
+2. La anterior deducción podrá llegar hasta el 20 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual durante el período impositivo, con un máximo de 612 euros, en los siguientes supuestos:
+a) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha de hasta 2.500 habitantes.
+b) Cuando el contribuyente tenga su domicilio habitual en un municipio de Castilla-La Mancha con población superior a 2.500 habitantes y hasta 10.000 habitantes, que se encuentre a una distancia mayor de 30 kilómetros de un municipio con población superior a 50.000 habitantes.
+A estos efectos, para determinar el número de habitantes de cada municipio se tomará el establecido en el padrón municipal de habitantes en vigor a 1 de enero del año de devengo del impuesto.
+3. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que el contribuyente sea menor de treinta y seis años a la fecha del devengo del impuesto.
+b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 12.500 euros en tributación individual y 25.000 euros en tributación conjunta.
+c) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de identificación fiscal del arrendador de la vivienda.
+4. El concepto de vivienda habitual será el fijado por la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas vigente a la fecha de devengo del impuesto.
+Se modifica el apartado 1 por el art. 18.1 de la Ley 1/2026, de 26 de marzo. Ref. BOE-A-2026-23387
+Téngase en cuenta que las deducciones fiscales sobre el Impuesto sobre la Renta de las Personas Físicas se aplicarán a hechos imponibles producidos a partir del periodo impositivo iniciado el 1 de enero de 2025, según establece la disposición final 6 de la citada Ley.
+Se modifica el apartado 3 por el art. 2.3 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+Se modifican los apartados 2 y 3 por el art. 13.1 de la Ley 11/2019, de 20 de diciembre. Ref. BOE-A-2020-1997
+
+=== BLOCK a13 :: Artículo 13 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a13
+--- VERSION fecha_vigencia=2013-11-30 publicada_en=BOE-A-2014-1368 (2013-11-29)
+Artículo 13. Normas comunes para la aplicación de las deducciones establecidas en los artículos anteriores.
+1. Las deducciones establecidas en los artículos anteriores se aplicarán conforme la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas por el orden con el que se regulan en la presente ley.
+2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 4, 5 y 6 de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 27.000 euros en tributación individual o a 36.000 euros en tributación conjunta.
+3. Las deducciones establecidas en los artículos 4 y 5 son incompatibles entre sí respecto de una misma persona. En los casos de tributación conjunta, la deducción aplicable por descendientes con discapacidad será la establecida en el artículo 5 de esta ley.
+También son incompatibles las deducciones previstas en el artículo 6 con las establecidas en los artículos 4 y 5, respecto de la misma persona mayor de 75 años. En los supuestos en los que la persona mayor de 75 años tenga un grado de discapacidad acreditado igual o superior al 65 por ciento, se aplicarán las deducciones establecidas en los artículos 4 o 5 que, en su calidad de contribuyente o de ascendiente del contribuyente, respectivamente, le corresponda.
+4. Para la aplicación de las deducciones establecidas en los artículos 1, 2, 3, 4, 5 y 6 se tendrán en cuenta las normas para la aplicación del mínimo del contribuyente, por descendientes, ascendientes y discapacidad contenidas en la Ley 35/2006, de 28 de noviembre.
+No obstante, cuando dos o más contribuyentes tengan derecho a la aplicación de las deducciones previstas en los artículos 1, 2, 5 y 6.2 de esta ley, respecto de los mismos ascendientes, descendientes o personas mayores de 75 años, y alguno de ellos no cumpla el requisito establecido en el apartado 2 de este artículo, el importe de la deducción para los demás contribuyentes quedará reducido a la proporción que resulte de la aplicación de las normas para el prorrateo del mínimo por descendientes, ascendientes y discapacidad previstas en la Ley 35/2006, de 28 de noviembre.
+--- VERSION fecha_vigencia=2022-02-08 publicada_en=BOE-A-2022-4919 (2022-01-19)
+Artículo 13. Normas comunes para la aplicación de las deducciones establecidas en los artículos anteriores.
+1. Las deducciones establecidas en los artículos anteriores se aplicarán conforme la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas por el orden con el que se regulan en la presente ley.
+2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 2 bis, 3 bis, 4, 5 y 6 de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 27.000 euros en tributación individual o a 36.000 euros en tributación conjunta.
+3. Las siguientes deducciones son incompatibles entre sí:
+a) Las previstas en los artículos 2 y 9 ter.
+b) Las previstas en los artículos 2 bis y 9 quater.
+c) Las previstas en los artículos 4 y 9 quinquies.
+d) Las previstas en los artículos 4 y 5 son incompatibles entre sí respecto de una misma persona. En los casos de tributación conjunta, la deducción aplicable por descendientes con discapacidad será la establecida en el artículo 5 de esta ley.
+e) Las previstas en el artículo 6 con las establecidas en los artículos 4 y 5, respecto de la misma persona mayor de 75 años. En los supuestos en los que la persona mayor de 75 años tenga un grado de discapacidad acreditado igual o superior al 65 por ciento, se aplicarán las deducciones establecidas en los artículos 4 o 5 que, en su calidad de contribuyente o de ascendiente del contribuyente, respectivamente, le corresponda.
+f) Las previstas en los artículos 9, 9 bis, 9 ter, 9 quáter y 9 quinquies.
+4. Para la aplicación de las deducciones establecidas en los artículos 1, 2, 2 bis, 3, 3 bis, 4, 5 y 6 se tendrán en cuenta las normas para la aplicación del mínimo del contribuyente, por descendientes, ascendientes y discapacidad contenidas en la Ley 35/2006, de 28 de noviembre.
+No obstante, cuando dos o más contribuyentes tengan derecho a la aplicación de las deducciones previstas en los artículos 1, 2, 5 y 6.2 de esta ley, respecto de los mismos ascendientes, descendientes o personas mayores de 75 años, y alguno de ellos no cumpla el requisito establecido en el apartado 2 de este artículo, el importe de la deducción para los demás contribuyentes quedará reducido a la proporción que resulte de la aplicación de las normas para el prorrateo del mínimo por descendientes, ascendientes y discapacidad previstas en la Ley 35/2006, de 28 de noviembre.
+Se modifica por el art. 2.8 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+--- VERSION fecha_vigencia=2026-03-31 publicada_en=BOE-A-2026-23387 (2026-03-30)
+Artículo 13. Normas comunes para la aplicación de las deducciones establecidas en los artículos anteriores.
+1. Las deducciones establecidas en los artículos anteriores se aplicarán conforme la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas por el orden con el que se regulan en la presente ley.
+2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 2 bis, 3 bis, 4, 5 y 6 de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 27.000 euros en tributación individual o a 36.000 euros en tributación conjunta.
+3. Las siguientes deducciones son incompatibles entre sí:
+a) Las previstas en los artículos 2 y 9 ter.
+b) Las previstas en los artículos 2 bis y 9 quater.
+c) Las previstas en los artículos 4 y 9 quinquies.
+d) Las previstas en los artículos 4 y 5 son incompatibles entre sí respecto de una misma persona. En los casos de tributación conjunta, la deducción aplicable por descendientes con discapacidad será la establecida en el artículo 5 de esta ley.
+e) Las previstas en el artículo 6 con las establecidas en los artículos 4 y 5, respecto de la misma persona mayor de 75 años. En los supuestos en los que la persona mayor de 75 años tenga un grado de discapacidad acreditado igual o superior al 65 por ciento, se aplicarán las deducciones establecidas en los artículos 4 o 5 que, en su calidad de contribuyente o de ascendiente del contribuyente, respectivamente, le corresponda.
+f) Las previstas en los artículos 9, 9 bis, 9 ter, 9 quáter y 9 quinquies.
+g) Las previstas en los artículos 12 y 12 ter.
+4. Para la aplicación de las deducciones establecidas en los artículos 1, 2, 2 bis, 3, 3 bis, 4, 5 y 6 se tendrán en cuenta las normas para la aplicación del mínimo del contribuyente, por descendientes, ascendientes y discapacidad contenidas en la Ley 35/2006, de 28 de noviembre.
+No obstante, cuando dos o más contribuyentes tengan derecho a la aplicación de las deducciones previstas en los artículos 1, 2, 5 y 6.2 de esta ley, respecto de los mismos ascendientes, descendientes o personas mayores de 75 años, y alguno de ellos no cumpla el requisito establecido en el apartado 2 de este artículo, el importe de la deducción para los demás contribuyentes quedará reducido a la proporción que resulte de la aplicación de las normas para el prorrateo del mínimo por descendientes, ascendientes y discapacidad previstas en la Ley 35/2006, de 28 de noviembre.
+Se añade la letra g) al apartado 3 por el art. 18.8 de la Ley 1/2026, de 26 de marzo. Ref. BOE-A-2026-23387
+Téngase en cuenta que las deducciones fiscales sobre el Impuesto sobre la Renta de las Personas Físicas se aplicarán a hechos imponibles producidos a partir del periodo impositivo iniciado el 1 de enero de 2025, según establece la disposición final 6 de la citada Ley.
+Se modifica por el art. 2.8 de la Ley 1/2022, de 14 de enero. Ref. BOE-A-2022-4919#a2
+
+=== BLOCK a13bis :: Artículo 13 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a13bis
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1628 (2014-12-15)
+Artículo 13 bis. Escala autonómica del Impuesto sobre la Renta de las Personas Físicas.
+La escala autonómica del Impuesto sobre la Renta de las Personas Físicas aplicable a la base liquidable general es la siguiente:
+Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje
+0 | 0 | 12.450,00 | 9,50
+12.450,00 | 1.182,75 | 7.750,00 | 12,00
+20.200,00 | 2.112,75 | 15.000,00 | 15,00
+35.200,00 | 4.362,75 | 24.800,00 | 18,50
+60.000,00 | 8.950,75 | En adelante | 22,50
+Se añade por el art. 1 de la Ley 9/2014, de 4 de diciembre. Ref. BOE-A-2015-1628.
+
+=== BLOCK a1-6 :: Artículo 12 quater :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-1368/texto/bloque/a1-6
+--- VERSION fecha_vigencia=2021-06-01 publicada_en=BOE-A-2021-11513 (2021-05-12)
+Artículo 12 quater. Deducción por traslado de vivienda habitual.
+1. El contribuyente podrá deducirse 500 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia, así como en el siguiente, por los gastos ocasionados al trasladar la residencia habitual por motivos laborales a un municipio de Castilla-La Mancha de los incluidos en las zonas a que se refiere el artículo 12 de la Ley 2/2021, de 7 de mayo, de Medidas Económicas, Sociales y Tributarias frente a la Despoblación y para el Desarrollo del Medio Rural en Castilla-La Mancha, en las siguientes circunstancias:
+a) La base liquidable del periodo impositivo en el que se hubieran comenzado a aplicar las deducciones aludidas en el punto anterior, deberá ser inferior a 22.946 euros en tributación individual o a 31.485 euros en tributación conjunta.
+b) El importe de la deducción no podrá exceder de la parte autonómica de la cuota íntegra procedente de los rendimientos del trabajo y de las actividades económicas del ejercicio en que resulte aplicable la deducción.
+c) En el supuesto de tributación conjunta, la deducción de 500 euros se aplicará, en cada uno de los periodos impositivos en que sea aplicable la deducción, por cada uno de los contribuyentes que traslade su residencia en los términos anteriormente comentados, con el límite de la parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas que corresponda a los contribuyentes que generen derecho a la aplicación de la deducción.
+d) Para consolidar el derecho a la deducción, es preciso que el contribuyente permanezca en la nueva residencia habitual durante el año en que se produce el traslado y los tres siguientes.
+2. El incumplimiento de cualquiera de los dos requisitos anteriores dará lugar a la devolución de las cantidades deducidas de la cuota íntegra autonómica del ejercicio en que se produzca el incumplimiento, con los correspondientes intereses de demora.
+Se añade por la disposición final 9.2 bis de la Ley 2/2021, de 7 de mayo. Ref. BOE-A-2021-11513#df-9
+

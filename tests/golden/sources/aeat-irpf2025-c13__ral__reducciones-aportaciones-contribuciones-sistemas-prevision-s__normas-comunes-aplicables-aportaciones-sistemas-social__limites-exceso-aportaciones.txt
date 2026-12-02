@@ -1,0 +1,126 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c13-determinacion-renta-contribuyente-sujeta-gravamen/reducciones-base-imponible-general/reducciones-aportaciones-contribuciones-sistemas-prevision-social/normas-comunes-aplicables-aportaciones-sistemas-social/limites-exceso-aportaciones.html
+
+ 6.2 Límites y exceso de aportaciones
+A. Aportaciones anuales máximas a sistemas de previsión social que pueden dar derecho a reducir la base imponible
+Normativa: Art. 51.6 y disposición adicional decimosexta Ley IRPF 
+Aportaciones anuales máximas (excepto para seguros colectivos de dependencia)
+A partir de 1 de enero de 2023, el conjunto de las aportaciones anuales máximas realizadas en el ejercicio a los sistemas de previsión social, incluyendo, en su caso, las que hubiesen sido imputadas por los promotores, que pueden dar derecho a reducir la base imponible general no podrá exceder de las siguientes cantidades:
+Límite general: 1.500 euros anuales por el total de aportaciones y de contribuciones empresariales.
+En dicho límite general tienen cabida las aportaciones del trabajador tanto a sistemas individuales como a sistemas de previsión social de empleo, sin necesidad en este último caso de estar condicionadas a la realización de contribuciones empresariales. 
+Incremento del límite anterior: 
+Hay que distinguir:
+Incremento por contribuciones empresariales y aportaciones del trabajador al mismo sistema de previsión social: 8.500 euros
+Las aportaciones del trabajador han de ser por importe igual o inferior a las cantidades que resulten del siguiente cuadro en función del rendimiento íntegro que perciba el trabajador del empleador que realice las contribuciones y del importe anual de la contribución empresarial:
+8.500 euros siempre que este incremento proceda de contribuciones empresariales a sistemas de empleo o de aportaciones del trabajador al mismo sistema de empleo por importe igual o inferior a tales contribuciones empresariales.
+Rendimientos íntegros de trabajo del trabajador (*) | 
+Importe anual de la contribución empresarial (**) | 
+Aportación máxima del trabajador (***) | 
+Rendimientos íntegros del trabajo igual o inferior a 60.000 euros | 
+Igual o inferior a 500 euros. | 
+El resultado de multiplicar la contribución empresarial por 2,5. | 
+Entre 500,01 y 1.500 euros. | 
+1.250 euros, más el resultado de multiplicar por 0,25 la diferencia entre la contribución empresarial y 500 euros. | 
+Más de 1.500 euros. | 
+El resultado de multiplicar la contribución empresarial por 1. | 
+Rendimientos íntegros del trabajo superior a 60.000 euros | 
+Cualquier importe | 
+El resultado de multiplicar la contribución empresarial por 1. | 
+Notas al cuadro:
+(*) No hay que considerar los rendimientos íntegros totales que perciba el trabajador, sino los rendimientos íntegros que procedan de cada empleador que efectúa la contribución. Por tanto, determinación del multiplicador debe efectuarse considerando los rendimientos procedentes de los distintos empleadores de manera individual. 
+(**) Aportaciones a distintos sistemas de previsión social por el mismo empleador: debe tomarse en consideración el importe de las contribuciones empresariales que efectúe cada empleador a cada uno de los sistemas de previsión social de manera individual, sin que proceda sumar las contribuciones empresariales a estos efectos.
+Aportaciones al mismo sistema de previsión social por distintos empleadores: han de tomarse en consideración las contribuciones realizadas por cada uno de los empleadores de manera individual.
+(***) Las aportaciones deben guardar relación con las contribuciones efectuadas al mismo sistema de previsión social.
+Las cantidades aportadas por la empresa que deriven de una decisión del trabajador tendrán la consideración de aportaciones del trabajador.
+Atención: la empresa que realiza la contribución deberá comunicar a la entidad gestora o aseguradora del instrumento de previsión social, respecto a cada uno de sus trabajadores, que concurre la circunstancia de que el trabajador obtenga en el ejercicio rendimientos íntegros del trabajo iguales o inferiores a 60.000 euros procedentes de la empresa.
+Incremento por aportaciones propias de trabajadores por cuenta propia/ autónomos: 4.250 euros
+Atención: el incremento en este límite de reducción, de 4.250 euros, previsto en el artículo 52.1.b) 2º de la Ley del IRPF no puede ser multiplicado por la realización de aportaciones a diversos de los instrumentos de los mencionados en dicho precepto, y detallados a continuación.
+Debe tratarse de una de las siguientes aportaciones:
+Aportaciones a los planes de pensiones sectoriales previstos en el artículo 67.1.a) del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, realizadas por trabajadores por cuenta propia o autónomos que se adhieran a dichos planes por razón de su actividad.
+Son los Planes de pensiones de empleo promovidos por las empresas incluidas en los acuerdos colectivos de carácter sectorial que instrumenten compromisos por pensiones en favor de sus personas trabajadoras, con especial atención a promover su implantación en las pequeñas y medianas empresas.
+Aportaciones a los planes de pensiones de empleo simplificados de trabajadores por cuenta propia o autónomos previstos en el artículo 67.1.c) del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones;
+Son los Planes de pensiones de trabajadores por cuenta propia o autónomos, promovidos por las asociaciones, federaciones, confederaciones o uniones de asociaciones de trabajadores por cuenta propia o autónomos, por sindicatos, por colegios profesionales o por mutualidades de previsión social, en los que sus personas partícipes exclusivamente sean personas trabajadoras por cuenta propia o autónomos. No se requerirá la condición previa de asociado al partícipe que desee adscribirse a un plan promovido por una asociación de trabajadores por cuenta propia o autónomos.
+Aportaciones propias que el empresario individual o el profesional realice a planes de pensiones de empleo, de los que sea promotor y, además, partícipe.
+Aportaciones propias que el empresario individual o el profesional realice a Mutualidades de Previsión Social de las que sea mutualista.
+Aportaciones propias que el empresario individual o el profesional realice a planes de previsión social empresarial o seguros colectivos de dependencia de los que, a su vez, sea tomador y asegurado.
+Importante: en todo caso, la cuantía máxima de reducción por aplicación de los incrementos previstos en los números 1.º y 2.º anteriores será de 8.500 euros anuales.
+Aportación anual máxima para seguros colectivos de dependencia
+Además, para las primas satisfechas por la empresa en virtud de contratos de seguro colectivo de dependencia contratados por esta para cubrir compromisos por pensiones e imputados al trabajador se establece un límite adicional, propio e independiente de los anteriores, de 5.000 euros anuales.
+Estos límites se aplicarán individualmente a cada partícipe integrado en la unidad familiar.
+Excepcionalmente, la empresa promotora podrá realizar aportaciones a un plan de pensiones de empleo del que sea promotor cuando sea preciso para garantizar las prestaciones en curso o los derechos de los partícipes de planes que incluya regímenes de prestación definida para la jubilación y se haya puesto de manifiesto, a través de las revisiones actuariales, la existencia de un déficit en el plan de pensiones.
+Regla especial para los empresarios individuales: A los efectos del cálculo de este límite las aportaciones propias que el empresario individual realice a seguros colectivos de dependencia de los que, a su vez, sea tomador y asegurado, se considerarán como contribuciones empresariales.
+Por tanto, en el caso de un empresario individual o autónomo, al no tener al mismo tiempo la condición de trabajador, asegurado y beneficiario, no resultará de aplicación el límite independiente de 5.000 euros por primas a seguros colectivos de dependencia del artículo 52.1 de la Ley del IRPF.
+B. Límite máximo conjunto de reducción en la base imponible
+Normativa: Art. 52.1 Ley IRPF
+En general
+El límite fiscal máximo conjunto de reducción a aplicar en la base imponible por aportaciones y contribuciones imputadas por el promotor a los sistemas de previsión social, incluidos, en su caso, los excesos pendientes de reducir, procedentes de los ejercicios 2020 a 2024, está constituido por la menor de las cantidades siguientes:
+El 30 por 100 de la suma de los rendimientos netos del trabajo y de actividades económicas percibidos individualmente en el ejercicio.
+El concepto de rendimiento neto del trabajo que debe tenerse en cuenta para aplicar el citado límite es el definido en el artículo 19 de la Ley del IRPF, esto es, el resultado de disminuir el rendimiento íntegro (incluyendo la minoración por aplicación de la reducción del artículo 18) en el importe de los gastos deducibles.
+Por lo que se refiere al rendimiento neto de actividades económicas es el determinado con anterioridad a la aplicación de las reducciones previstas artículo 32 de la Ley de IRPF. A estos efectos, se incluirán en la citada suma los rendimientos netos de actividades económicas atribuidos por entidades en régimen de atribución de rentas, siempre que el contribuyente partícipe o miembro de las mismas ejerza efectivamente la actividad económica.
+1.500 euros anuales
+Este límite se incrementará en los siguientes supuestos, en las cuantías que se indican:
+1.º En 8.500 euros anuales, siempre que tal incremento provenga de contribuciones empresariales, o de aportaciones del trabajador al mismo instrumento de previsión social por importe igual o inferior a las cantidades que resulten del siguiente cuadro, en función del rendimiento íntegro que perciba el trabajador del empleador que realice las contribuciones y del importe anual de la contribución empresarial:
+Rendimientos íntegros de trabajo del trabajador | 
+Importe anual de la contribución empresarial | 
+Aportación máxima del trabajador | 
+Rendimientos íntegros del trabajo igual o inferior a 60.000 euros | 
+Igual o inferior a 500 euros. | 
+El resultado de multiplicar la contribución empresarial por 2,5. | 
+Entre 500,01 y 1.500 euros. | 
+1.250 euros, más el resultado de multiplicar por 0,25 la diferencia entre la contribución empresarial y 500 euros. | 
+Más de 1.500 euros. | 
+El resultado de multiplicar la contribución empresarial por 1. | 
+Rendimientos íntegros del trabajo superior a 60.000 euros | 
+Cualquier importe | 
+El resultado de multiplicar la contribución empresarial por 1. | 
+A estos efectos, las cantidades aportadas por la empresa que deriven de una decisión del trabajador tendrán la consideración de aportaciones del trabajador.
+2º. En 4.250 euros anuales, siempre que tal incremento provenga de cualquiera de las siguientes aportaciones:
+Atención: el incremento en este límite de reducción, de 4.250 euros, previsto en el artículo 52.1.b) 2º de la Ley del IRPF no puede ser multiplicado por la realización de aportaciones a diversos de los instrumentos de los mencionados en dicho precepto, y detallados a continuación.
+Aportaciones a los planes de pensiones de empleo sectoriales previstos en el artículo 67.1.a) del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, realizadas por trabajadores por cuenta propia o autónomos que se adhieran a dichos planes por razón de su actividad.
+Aportaciones a los planes de pensiones de empleo simplificados de trabajadores por cuenta propia o autónomos previstos en el artículo 67.1 c) del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones.
+Aportaciones propias que el empresario individual o el profesional realice a planes de pensiones de empleo, de los que sea promotor y, además, partícipe.
+Aportaciones propias que el empresario individual o el profesional realice a Mutualidades de Previsión Social de las que sea mutualista.
+Aportaciones propias que el empresario individual o el profesional realice a planes de previsión social empresarial.
+Recuerde: en todo caso, la cuantía máxima de reducción por aplicación de los incrementos previstos en los números 1.º y 2.º anteriores será de 8.500 euros anuales.
+3º. Además, 5.000 euros anuales para las primas a seguros colectivos de dependencia satisfechas por la empresa.
+Las aportaciones propias que el empresario individual realice seguros colectivos de dependencia de los que, a su vez, sea tomador y asegurado, se considerarán como contribuciones empresariales, a efectos del cómputo de este límite.
+Importante: téngase en cuenta que la base imponible no puede resultar negativa como consecuencia de las reducciones, por lo que el importe de la misma debe tenerse en cuenta también como límite de la reducción.
+Atención: productos paneuropeos de pensiones individuales
+A los productos paneuropeos de pensiones individuales regulados en el Reglamento (UE) 2019/1238 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativo a un producto paneuropeo de pensiones individuales, les será de aplicación en el IRPF el tratamiento que corresponda a los planes de pensiones.
+En particular, las aportaciones del ahorrador a los productos paneuropeos de pensiones individuales podrán reducir la base imponible general en los mismos términos que las realizadas a los planes de pensiones y se incluirán en el límite máximo conjunto previsto en el artículo 52 de la Ley del IRPF para sistemas de previsión social.
+Particularidades relativas a los seguros de dependencia severa o de gran dependencia
+Cabe distinguir entre seguros privados y seguros colectivos.
+Seguros privados: sin perjuicio de que estén sometidas a los anteriores límites máximos de reducción, en el caso de primas satisfechas a seguros privados que cubran el riesgo de dependencia severa o de gran dependencia, deberá tenerse en cuenta, además, que el conjunto de las reducciones practicadas por todas las personas que satisfagan primas a favor de un mismo contribuyente, incluidas las del propio contribuyente, no podrá exceder de 1.500 euros anuales, con independencia de la edad del contribuyente y, en su caso, de la edad del aportante.
+Seguros colectivos: los compromisos por pensiones asumidos por las empresas, incluyendo las prestaciones causadas, podrán instrumentarse, mediante contratos de seguros colectivos de dependencia efectuados de acuerdo con lo previsto en la disposición adicional primera del texto refundido de la Ley de Regulación de los Planes y fondos de Pensiones, aprobado por el Real Decreto Legislativo 1/2002, de 29 de noviembre, en los que como tomador del seguro figurará exclusivamente la empresa y la condición de asegurado y beneficiario corresponderá al trabajador. En este caso, las primas satisfechas por la empresa en virtud de estos contratos de seguro e imputadas al trabajador tendrán un límite de reducción propio e independiente de 5.000 euros anuales.
+Comentario: la disposición adicional primera del texto refundido de la Ley de Regulación de los Planes y Fondos de Pensiones aprobado por Real Decreto Legislativo 1/2002, de 29 de noviembre fue modificada, con efectos desde el 4 de septiembre de 2018, por el artículo primero del Real Decreto-ley 11/2018, de 31 de agosto, de transposición de directivas en materia de protección de los compromisos por pensiones con los trabajadores, prevención del blanqueo de capitales y requisitos de entrada y residencia de nacionales de países terceros y por el que se modifica la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE de 4 de septiembre).
+Declaración Renta 2025: en el apartado "Reducciones por aportaciones y contribuciones a sistemas de previsión social" de la declaración de IRPF se distingue entre:
+Aportaciones del trabajador, salvo las consignadas en las casillas [0438] y [0426] . Casilla [0465]
+Aportaciones efectuadas por la empresa que deriven de una decisión del trabajador. Casilla [0438]
+Aportaciones del trabajador al plan de pensiones de empleo, mutualidad de previsión social o plan de previsión social empresarial, siempre que se hayan efectuado contribuciones empresariales. Casilla [0426]
+Contribuciones empresariales a sistemas de previsión social, excepto las realizadas a seguros colectivos de dependencia y las aportaciones de empresarios individuales a sistemas de previsión social. Casilla [0427]
+Aportaciones de trabajadores por cuenta propia o autónomos, empresarios individuales o profesionales. Casilla [0499]
+Contribuciones a seguros colectivos de dependencia. Casilla [0466]
+C. Exceso de aportaciones y contribuciones realizadas y no reducidas en ejercicios anteriores
+Normativa: Arts. 52.2 Ley IRPF; art. 51 y disposición transitoria decimonovena Reglamento IRPF 
+Las cantidades aportadas por los partícipes, mutualistas o asegurados a sistemas de previsión social, incluidas las realizadas por el promotor o por la empresa que les hubiesen sido imputadas que no hubieran podido ser objeto de reducción en los ejercicios 2020 a 2024 por insuficiencia de base imponible o por aplicación del límite porcentual del 30 por 100 de la suma de los rendimientos netos del trabajo y de actividades económicas, se imputarán al presente ejercicio, siempre que se hubiera solicitado en las respectivas declaraciones poder reducir el exceso en los cinco ejercicios siguientes.
+La reducción de los excesos de estos ejercicios 2020 a 2024, se realizará con prioridad a la que corresponda a las aportaciones efectuadas y contribuciones imputadas en el ejercicio y se efectuará con sujeción a los límites máximos de reducción que se indicaron con anterioridad.
+En cuanto a la forma de aplicar los excesos el Reglamento del IRPF permite la aplicación del límite máximo incrementado (1.500 + 8.500 euros) con independencia de la procedencia de las cantidades aportadas, entendiendo que en el año en el que se hubieran abonado respetaron las aportaciones anuales máximas (artículo 51.6 y disposición adicional decimosexta de la Ley del IRPF).
+Por otra parte, los excesos correspondientes a las primas de seguros colectivos de dependencia se imputarán respetando su propio límite.
+En el supuesto de que el límite del 30 por 100 de los rendimientos netos del trabajo y de actividades económicas o la cuantía de la base imponible general no permitan aplicar la totalidad de las aportaciones y contribuciones a sistemas de previsión social y de las primas a seguros colectivos de dependencia, se procederá de la forma siguiente:
+Para calcular la reducción aplicable se determinarán los importes máximos que pueden ser reducidos por cada uno de estos conceptos (esto es, por un lado, por aportaciones y contribuciones a sistemas de previsión social y, por otro, primas de seguros colectivos de dependencia) en cada uno de los años, teniendo en cuenta las cantidades reducidas por excesos de años anteriores.
+A estos efectos, para las aportaciones y contribuciones a sistemas de previsión social, el límite del artículo 52.1.b) de la Ley del IRPF opera por su importe total incrementado (1.500 + 8.500) sin distinguir la procedencia de las aportaciones, siempre que en el período en el que se efectuaran cumplieran con el límite financiero de la disposición adicional decimosexta de la Ley del IRPF en la redacción que estuviera en vigor en dicho periodo. El límite del 30 por 100 de los rendimientos netos del trabajo y de actividades económicas, o, en último término, la cuantía de la base imponible general, operará como límite global.
+Se aplicarán por orden de antigüedad los importes reducibles en cada uno de los años y en caso de que, para un mismo año, no pudieran reducirse la totalidad de los importes y concurrieran en el mismo aportaciones y contribuciones empresariales y primas a seguros colectivos de dependencia, se reducirán, en primer lugar, las aportaciones y contribuciones empresariales. 
+Atención: el artículo 1 del Real Decreto 1039/2022, de 27 de diciembre (BOE del 29 de diciembre) modificó el artículo 51 y la disposición transitoria decimonovena del Reglamento del IRPF para facilitar la aplicación de los excesos pendientes de reducción y mitigar su complejidad. Para ello, se elimina la aplicación proporcional de los excesos entre aportaciones o contribuciones, y se permite la aplicación del límite máximo incrementado (1.500 + 8.500 euros) con independencia de la procedencia de las cantidades aportadas, entendiendo que en el año en el que se hubieran abonado respetaron las aportaciones anuales máximas. 
+D. Exceso de aportaciones y contribuciones correspondientes al ejercicio
+Normativa: Arts. 52.2 Ley IRPF y 51 Reglamento IRPF 
+Como consecuencia de la reducción con carácter prioritario de cantidades pendientes de ejercicios anteriores, es posible que no puedan reducirse la totalidad de las cantidades aportadas en el ejercicio incluyendo, en su caso, las contribuciones del promotor o las realizadas por la empresa que les hubiesen sido imputadas, por insuficiencia de base imponible o por aplicación del límite porcentual del 30 por 100 de la suma de los rendimientos netos del trabajo y de actividades económicas anteriormente comentado, generándose un exceso trasladable a ejercicios futuros.
+Dicho exceso se podrá aplicar en los cinco ejercicios siguientes respetando el límite total incrementado a que se refiere el 52.1 de la Ley del IRPF, con independencia de la procedencia de las cantidades aportadas, sin incluir el límite adicional aplicable a las primas a seguros colectivos de dependencia satisfechas por la empresa. 
+Atención: las cantidades correspondientes al exceso de aportaciones realizadas y no reducidas en los ejercicios 2020 a 2024 pendientes de aplicar al inicio del ejercicio, las aplicadas en la declaración y el remanente pendiente de aplicación en ejercicios futuros así como las aportaciones y contribuciones de 2025 no aplicadas cuyo importe se solicita poder reducir en los 5 ejercicios siguientes, deben hacerse constar en el Anexo C.3 de la declaración, en alguno de los siguientes apartados, según corresponda: "Exceso no reducido de las aportaciones y contribuciones empresariales a sistemas de previsión social correspondientes a los ejercicios 2020 a 2024 pendientes de reducir excepto por contribuciones empresariales a seguros colectivos de dependencia", o bien en el apartado relativo a "Exceso no reducido derivado de contribuciones empresariales a seguros colectivos de dependencia pendientes de reducir en los ejercicios siguientes".
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

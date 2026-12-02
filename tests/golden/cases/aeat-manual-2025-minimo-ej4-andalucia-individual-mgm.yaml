@@ -1,0 +1,25 @@
+id: aeat-manual-2025-minimo-ej4-andalucia-individual-mgm
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 4 (Andalucía): individual doña M.G.M. (discapacidad propia y ascendiente)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-4.html", locator: "Solución 2"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "andalucia"
+  tributacion: "individual"
+  contribuyente: 
+    edad: 50
+    discapacidad_pct: 34
+  hijos: 
+    - edad: 15
+    - edad: 10
+  reparto_descendientes: "50%"
+  ascendiente: 
+    edad: 70
+    discapacidad_pct: 33
+    pension_incapacidad_permanente_exenta: true
+expected:
+  minimo_personal_familiar_estatal: 15250
+  minimo_personal_familiar_autonomico: 15915
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 15.250 (estatal) | 15.915 (autonómico)"
+notes: "Importes autonómicos de Andalucía: contribuyente 5.790; descendientes 2.510/2.820 al 50%; ascendiente 1.200; discapacidad 3.130. La madre (70) cumple el requisito de rentas (pensión exenta); el padre (22.800) no."
+skip_reason: null

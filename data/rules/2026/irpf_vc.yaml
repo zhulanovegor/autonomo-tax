@@ -1,0 +1,306 @@
+# Generated 2026-12-02 by rules-agent from the saved BOE snapshots in sources/boe/.
+# Every quote was machine-checked as an exact substring of source.file (whitespace-trimmed lines) when this file was generated.
+# Region: Comunitat Valenciana (vc). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2026
+area: irpf_vc
+params:
+  irpf.vc.general_scale:
+    value:
+    - up_to: 12000
+      rate: 0.088
+    - up_to: 22000
+      rate: 0.117
+    - up_to: 32000
+      rate: 0.146
+    - up_to: 42000
+      rate: 0.17
+    - up_to: 52000
+      rate: 0.194
+    - up_to: 62000
+      rate: 0.219
+    - up_to: 72000
+      rate: 0.244
+    - up_to: 100000
+      rate: 0.261
+    - up_to: 150000
+      rate: 0.2735
+    - up_to: 200000
+      rate: 0.2835
+    - up_to: null
+      rate: 0.2935
+    unit: brackets
+    source:
+      boe_id: BOE-A-1998-8202
+      article: art. 2.1 (redacción art. 18 Ley 5/2026 GV, efectos hechos imponibles devengados desde 1-1-2026)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202#a2
+      file: sources/boe/BOE-A-1998-8202_Ley-13-1997-GV-tramo-autonomico-IRPF.txt
+      block: a2
+      version: '2026-08-11'
+      quote: |-
+        0 | 0 | 12.000 | 8,8
+        12.000 | 1.056 | 10.000 | 11,7
+        22.000 | 2.226 | 10.000 | 14,6
+        32.000 | 3.686 | 10.000 | 17
+        42.000 | 5.386 | 10.000 | 19,4
+        52.000 | 7.326 | 10.000 | 21,9
+        62.000 | 9.516 | 10.000 | 24,4
+        72.000 | 11.956 | 28.000 | 26,1
+        100.000 | 19.264 | 50.000 | 27,35
+        150.000 | 32.939 | 50.000 | 28,35
+        200.000 | 47.114 | en adelante | 29,35
+      quote_full: |-
+        0 | 0 | 12.000 | 8,8
+        12.000 | 1.056 | 10.000 | 11,7
+        22.000 | 2.226 | 10.000 | 14,6
+        32.000 | 3.686 | 10.000 | 17
+        42.000 | 5.386 | 10.000 | 19,4
+        52.000 | 7.326 | 10.000 | 21,9
+        62.000 | 9.516 | 10.000 | 24,4
+        72.000 | 11.956 | 28.000 | 26,1
+        100.000 | 19.264 | 50.000 | 27,35
+        150.000 | 32.939 | 50.000 | 28,35
+        200.000 | 47.114 | en adelante | 29,35
+      also_boe_id: BOE-A-2026-19331
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "Ley 5/2026 GV art.18: \"Con efectos para los hechos imponibles devengados desde el 1 de enero de 2026, inclusive\"; DOGV 10425 of 2026-08-10, in force 2026-08-11; IRPF accrues 31-12 so whole year 2026 (retroactive vs. in-year payments); 8,8..29,35 and cuotas recomputed exact"}
+    note: 'Ley 5/2026 GV (BOE-A-2026-19331, published 2026-08-10) art. 18: new scale with RETROACTIVE effect for hechos imponibles devengados from 1 Jan 2026. Consolidated Ley 13/1997 carries it as version 2026-08-11 (publication date), not 2026-01-01.'
+  irpf.vc.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIRPF art.76 v2024-12-22 (state law) = art.66 scale 9,5..15; no Valencian own savings scale in Ley 13/1997"}
+    note: Autonomic savings scale is fixed by state law for all common-regime regions (Valencia has no own savings scale in Ley 13/1997). State (art. 66) + autonomic (art. 76) = 19/21/23/27/30%.
+  irpf.vc.min_taxpayer:
+    value:
+      base: 6105
+      over_65: 1265
+      over_75: 1540
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-1998-8202
+      article: art. 2 bis.1
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202#a2-2
+      file: sources/boe/BOE-A-1998-8202_Ley-13-1997-GV-tramo-autonomico-IRPF.txt
+      block: a2-2
+      version: '2022-10-28'
+      quote: |-
+        a) El mínimo del contribuyente será, con carácter general, de 6.105 euros anuales.
+        b) Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.265 euros anuales; si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.540 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "Ley 13/1997 art.2 bis.1 (added by art.3 Decreto-ley 14/2022 de 24-10, in force 2022-10-28, no temporal limit) = state x1,10: 6.105/1.265/1.540. First year of effect = tax year 2022 (resolves the author's \"not verifiable\" note)"}
+    note: 'Valencia mínimos: art. 2 bis Ley 13/1997 (added by art. 3 Decreto-ley 14/2022 GV; ~ +10% over state). Consolidated text shows a single open-ended version (no end date). First year of effect: tax year 2022 (Decreto-ley 14/2022 GV art. 3, in force 2022-10-28; confirmed by rules-verifier 2026-12-02).'
+  irpf.vc.min_descendants:
+    value:
+      first: 2640
+      second: 2970
+      third: 4400
+      fourth_plus: 4950
+      under_3_extra: 3080
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-1998-8202
+      article: art. 2 bis.2
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202#a2-2
+      file: sources/boe/BOE-A-1998-8202_Ley-13-1997-GV-tramo-autonomico-IRPF.txt
+      block: a2-2
+      version: '2022-10-28'
+      quote: |-
+        – 2.640 euros anuales por el primer descendiente.
+        – 2.970 euros anuales por el segundo.
+        – 4.400 euros anuales por el tercero.
+        – 4.950 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - b) En el supuesto contemplado en el apartado 2 del artículo 58 de la Ley 35/2006, de 28 de noviembre, el mínimo a que se refiere el apartado a anterior se aumentará en 3.080 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "art.2 bis.2: 2.640/2.970/4.400/4.950/+3.080 = state x1,10 exactly"}
+    note: 'Valencia mínimos: art. 2 bis Ley 13/1997 (added by art. 3 Decreto-ley 14/2022 GV; ~ +10% over state). Consolidated text shows a single open-ended version (no end date). First year of effect: tax year 2022 (Decreto-ley 14/2022 GV art. 3, in force 2022-10-28; confirmed by rules-verifier 2026-12-02).'
+  irpf.vc.min_ascendants:
+    value:
+      over_65: 1265
+      over_75: 1540
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-1998-8202
+      article: art. 2 bis.3
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202#a2-2
+      file: sources/boe/BOE-A-1998-8202_Ley-13-1997-GV-tramo-autonomico-IRPF.txt
+      block: a2-2
+      version: '2022-10-28'
+      quote: a) En el supuesto previsto en el apartado 1 del artículo 59 de la Ley 35/2006, de 28 de noviembre, 1.265 euros anuales.
+      quote_more:
+      - b) En el supuesto previsto en el apartado 2 del artículo 59 de la Ley 35/2006, de 28 de noviembre, el mínimo a que se refiere el apartado a anterior se aumentará en 1.540 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "art.2 bis.3: 1.265 / +1.540 = state x1,10"}
+    note: 'Valencia mínimos: art. 2 bis Ley 13/1997 (added by art. 3 Decreto-ley 14/2022 GV; ~ +10% over state). Consolidated text shows a single open-ended version (no end date). First year of effect: tax year 2022 (Decreto-ley 14/2022 GV art. 3, in force 2022-10-28; confirmed by rules-verifier 2026-12-02).'
+  irpf.vc.min_disability:
+    value:
+      d33: 3300
+      d65: 9900
+      assistance: 3300
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-1998-8202
+      article: art. 2 bis.4
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202#a2-2
+      file: sources/boe/BOE-A-1998-8202_Ley-13-1997-GV-tramo-autonomico-IRPF.txt
+      block: a2-2
+      version: '2022-10-28'
+      quote: |-
+        – 3.300 euros anuales cuando el contribuyente sea una persona con discapacidad.
+        – 9.900 euros anuales cuando el contribuyente sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 %.
+      quote_more:
+      - – En el supuesto previsto en el párrafo segundo del apartado 1 del artículo 60 de la Ley 35/2006, de 28 de noviembre, los mínimos regulados en este apartado se aumentarán en 3.300 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "art.2 bis.4: 3.300 / 9.900 / +3.300 = state x1,10"}
+    note: 'Valencia mínimos: art. 2 bis Ley 13/1997 (added by art. 3 Decreto-ley 14/2022 GV; ~ +10% over state). Consolidated text shows a single open-ended version (no end date). First year of effect: tax year 2022 (Decreto-ley 14/2022 GV art. 3, in force 2022-10-28; confirmed by rules-verifier 2026-12-02). Same amounts apply per disabled ascendant/descendant (art. 2 bis.4.b).'
+  irpf.vc.deductions:
+    value:
+    - id: vc_ded_alquiler_vivienda_habitual
+      name: Arrendamiento (o cesión en uso) de la vivienda habitual
+      amount_or_pct:
+        pct: 0.2
+        cap: 800
+        one_condition:
+          pct: 0.25
+          cap: 950
+        two_or_more_conditions:
+          pct: 0.3
+          cap: 1100
+        conditions_list:
+        - edad <= 35 años
+        - discapacidad >= 65% (o intelectual/mental >= 33%)
+        - víctima de violencia de género (Ley 7/2012 GV)
+      limit:
+        cap_eur: 800
+        prorated_by_days: true
+        shared_equally_between_declarants_same_dwelling: true
+        note: 'Married couple filing separately: the cap is split 50/50 (also gananciales regime paying from common funds, regardless of who signs the lease).'
+      income_limit:
+        individual: 30000
+        joint: 47000
+        measure: base liquidable general + base liquidable del ahorro
+      conditions:
+      - Vivienda habitual efectivamente ocupada; contrato posterior al 23-04-1998 y duración >= 1 año
+      - Durante al menos la mitad del período, ni el contribuyente ni su unidad familiar son titulares (pleno dominio o derecho real de uso/disfrute) de otra vivienda a menos de 50 km de la arrendada
+      - Sin derecho a deducción por inversión en vivienda habitual en el mismo período
+      - Compatible con la deducción ñ) (alquiler por traslado de municipio)
+      article: art. 4.Uno.n) y 4.Cuatro, Ley 13/1997 GV
+      quote: |-
+        – El 20 %, con el límite de 800 euros.
+        – El 25 %, con el límite de 950 euros, si el arrendatario reúne una de las siguientes condiciones, o del 30 %, con el límite de 1.100 euros, si reúne dos o más:
+      quote_more:
+      - la suma de la base liquidable general y de la base liquidable del ahorro no podrá ser superior a los 30.000 euros, en tributación individual, o a 47.000 euros, en tributación conjunta.
+      - 1.º Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por el mismo, siempre que la fecha del contrato sea posterior al 23 de abril de 1998 y su duración sea igual o superior a un año. A estos efectos, se estará al concepto de vivienda habitual recogido en la normativa estatal reguladora del impuesto.
+      - |-
+        3.º Que el contribuyente no tenga derecho por el mismo período impositivo a ninguna deducción por inversión en vivienda habitual.
+        4.º Que la suma de la base liquidable general y de la base liquidable del ahorro no sea superior a los límites establecidos en el párrafo primero del apartado cuatro de este artículo.
+      - ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, de manera individual o conjuntamente, de la totalidad del pleno dominio o de un derecho real de uso o disfrute constituido sobre otra vivienda distante a menos de cincuenta kilómetros de la vivienda arrendada
+      - "Cuando dos o más contribuyentes declarantes del impuesto tengan derecho a la aplicación de esta deducción por una misma vivienda, el límite se prorrateará entre ellos por partes iguales."
+      - "Esto último será de aplicación, en particular, en el supuesto de cónyuges sujetos al régimen económico matrimonial de gananciales que hayan satisfecho las rentas con cargo a bienes comunes, con independencia de quien figure en el contrato de arrendamiento."
+    - id: vc_ded_alquiler_traslado_actividad
+      name: Arrendamiento de vivienda por traslado de municipio para realizar una actividad (cuenta propia o ajena)
+      amount_or_pct:
+        pct: 0.1
+        cap: 224
+      limit:
+        cap_eur: 224
+        prorated_by_days: true
+        shared_equally_between_declarants_same_dwelling: true
+      income_limit:
+        individual: 30000
+        joint: 47000
+        measure: base liquidable general + base liquidable del ahorro
+      conditions:
+      - Vivienda arrendada en la Comunitat Valenciana a más de 50 km de la vivienda en que residía antes
+      - Cantidades no retribuidas por el empleador
+      - Compatible con la deducción n)
+      article: art. 4.Uno.ñ) y 4.Cuatro, Ley 13/1997 GV
+      quote: 'ñ) Por el arrendamiento de una vivienda, como consecuencia de la realización de una actividad, por cuenta propia o ajena, en municipio distinto de aquel en el que el contribuyente residía con anterioridad: el 10 % de las cantidades satisfechas en el periodo impositivo, con el límite de 224 euros.'
+      quote_more:
+      - 1.º Que la vivienda arrendada, radicada en la Comunitat Valenciana, diste más de 50 kilómetros de aquella en la que el contribuyente residía inmediatamente antes del arrendamiento.
+      - la suma de la base liquidable general y de la base liquidable del ahorro no podrá ser superior a los 30.000 euros, en tributación individual, o a 47.000 euros, en tributación conjunta.
+    - id: vc_ded_dos_o_mas_descendientes
+      name: Contribuyentes con dos o más descendientes
+      amount_or_pct:
+        pct_of_cuota_integra_autonomica: 0.1
+      limit: null
+      income_limit:
+        sum_of_bases_imponibles_max: 30000
+        note: Suma de las bases imponibles del contribuyente con derecho al mínimo por descendientes, de los propios descendientes y del resto de la unidad familiar que tribute conjuntamente; ver art. 4.Uno.t).2)
+      conditions:
+      - Los descendientes generan derecho al mínimo por descendientes estatal
+      article: art. 4.Uno.t), Ley 13/1997 GV
+      quote: 't) Por contribuyentes con dos o más descendientes: el 10 % del importe de la cuota íntegra autonómica, en tributación individual o conjunta'
+      quote_more:
+      - '2) Que la suma de las siguientes bases imponibles no sea superior a 30.000 euros:'
+    unit: list
+    source:
+      boe_id: BOE-A-1998-8202
+      article: art. 4 (deducciones autonómicas), Ley 13/1997 GV
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202#a4
+      file: sources/boe/BOE-A-1998-8202_Ley-13-1997-GV-tramo-autonomico-IRPF.txt
+      block: a4
+      version: '2026-07-03'
+      quote: Artículo 4. Deducciones autonómicas.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "Ley 13/1997 art.4.Uno n) 20 %/800, 25 %/950, 30 %/1.100; ñ) 10 %/224; t) 10 % cuota íntegra autonómica, bases <= 30.000; art.4.Cuatro limits 30.000/47.000; all item quotes present in version in force at year-end (2025-12-30 / 2026-07-03); compatibility n/ñ confirmed"}
+    note: Only the deductions relevant to a married autónomo renting his habitual home are catalogued; art. 4 contains many more (nacimiento, familia numerosa, guardería, donaciones, ...). Quotes are taken from the consolidated version in force at the end of the year (2026-07-03). Items carry their own quote/quote_more.
+    todo: Other art. 4 deductions (a-ae) are not catalogued; add if the profile needs them (children, disability, donations, energy works).

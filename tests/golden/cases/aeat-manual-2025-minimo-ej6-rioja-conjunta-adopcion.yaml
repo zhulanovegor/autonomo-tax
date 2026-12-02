@@ -1,0 +1,21 @@
+id: aeat-manual-2025-minimo-ej6-rioja-conjunta-adopcion
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 6 (La Rioja): conjunta, hijo adoptado con discapacidad", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-6.html", locator: "Solución"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "la_rioja"
+  tributacion: "conjunta_monoparental"
+  contribuyente: 
+    edad: 31
+  hijo_adoptado: 
+    edad: 5
+    discapacidad_pct: 40
+    adoptado_en_2025: true
+expected:
+  minimo_personal_familiar_estatal: 13750
+  minimo_personal_familiar_autonomico: 14050
+  reduccion_base_tributacion_conjunta: 2150
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 13.750 (estatal) | 14.050 (autonómico). ... puede reducirse la base imponible en 2.150 euros anuales, al tratarse de la segunda de las modalidades de unidad familiar"
+notes: "5.550 + 2.400 + 2.800 (<3 años/adopción) + 3.000 (discapacidad; La Rioja 3.300). Reducción base 2.150 (monoparental)."
+skip_reason: null

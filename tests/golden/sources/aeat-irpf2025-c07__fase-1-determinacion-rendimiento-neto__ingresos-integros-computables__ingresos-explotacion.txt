@@ -1,0 +1,27 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-1-determinacion-rendimiento-neto/ingresos-integros-computables/ingresos-explotacion.html
+
+ 1. Ingresos de explotación
+Tienen esta consideración la totalidad de los ingresos íntegros derivados de la venta de bienes o prestaciones de servicios que constituyan el objeto propio de la actividad, incluidos, en su caso, los procedentes de servicios accesorios a la actividad principal.
+Véase la norma de registro y valoración 14ª del Plan General de Contabilidad, aprobado por Real Decreto 1514/2007, de 16 de noviembre (BOE de 20 de noviembre), dedicada a ingresos por ventas y prestación de servicios.
+De acuerdo con dicha norma los ingresos procedentes de la venta de bienes y de la prestación de servicios se valorarán por el valor razonable de la contrapartida, recibida o por recibir, derivada de los mismos, que, salvo evidencia en contrario, será el precio acordado para dichos bienes o servicios, deducido el importe de cualquier descuento, rebaja en el precio u otras partidas similares que la empresa pueda conceder, así como los intereses incorporados al nominal de los créditos. No obstante, podrán incluirse los intereses incorporados a los créditos comerciales con vencimiento no superior a un año que no tengan un tipo de interés contractual, cuando el efecto de no actualizar los flujos de efectivo no sea significativo.
+Los impuestos que gravan las operaciones de venta de bienes y prestación de servicios que la empresa debe repercutir a terceros como el Impuesto sobre el Valor Añadido y los Impuestos Especiales, así como las cantidades recibidas por cuenta de terceros, no formarán parte de los ingresos.
+Cuando medie contraprestación y esta sea notoriamente inferior al valor de mercado de los bienes vendidos y de los servicios prestados, la valoración de los mismos se efectuará por su valor normal en el mercado. 
+En las operaciones económicas realizadas con una sociedad con la que se den relaciones de vinculación en los términos previstos en el artículo 18 de la LIS, las operaciones entre personas o entidades vinculadas se valorarán por su valor de mercado. Se entenderá por valor de mercado aquel que se habría acordado por personas o entidades independientes condiciones que respeten el principio de libre competencia. 
+En estos casos el titular de la actividad deberá cumplir las obligaciones de documentación de las operaciones vinculadas en los términos y condiciones establecidos en el capítulo V del título I (artículos 13 a 16) del Reglamento del Impuesto sobre Sociedades, aprobado por Real Decreto 634/2015, de 10 de julio (BOE de 11 de julio).
+Personas o entidades vinculadas:
+Para determinar cuándo hay vinculación ha de atenderse a lo dispuesto en el artículo 18.2 de la LIS, en el que se consideran personas o entidades vinculadas:
+Una entidad y sus socios o partícipes.
+Una entidad y sus consejeros o administradores, salvo en lo correspondiente a la retribución por el ejercicio de sus funciones.
+Una entidad y los cónyuges o personas unidas por relaciones de parentesco, en línea directa o colateral, por consanguinidad o afinidad hasta el tercer grado de los socios o partícipes, consejeros o administradores.
+Una entidad y los consejeros o administradores de otra entidad, cuando ambas entidades pertenezcan a un grupo.
+En los supuestos en los que la vinculación se defina en función de la relación de los socios o partícipes con la entidad, la participación deberá ser igual o superior al 25 por 100. La mención a los administradores incluirá a los de derecho y a los de hecho. En los supuestos en los que la vinculación no se defina en función de la relación socios o partícipes-entidad, el porcentaje de participación a considerar será el 25 por 100.
+En estos supuestos, el contribuyente del IRPF deberá cumplir las obligaciones de documentación de las operaciones vinculadas en los términos y condiciones establecidos en el capítulo V (artículos 13 a 16) del Reglamento del Impuesto sobre Sociedades, aprobado por Real Decreto 634/2015, de 10 de julio (BOE de 11 de julio).
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

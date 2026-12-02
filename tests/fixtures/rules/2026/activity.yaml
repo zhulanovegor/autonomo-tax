@@ -1,0 +1,194 @@
+# FAKE TEST FIXTURE - invented numbers, not real tax rules
+year: 2026
+area: activity
+params:
+  activity.eds.difficult_expenses_pct:
+    value: 0.05
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 30.2.4a (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 30.2.4a'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.eds.difficult_expenses_cap:
+    value: 2000
+    unit: EUR
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 30.2.4a (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 30.2.4a'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.start_reduction_pct:
+    value:
+      pct: 0.2
+      net_income_cap: 100000
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 32.3 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 32.3'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.reduction_32_2:
+    value:
+      art_32_2_1:
+        applies_if: fixture
+        base_reduction: 2000
+        additional_tiers:
+        - net_up_to: 14047.5
+          amount: 6498
+        - net_above: 14047.5
+          net_below: 19747.5
+          amount: 6498 - 1.14 * (net_income - 14047.5)
+        additional_only_if_other_income_not_above: 6500
+        disability:
+          d33: 3500
+          d65_or_assistance: 7750
+      art_32_2_3:
+        applies_if: fixture
+        tiers:
+        - income_up_to: 8000
+          amount: 1620
+        - income_above: 8000
+          income_up_to: 12000
+          amount: 1620 - 0.405 * (income - 8000)
+        combined_cap_with_art_20: 3700
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 32.2 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 32.2'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.supplies_home_office_pct:
+    value: 0.3
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 30.2.5a.b (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 30.2.5a.b'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.health_insurance_cap:
+    value:
+      per_person: 500
+      per_person_disabled: 1500
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 30.2.5a.a (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 30.2.5a.a'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.dietas:
+    value:
+      spain_overnight: 53.34
+      spain_no_overnight: 26.67
+      abroad_overnight: 91.35
+      abroad_no_overnight: 48.08
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 9 RIRPF (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 9 RIRPF'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.m130.rate:
+    value: 0.2
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 110 RIRPF (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 110 RIRPF'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.m130.deduction_110_3c:
+    value:
+      applies_if_previous_year_net_income_up_to: 12000
+      tiers:
+      - net_up_to: 9000
+        amount: 100
+      - net_from: 9000.01
+        net_up_to: 10000
+        amount: 75
+      - net_from: 10000.01
+        net_up_to: 11000
+        amount: 50
+      - net_from: 11000.01
+        net_up_to: 12000
+        amount: 25
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 110.3.c (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 110.3.c'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.m130.exemption_70pct_withholding:
+    value: 'FAKE rule text: exempt if at least 70% of prior-year income had withholding'
+    unit: text
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 109.1 (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 109.1'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  activity.withholding_professional:
+    value:
+      general: 0.15
+      start: 0.07
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 95.1 RIRPF (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 95.1 RIRPF'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02

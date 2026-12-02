@@ -1,0 +1,402 @@
+# Generated 2026-12-02 by regions-agent from the saved BOE snapshots in sources/boe/ (MC_*.txt).
+# Every quote was copied from the snapshot line(s) of the version in force at 31 Dec 2026 (tools/verify_rules.py checks it).
+# Region: Región de Murcia (mc). Profile: autónomo, EDS. See docs/CONTRACT.md §8 and data/rules/README.md.
+year: 2026
+area: irpf_mc
+params:
+  irpf.mc.general_scale:
+    value:
+    - up_to: 12450
+      rate: 0.095
+    - up_to: 20200
+      rate: 0.112
+    - up_to: 34000
+      rate: 0.133
+    - up_to: 60000
+      rate: 0.179
+    - up_to: null
+      rate: 0.225
+    unit: brackets
+    source:
+      boe_id: BOE-A-2011-10542
+      article: art. 2 (redacción Ley 14/2018, de 26 de diciembre)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542#a2
+      file: sources/boe/MC_BOE-A-2011-10542_TR-tributos-cedidos-Murcia.txt
+      block: a2
+      version: '2019-01-01'
+      quote: |-
+        0 | 0 | 12.450,00 | 9,50
+        12.450,00 | 1.182,75 | 7.750,00 | 11,20
+        20.200,00 | 2.050,75 | 13.800,00 | 13,30
+        34.000,00 | 3.886,15 | 26.000,00 | 17,90
+        60.000,00 | 8.540,15 | En adelante. | 22,50
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Re-fetched from BOE API: art. 2 a2 v2019-01-01 (Ley 14/2018). Quote present in fresh text of version in force at 31-12-2026; every bound/rate in value equals the table; cuotas íntegras recomputed cumulatively at all bounds: OK."
+    note: Escala vigente desde 2019-01-01 (Ley 14/2018, BOE-A-2019-2039); sin cambios posteriores en el texto consolidado a 2026-12-02 (Ley 3/2025 de la Región de Murcia modifica los arts. 1 y 13, no el art. 2).
+  irpf.mc.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh LIRPF art. 76 (a76) v2024-12-22 (Ley 7/2024 DF 7.2, efectos 1-1-2025) is the version in force at 31-12-2026; quote present; bounds/rates equal; cuotas recomputed (570/5.190/22.440/35.940): OK."
+    note: Escala autonómica del ahorro fijada por la ley estatal (art. 76 LIRPF) para todas las comunidades de régimen común; Región de Murcia no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %.
+  irpf.mc.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 57 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a57
+      version: '2015-01-01'
+      quote: |-
+        1. El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.
+        2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Murcia fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Región de Murcia no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba).'
+  irpf.mc.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 58.1 and 58.2 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a58
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a58
+      version: '2015-01-01'
+      quote: |-
+        2.400 euros anuales por el primero.
+        2.700 euros anuales por el segundo.
+        4.000 euros anuales por el tercero.
+        4.500 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - 2. Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 2.800 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Murcia fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Región de Murcia no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba).'
+  irpf.mc.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 59.1 and 59.2 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a59
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a59
+      version: '2015-01-01'
+      quote: 1. El mínimo por ascendientes será de 1.150 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.400 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Murcia fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Región de Murcia no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba).'
+  irpf.mc.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 60.1 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a60
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a60
+      version: '2015-01-01'
+      quote: 1. El mínimo por discapacidad del contribuyente será de 3.000 euros anuales cuando sea una persona con discapacidad y 9.000 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.000 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Murcia fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Región de Murcia no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba).'
+  irpf.mc.deductions:
+    value:
+    - id: mc_ded_gastos_guarderia
+      name: Gastos de guardería (Primer Ciclo de Educación Infantil)
+      amount_or_pct:
+        pct: 0.2
+        cap_per_child: 1000
+      limit:
+        cap_eur_per_child: 1000
+        note: 'Base: custodia, alimentación y vestuario escolar; incluye preinscripción y matrícula; se minora por becas/ayudas. Prorrateo entre progenitores en tributación individual.'
+      income_limit:
+        individual: 30000
+        joint: 50000
+        measure: base imponible general + base imponible del ahorro
+      conditions:
+      - Hijos/descendientes con derecho al mínimo por descendientes (art. 58 LIRPF)
+      - Centro autorizado e inscrito por la Consejería de Educación
+      - Convivencia con el menor escolarizado
+      - Conservar las facturas durante el plazo de prescripción
+      article: art. 1.Tres TR Murcia (DL 1/2010)
+      quote: 1. Los contribuyentes podrán deducir el 20 por 100 de las cantidades satisfechas por gastos educativos originados durante el período impositivo por los hijos o descendientes por los que tengan derecho al mínimo por descendientes regulado en el artículo 58 de la Ley 35/2006
+      quote_more:
+      - correspondientes a la etapa de Primer Ciclo de Educación Infantil a que se refiere el artículo 14.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, cursada en centros autorizados e inscritos por la Consejería competente en materia de educación.
+      - 3. La cantidad a deducir no excederá de 1.000 euros por cada uno de los hijos o descendientes que generen el derecho a la deducción.
+      - 4. Será requisito para la aplicación de esta deducción que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no supere la cantidad de 30.000 euros, en declaraciones individuales y 50.000 euros en declaraciones conjuntas.
+    - id: mc_ded_nacimiento_adopcion
+      name: Nacimiento o adopción
+      amount_or_pct:
+        first_child: 100
+        second_child: 200
+        third_or_more: 300
+      limit:
+        note: Por cada hijo nacido o adoptado en el período del nacimiento/adopción; mitad en cada declaración si ambos progenitores declaran por separado.
+      income_limit:
+        individual: 30000
+        joint: 50000
+        measure: base imponible general + base imponible del ahorro
+      conditions:
+      - Hijo nacido o adoptado en el período impositivo
+      article: art. 1.Nueve TR Murcia
+      quote: |-
+        a) 100 euros si se trata del primer hijo.
+        b) 200 euros si se trata del segundo hijo.
+        c) 300 euros si se trata del tercer hijo o sucesivos.
+      quote_more:
+      - 2. Será requisito para la aplicación de la deducción que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no supere la cantidad de 30.000 euros, en declaraciones individuales, y 50.000 euros en declaraciones conjuntas.
+    - id: mc_ded_discapacidad_contribuyente
+      name: Contribuyentes con discapacidad (>= 33 %)
+      amount_or_pct:
+        fixed: 150
+      limit: null
+      income_limit:
+        individual_or_joint: 40000
+        measure: suma de bases imponibles general y del ahorro
+      conditions:
+      - Grado de discapacidad acreditado >= 33 %
+      article: art. 1.Diez TR Murcia (redacción Ley 3/2025, con efectos 1-1-2025)
+      quote: 1. Los contribuyentes que tengan acreditado un grado de discapacidad igual o superior al 33 % tendrán derecho a aplicar en la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 150 euros.
+      quote_more:
+      - 2. Tendrán derecho a aplicar esta deducción aquellos contribuyentes cuando la suma de las bases imponibles general y del ahorro no sea superior a 40.000 euros, ya sea tributación individual o conjunta.
+    - id: mc_ded_conciliacion_empleado_hogar
+      name: Conciliación (empleado/a de hogar para menores de 12 años o mayores de 65 a cargo)
+      amount_or_pct:
+        pct: 0.2
+        cap: 400
+        cap_if_both: 800
+      limit:
+        cap_eur: 400
+        cap_both_eur: 800
+      income_limit:
+        individual: 34000
+        measure: base imponible general + ahorro (apdos. 2.b y 3.b)
+      conditions:
+      - Alta como empleador en el Sistema Especial de Empleados de Hogar
+      - Hijo menor de 12 años con mínimo por descendientes (o mayor de 65 a cargo con mínimo por ascendientes)
+      - Rendimientos del trabajo o de actividades económicas
+      article: art. 1.Once TR Murcia
+      quote: 1. Los contribuyentes que tengan contratada a una persona para atender o cuidar a descendientes menores por razones de conciliación por la que se efectúen cotizaciones por el Sistema Especial de Empleados de Hogar del Régimen General de la Seguridad Social podrán deducir el 20 por ciento de las cuotas ingresadas por tales cotizaciones con el límite de deducción de 400 euros anuales.
+      quote_more:
+      - La deducción resultará aplicable por las cotizaciones efectuadas en los meses del periodo impositivo en los que el contribuyente tenga, al menos, un hijo menor de 12 años por el que se aplique el mínimo por descendientes.
+      - b) La cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no debe superar la cantidad de 34.000 euros, en la unidad familiar
+      - 4. Para la aplicación simultánea por un mismo contribuyente de las deducciones previstas en los apartados anteriores se requerirá que se haya contratado a personas distintas para las funciones citadas, con un límite máximo en total en ese caso de 800 euros anuales.
+    - id: mc_ded_alquiler_vivienda_habitual
+      name: Arrendamiento de vivienda habitual
+      amount_or_pct:
+        pct: 0.1
+        cap_per_contract: 300
+      limit:
+        cap_eur_per_contract: 300
+        note: 'Tanto en tributación individual como conjunta. Sin efectivo: solo pagos por tarjeta, transferencia, cheque nominativo o ingreso en cuenta.'
+      income_limit:
+        base_imponible_general_minus_minimo: 40000
+        base_imponible_ahorro_max: 1800
+      conditions:
+      - Cuarenta años o menos a fecha de devengo, o familia numerosa, o discapacidad >= 65 %
+      - Contrato con modelo ITP/AJD presentado
+      - Base imponible general menos mínimo personal y familiar < 40.000 y base del ahorro <= 1.800
+      - Ni el contribuyente ni la unidad familiar titulares de más del 50 % de otra vivienda
+      - Sin derecho a deducción por inversión en vivienda habitual
+      article: art. 1.Trece TR Murcia (redacción Ley 3/2025, con efectos 1-1-2025)
+      quote: una deducción del 10 % de las cantidades no subvencionadas satisfechas en el ejercicio, con el límite de 300 euros anuales por contrato de arrendamiento
+      quote_more:
+      - |-
+        a) Que el contribuyente tenga cuarenta años o menos a la fecha de devengo del impuesto.
+        b) Que forme parte de una familia que tenga la consideración legal de numerosa.
+        c) Que padezca una discapacidad con un grado reconocido igual o superior al 65 %.
+      - 4) Que la base imponible general menos el mínimo personal y familiar del contribuyente sea inferior a 40.000 euros, siempre que la base imponible del ahorro no supere los 1.800 euros.
+    - id: mc_ded_mujeres_trabajadoras
+      name: Mujeres trabajadoras (cuenta propia o ajena) con hijos menores de 18 años o personas dependientes
+      amount_or_pct:
+        first_child: 300
+        second_child: 350
+        third_or_more: 400
+        per_dependent: 400
+      limit:
+        note: Proporcional al número de días trabajados (hijos); una persona no da derecho a más de una deducción.
+      income_limit:
+        individual: 20000
+        joint: 40000
+        measure: base imponible general + ahorro
+      conditions:
+      - Mujer que realiza una actividad por cuenta propia o ajena con alta en la Seguridad Social o mutualidad
+      - Hijos menores de 18 años o dependientes (ascendiente > 75 años; ascendiente/descendiente con discapacidad >= 65 %) con convivencia > 183 días
+      article: art. 1.Catorce TR Murcia
+      quote: '1. Las mujeres que realicen una actividad por cuenta propia o ajena por la cual estén dadas de alta en el régimen correspondiente de la Seguridad Social o mutualidad, podrán deducir las siguientes cantidades por cada hijo menor de 18 años o persona dependiente a su cargo:'
+      quote_more:
+      - |-
+        – 300 euros si se trata del primer hijo.
+        – 350 euros si se trata del segundo hijo.
+        – 400 euros si se trata del tercer hijo o sucesivos.
+        – 400 euros por persona dependiente a su cargo.
+      - 2. Será requisito para la aplicación de la deducción que la cantidad resultante de la suma de la base imponible general y del ahorro no supere la cantidad de 20.000 euros en declaraciones individuales y 40.000 euros en declaraciones conjuntas.
+    - id: mc_ded_familia_numerosa_vivienda
+      name: Adquisición de nueva vivienda habitual o ampliación por familias numerosas
+      amount_or_pct:
+        pct: 0.1
+        pct_special_category: 0.15
+        max_base: 5000
+      limit:
+        max_base_eur: 5000
+        note: Deducción en cuota autonómica sobre cantidades destinadas a la adquisición (base máxima 5.000 €/año), hasta quince años.
+      income_limit: null
+      conditions:
+      - Familia numerosa
+      - Adquisición dentro de los cinco años siguientes a obtener la condición de numerosa o al nacimiento/adopción
+      - Venta de la vivienda anterior en cinco años y superficie útil > 10 % superior
+      article: art. 1.Quince TR Murcia (única deducción autonómica específica de familia numerosa; la condición también habilita la deducción de alquiler)
+      quote: una deducción en la cuota íntegra autonómica del 10 % de la cantidad destinada a la adquisición de una nueva vivienda habitual. En el caso de familias numerosas de categoría especial el porcentaje de deducción será del 15 %.
+      quote_more:
+      - 2. La base máxima de la deducción es de 5.000 euros anuales y está constituida por las cantidades satisfechas para la adquisición de la vivienda, incluidos los gastos originados a cargo del adquirente y, en caso de financiación ajena, la amortización, los intereses, el coste de los instrumentos de cobertura del riesgo de tipo de interés variable de los préstamos hipotecarios, y demás gastos deriva
+    unit: list
+    source:
+      boe_id: BOE-A-2011-10542
+      article: art. 1 (deducciones autonómicas en el IRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542#a1
+      file: sources/boe/MC_BOE-A-2011-10542_TR-tributos-cedidos-Murcia.txt
+      block: a1
+      version: '2025-07-25'
+      quote: Artículo 1. Deducciones autonómicas en el Impuesto sobre la Renta de las Personas Físicas.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "TR Murcia art. 1 (Uno..Quince, Ley 3/2025 art. 55 efectos 1-1-2025): every item quote/quote_more present in fresh text of the version in force at 31-12-2026; every number in value (amounts, %, caps, income limits) found in the item quotes and equal to the text. Ley 3/2025 art. 55 (BOE-A-2025-16147) 'Con efectos desde el 1 de enero de 2025': discapacidad 120->150 and limit 19.000/24.000->40.000, alquiler 24.380->40.000 (<=40 años), conciliación 34.000: confirmed in fresh a1 v2025-07-25."
+    note: 'Texto en vigor a 31-12 del año: versión 2025-07-25 (Ley 3/2025, de 23 de julio, BOE-A-2025-16147), que modifica el art. 1 ''con efectos de 1 de enero de 2025'' (art. 55 Ley 3/2025): p. ej. deducción por discapacidad 120 -> 150 EUR y límite de renta 19.000/24.000 -> 40.000; alquiler: umbral 24.380 -> 40.000 para todos. Murcia no tiene deducción específica de autónomos/inicio de actividad (la deducción nº 14 ''mujeres trabajadoras'' alcanza a trabajadoras por cuenta propia). No catalogadas: monoparental (Dieciséis), inversión en vivienda habitual (Uno), donaciones, vehículos eléctricos, deporte, etc. Cuantías a 2027 = ley vigente a 2026-12-02.'

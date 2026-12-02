@@ -1,0 +1,34 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-ascendientes.html
+
+ Mínimo por ascendientes
+La Sede electrónica de la Agencia Tributaria incorpora un « Asistente virtual de Renta», donde podrá consultar el mínimo correspondiente al ascendiente con el que convive y requisitos que debe cumplir, así como los incrementos que le correspondan por razón de su edad o su grado de discapacidad.
+Normativa: Arts. 59 y 61 Ley IRPF 
+Concepto
+A efectos de la aplicación del mínimo por ascendientes, tienen tal consideración los padres, abuelos, bisabuelos, etc. de quienes descienda el contribuyente y que estén unidos a este por vínculo de parentesco en línea recta por consanguinidad o por adopción, sin que se entiendan incluidas las personas unidas al contribuyente por vínculo de parentesco en línea colateral (tíos, o tíos abuelos) o por afinidad (suegros).
+Requisitos
+Los ascendientes deben cumplir los siguientes requisitos para dar derecho a la aplicación del mínimo correspondiente:
+Que el ascendiente sea mayor de 65 años a la fecha de devengo del impuesto (normalmente el 31 de diciembre) o, cualquiera que sea su edad, que se trate de una persona con un grado de discapacidad igual o superior al 33 por 100.
+Que convivan con el contribuyente, al menos, la mitad del período impositivo.
+La exigencia de este requisito impide la posibilidad de aplicar el mínimo por el ascendiente entre varios descendientes en caso de convivencia por períodos de tres o cuatro meses al año con cada uno de ellos. Solo se prorrateará el mínimo cuando el ascendiente conviva con los descendientes durante seis meses de forma sucesiva o cuando conviva todo el año con varios descendientes simultáneamente.
+Por lo que respecta a este requisito, se considera que conviven con el contribuyente los ascendientes con discapacidad que, dependiendo del mismo, sean internados en centros especializados.
+Que el ascendiente no haya obtenido en el ejercicio 2025 rentas superiores a 8.000 euros anuales, excluidas las exentas del impuesto.
+Importante: el concepto de renta anual, a estos efectos, está constituido por la suma algebraica de los rendimientos netos (del trabajo, capital mobiliario e inmobiliario, y de actividades económicas), de imputaciones de rentas y de las ganancias y pérdidas patrimoniales computadas en el año, sin aplicar las reglas de integración y compensación. Ahora bien, los rendimientos deben computarse por su importe neto, esto es, una vez deducidos los gastos pero sin aplicación de las reducciones correspondientes, salvo en el caso de rendimientos del trabajo, en los que se podrán tener en cuenta la reducción prevista en el artículo 18 de la Ley del IRPF al aplicarse con carácter previo a la deducción de gastos.
+Que el ascendiente no presente declaración del IRPF con rentas superiores a 1.800 euros.
+Cuantías aplicables
+1.150 euros anuales por cada ascendiente de edad superior a 65 años o con discapacidad cualquiera que sea su edad.
+1.400 euros anuales adicionales, por cada ascendiente de edad superior a 75 años.
+En caso de fallecimiento de un ascendiente que genere derecho al mínimo por este concepto, la cuantía aplicable es de 1.150 euros.
+Condiciones para la aplicación del mínimo por ascendientes
+La determinación de las circunstancias personales y familiares que deben tenerse en cuenta para la aplicación de las citadas reducciones se realizará atendiendo a la situación existente a la fecha de devengo del impuesto (normalmente, el 31 de diciembre o en la fecha de fallecimiento del contribuyente si este fallece en un día distinto del 31 de diciembre).
+No obstante, si el ascendiente fallece durante el año solo se genera derecho al mínimo por ascendiente cuando haya existido convivencia con el contribuyente durante, al menos, la mitad del período transcurrido entre el inicio del período impositivo y la fecha de fallecimiento.
+Cuando dos o más contribuyentes tengan derecho a la aplicación del mínimo respecto de los mismos ascendientes, su importe se prorrateará entre ellos por partes iguales.
+No obstante, cuando los contribuyentes tengan distinto grado de parentesco con el ascendiente, la aplicación del mínimo corresponderá a los de grado más cercano, salvo que estos no tengan rentas anuales, excluidas las exentas, superiores a 8.000 euros, en cuyo caso corresponderá a los del siguiente grado.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

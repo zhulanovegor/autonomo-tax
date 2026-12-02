@@ -1,0 +1,40 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-aplicable-contribuyentes-irpf-residentes-extranjero/gravamen-base-liquidable-ahorro.html
+
+ Gravamen de la base liquidable del ahorro
+Normativa: Arts. 66.2 Ley IRPF 
+A la base liquidable del ahorro se le aplicarán los tipos que se indican en la siguiente escala:
+Base liquidable hasta (euros) | 
+Incremento en cuota íntegra estatal (euros) | 
+Resto base liquidable del ahorro hasta (euros) | 
+Tipo aplicable (%) | 
+0 | 
+0 | 
+6.000 | 
+19 | 
+6.000,00 | 
+1.140 | 
+44.000 | 
+21 | 
+50.000,00 | 
+10.380 | 
+150.000 | 
+23 | 
+200.000,00 | 
+44.880 | 
+100.000,00 | 
+27 | 
+300.000,00 | 
+71.880 | 
+En adelante | 
+30 | 
+La cuantía resultante se minorará en el importe derivado de aplicar a la parte de la base liquidable del ahorro correspondiente al mínimo personal y familiar, la escala anterior.
+Importante: el remanente del mínimo personal y familiar no aplicado en la base liquidable general no reduce la base liquidable del ahorro, sino que a su importe se le aplican las escalas estatal y autonómica y la cuota resultante minora la cuantía obtenida de aplicar las citadas escalas a la totalidad de la base liquidable del ahorro, de forma equivalente a cómo opera en la base liquidable general.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

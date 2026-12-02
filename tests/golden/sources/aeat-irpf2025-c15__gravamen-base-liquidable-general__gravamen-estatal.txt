@@ -1,0 +1,47 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-estatal.html
+
+ Gravamen estatal
+Normativa: Art. 63.1.1º Ley IRPF 
+La base liquidable general del contribuyente debe ser gravada a los tipos que se indican en la escala general del IRPF que a continuación se reproduce:
+Base liquidable hasta euros | 
+Cuota íntegra euros | 
+Resto base liquidable hasta euros | 
+Tipo aplicable Porcentaje | 
+Escala aplicable con independencia de su lugar de residencia
+0,00 | 
+0,00 | 
+12.450,00 | 
+9,50 | 
+12.450,00 | 
+1.182,75 | 
+7.750,00 | 
+12,00 | 
+20.200,00 | 
+2.112,75 | 
+15.000,00 | 
+15,00 | 
+35.200,00 | 
+4.362,75 | 
+24.800,00 | 
+18,50 | 
+60.000,00 | 
+8.950,75 | 
+240.000 | 
+22,50 | 
+300.000,00 | 
+62.950,75 | 
+En adelante | 
+24,50 | 
+La cuantía resultante se minorará en el importe derivado de aplicar a la parte de la base liquidable general correspondiente al mínimo personal y familiar esta misma escala.
+Tipo medio de gravamen general estatal
+Normativa: Art. 63.2 Ley IRPF 
+Se entiende por tipo medio de gravamen general estatal el derivado de multiplicar por 100 el cociente resultante de dividir la cuota obtenida por aplicación de la anterior escala entre la base liquidable general. El tipo medio de gravamen general estatal se expresará con dos decimales sin redondeo.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

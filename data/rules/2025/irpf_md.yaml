@@ -1,0 +1,407 @@
+# Generated 2026-12-02 by regions-agent from the saved BOE snapshots in sources/boe/ (MD_*.txt).
+# Every quote was copied from the snapshot line(s) of the version in force at 31 Dec 2025 (tools/verify_rules.py checks it).
+# Region: Comunidad de Madrid (md). Profile: autónomo, EDS. See docs/CONTRACT.md §8 and data/rules/README.md.
+year: 2025
+area: irpf_md
+params:
+  irpf.md.general_scale:
+    value:
+    - up_to: 13362.22
+      rate: 0.085
+    - up_to: 19004.63
+      rate: 0.107
+    - up_to: 35425.68
+      rate: 0.128
+    - up_to: 57320.4
+      rate: 0.174
+    - up_to: null
+      rate: 0.205
+    unit: brackets
+    source:
+      boe_id: BOCM-m-2010-90068
+      article: art. 1 (redacción Ley 13/2023, aplicable a períodos impositivos iniciados desde 1-1-2023)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a1
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a1
+      version: '2023-12-22'
+      quote: |-
+        0 | 0 | 13.362,22 | 8,50
+        13.362,22 | 1.135,79 | 5.642,41 | 10,70
+        19.004,63 | 1.739,53 | 16.421,05 | 12,80
+        35.425,68 | 3.841,42 | 21.894,72 | 17,40
+        57.320,40 | 7.651,10 | en adelante | 20,50
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Re-fetched from BOE API: art. 1 a1 v2023-12-22 (Ley 13/2023). Quote present in fresh text of version in force at 31-12-2025; every bound/rate in value equals the table; cuotas íntegras recomputed cumulatively at all bounds: OK."
+    note: 'Escala autonómica vigente: art. 1 TR Madrid en la versión de 2023-12-22 (Ley 13/2023, de 15 de diciembre; BOE-A-2024-5610), ''de aplicación a todos los períodos impositivos que se inicien a partir del 1 de enero de 2023''. Sin cambios posteriores en el texto consolidado a 2026-12-02 (Leyes 4/2024, 5/2024, 6/2024, 9/2024, 2/2025, 6/2025 y 3/2026 de Madrid no tocan el art. 1).'
+  irpf.md.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh LIRPF art. 76 (a76) v2024-12-22 (Ley 7/2024 DF 7.2, efectos 1-1-2025) is the version in force at 31-12-2025; quote present; bounds/rates equal; cuotas recomputed (570/5.190/22.440/35.940): OK."
+    note: Escala autonómica del ahorro fijada por la ley estatal (art. 76 LIRPF) para todas las comunidades de régimen común; Comunidad de Madrid no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %.
+  irpf.md.min_taxpayer:
+    value:
+      base: 5956.65
+      over_65: 1234.26
+      over_75: 1502.58
+    unit: EUR/year
+    source:
+      boe_id: BOCM-m-2010-90068
+      article: art. 2 (mínimo del contribuyente; redacción Ley 13/2023, desde 1-1-2023)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a2
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a2
+      version: '2023-12-22'
+      quote: |-
+        a) El mínimo del contribuyente será, con carácter general, de 5.956,65 euros anuales.
+        b) Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.234,26 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.502,58 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Madrid arts. 2/2 bis/2 ter/2 quater v2023-12-22 (Ley 13/2023, desde 1-1-2023): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Importes propios de Madrid (art. 2 TR), introducidos por Ley 8/2022 (desde 1-1-2022) y actualizados por Ley 13/2023 (períodos impositivos iniciados desde 1-1-2023). over_65 / over_75 son importes ADICIONALES (el de >75 se suma al de >65).
+  irpf.md.min_descendants:
+    value:
+      first: 2575.85
+      second: 2897.83
+      third: 4400
+      fourth_plus: 4950
+      under_3_extra: 3005.16
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOCM-m-2010-90068
+      article: art. 2 bis (redacción Ley 13/2023, desde 1-1-2023)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a2-3
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a2-3
+      version: '2023-12-22'
+      quote: |-
+        a) 2.575,85 euros anuales por el primer descendiente que genere derecho a la aplicación del mínimo por descendientes.
+        b) 2.897,83 euros anuales por el segundo.
+        c) 4.400 euros anuales por el tercero.
+        d) 4.950 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - Cuando el descendiente sea menor de tres años, la cuantía que corresponda al mínimo por descendientes, de las indicadas en este artículo, se aumentará en 3.005,16 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Madrid arts. 2/2 bis/2 ter/2 quater v2023-12-22 (Ley 13/2023, desde 1-1-2023): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Importes propios de Madrid (art. 2 bis TR), actualizados por Ley 13/2023 con efectos desde períodos impositivos iniciados el 1-1-2023.
+  irpf.md.min_ascendants:
+    value:
+      over_65: 1234.26
+      over_75: 1502.58
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOCM-m-2010-90068
+      article: art. 2 ter (redacción Ley 13/2023, desde 1-1-2023)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a2-4
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a2-4
+      version: '2023-12-22'
+      quote: a) 1.234,26 euros anuales.
+      quote_more:
+      - b) Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere la letra anterior se aumentará en 1.502,58 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Madrid arts. 2/2 bis/2 ter/2 quater v2023-12-22 (Ley 13/2023, desde 1-1-2023): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Importes propios de Madrid (art. 2 ter TR). over_75 es importe ADICIONAL. Se mantienen los requisitos del art. 59 LIRPF (mayor de 65 o discapacitado, convivencia, rentas <= 8.000).
+  irpf.md.min_disability:
+    value:
+      d33: 3219.81
+      d65: 9659.44
+      assistance: 3219.81
+    unit: EUR/year
+    source:
+      boe_id: BOCM-m-2010-90068
+      article: art. 2 quater (redacción Ley 13/2023, desde 1-1-2023)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a2-5
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a2-5
+      version: '2023-12-22'
+      quote: a) El mínimo por discapacidad del contribuyente será de 3.219,81 euros anuales cuando sea una persona con discapacidad y 9.659,44 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - b) Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.219,81 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+      - c) El mínimo por discapacidad de ascendientes o descendientes será de 3.219,81 euros anuales por cada uno de los descendientes o ascendientes que generen derecho a la aplicación del mínimo a que se refieren los artículos 58 y 59 de la Ley 35/2006, de 28 de noviembre, que sean personas con discapacidad, cualquiera que sea su edad.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh Madrid arts. 2/2 bis/2 ter/2 quater v2023-12-22 (Ley 13/2023, desde 1-1-2023): quote present in version in force at 31-12-2025; every amount in value equals the text (incl. additional/assistance amounts); no later version of the block in the consolidated text."
+    note: Importes propios de Madrid (art. 2 quater TR). Los mismos importes (3.219,81 / 9.659,44 / asistencia 3.219,81) valen por cada ascendiente o descendiente con discapacidad (apartados c y d). assistance es ADICIONAL.
+  irpf.md.deductions:
+    value:
+    - id: md_ded_nacimiento_adopcion
+      name: Nacimiento o adopción de hijos
+      amount_or_pct:
+        per_child: 721.7
+        years_applicable: período del nacimiento/adopción y los dos siguientes
+        multiple_birth_extra_first_year: 721.7
+      limit:
+        note: Solo padres que convivan con el hijo; si conviven con ambos progenitores, prorrateo 50/50 en tributación individual.
+      income_limit:
+        individual: 30930
+        joint: 37322.2
+        family_unit_max: 61860
+        measure: base imponible general + ahorro (art. 18.1 TR)
+      conditions:
+      - Convivencia con el hijo nacido o adoptado
+      - Base imponible <= límite individual/conjunta y suma de bases de la unidad familiar <= 61.860 (art. 18.1)
+      article: art. 4 y art. 18.1 TR Madrid
+      source:
+        boe_id: BOCM-m-2010-90068
+        article: art. 4
+        url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a4
+        file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+        block: a4
+        version: '2023-12-22'
+        quote: 1. Los contribuyentes podrán deducir 721,70 euros por cada hijo nacido o adoptado tanto en el período impositivo en el que se produzca el nacimiento o la adopción como en cada uno de los dos períodos impositivos siguientes.
+        quote_more:
+        - 2. En el caso de partos o adopciones múltiples la cuantía correspondiente al primer período impositivo en que se aplique la deducción se incrementará en 721,70 euros por cada hijo.
+        - 3. Solo tendrán derecho a practicar la deducción los padres que convivan con los hijos nacidos o adoptados. Cuando los hijos nacidos o adoptados convivan con ambos progenitores el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos si optaran por tributación individual.
+    - id: md_ded_alquiler_vivienda_habitual
+      name: Arrendamiento de vivienda habitual (menores de 40 años)
+      amount_or_pct:
+        pct: 0.3
+        cap: 1237.2
+        rent_must_exceed_pct_of_base_imponible: 0.2
+      limit:
+        cap_eur: 1237.2
+      income_limit:
+        individual: 26414.22
+        joint: 37322.2
+        family_unit_max: 61860
+        measure: base imponible general + ahorro (art. 18.1 TR)
+      conditions:
+      - Contribuyente menor de cuarenta años
+      - Las cantidades pagadas por el alquiler deben superar el 20 % de la base imponible (general + ahorro)
+      - Fianza depositada en la Agencia de Vivienda Social (art. 18.4.c)
+      article: art. 8 y art. 18.1 TR Madrid (redacción Ley 5/2024, desde 2024)
+      source:
+        boe_id: BOCM-m-2010-90068
+        article: art. 8
+        url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a8
+        file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+        block: a8
+        version: '2024-11-29'
+        quote: Los contribuyentes menores de cuarenta años podrán deducir el 30 por ciento, con un máximo de deducción de 1.237,20 euros, de las cantidades que hayan satisfecho en el período impositivo por el arrendamiento de su vivienda habitual.
+        quote_more:
+        - Solo se tendrá derecho a la deducción cuando las cantidades abonadas por el arrendamiento de la vivienda habitual superen el 20 por ciento de la base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro del contribuyente.
+    - id: md_ded_gastos_educativos_guarderia_primer_ciclo_infantil
+      name: Gastos educativos (incluye escolaridad/guardería de primer ciclo de Educación Infantil)
+      amount_or_pct:
+        pct_escolaridad_idiomas: 0.15
+        pct_vestuario_escolar: 0.05
+      limit:
+        per_child_general: 412.4
+        per_child_with_escolaridad: 927.9
+        per_child_first_cycle_infant: 1031
+        note: En primer ciclo de Educación Infantil la base es solo la escolaridad no abonada mediante precios públicos o privados autorizados.
+      income_limit:
+        per_family_member: 30930
+        measure: base imponible general + ahorro de la unidad familiar <= 30.930 x nº miembros (art. 18.2 TR)
+      conditions:
+      - Hijos/descendientes con derecho al mínimo por descendientes y convivencia
+      - Justificantes de pago (art. 18.4.d)
+      article: art. 11 y art. 18.2 TR Madrid
+      source:
+        boe_id: BOCM-m-2010-90068
+        article: art. 11
+        url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a11
+        file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+        block: a11
+        version: '2023-12-22'
+        quote: a) El 15 por ciento de los gastos de escolaridad y de enseñanza de idiomas.
+        quote_more:
+        - b) El 5 por ciento de los gastos de adquisición de vestuario de uso exclusivo escolar.
+        - 4. La cantidad a deducir no excederá de 412,40 euros por cada uno de los hijos o descendientes que generen el derecho a la deducción. En el caso de que el contribuyente tuviese derecho a practicar deducción por gastos de escolaridad, el límite anterior se elevará a 927,90 euros
+        - En el caso de hijos o descendientes que cursen durante el ejercicio estudios del primer ciclo de Educación Infantil el límite al que se refiere el párrafo anterior será de 1.031 euros por cada uno de ellos.
+        - la base de deducción estará constituida exclusivamente por las cantidades satisfechas por el concepto de escolaridad que no se abonen mediante precios públicos ni mediante precios privados autorizados por la Administración.
+    - id: md_ded_cuidado_hijos_menores_3_anos_empleada_hogar
+      name: Cuidado de hijos menores de tres años, mayores dependientes y personas con discapacidad (empleado/a de hogar)
+      amount_or_pct:
+        pct: 0.25
+        cap: 463.95
+        large_family_pct: 0.4
+        large_family_cap: 618.6
+      limit:
+        cap_eur: 463.95
+        large_family_cap_eur: 618.6
+      income_limit:
+        per_family_member: 30930
+        measure: base imponible general + ahorro de la unidad familiar <= 30.930 x nº miembros (art. 18.2 TR)
+      conditions:
+      - Alta como empleador en el Sistema Especial de Empleados de Hogar y al menos 40 horas mensuales
+      - Hijo menor de 3 años con mínimo por descendientes, o convivencia con dependiente/discapacitado
+      - Actividad por cuenta propia o ajena al menos 183 días (art. 11 bis.4)
+      article: art. 11 bis y art. 18.2 TR Madrid
+      source:
+        boe_id: BOCM-m-2010-90068
+        article: art. 11 bis.1
+        url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a1-2
+        file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+        block: a1-2
+        version: '2023-12-22'
+        quote: 1. Los contribuyentes que tengan contratada a una persona por la que se efectúen cotizaciones por el Sistema Especial de Empleados de Hogar del Régimen General de la Seguridad Social podrán deducir, en las condiciones establecidas en el presente artículo, el 25 por ciento de las cuotas ingresadas por tales cotizaciones, con el límite de deducción de 463,95 euros anuales.
+        quote_more:
+        - En el caso de contribuyentes que sean titulares de una familia numerosa la deducción será del 40 por ciento de las cuotas ingresadas, con el límite de deducción de 618,60 euros anuales.
+    - id: md_ded_familia_numerosa
+      name: Obtención de la condición de familia numerosa (categoría general o especial)
+      amount_or_pct:
+        general:
+          pct_cuota_integra_autonomica: 0.5
+          cap_individual: 6186
+          cap_joint: 12372
+        special:
+          pct_cuota_integra_autonomica: 1.0
+          cap_individual: 12372
+          cap_joint: 24744
+      limit:
+        note: Se aplica en el período en que surte efectos el reconocimiento y en los dos siguientes.
+      income_limit:
+        per_family_member: 30930
+        measure: base imponible general + ahorro de la unidad familiar <= 30.930 x nº miembros (art. 18.2 TR)
+      conditions:
+      - Titular de familia numerosa reconocida conforme a la Ley 40/2003
+      - Aplicable al obtener la condición (no es una deducción anual permanente)
+      article: art. 13 bis y art. 18.2 TR Madrid
+      source:
+        boe_id: BOCM-m-2010-90068
+        article: art. 13 bis
+        url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a1-3
+        file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+        block: a1-3
+        version: '2023-12-22'
+        quote: 1. Los contribuyentes que obtengan la condición de titulares de una familia numerosa de categoría general podrán deducir el 50 por ciento de la cuota íntegra autonómica, con el límite de 6.186 euros en tributación individual y de 12.372 euros en tributación conjunta.
+        quote_more:
+        - La deducción será del 100 por ciento de la cuota íntegra, con el límite de 12.372 euros en tributación individual y de 24.744 euros en tributación conjunta, para los que obtengan la condición de titulares de una familia numerosa de categoría especial.
+        - 2. La deducción establecida en este artículo podrá aplicarse en el período impositivo en que surta efectos el reconocimiento de la condición de familia numerosa de categoría general o especial y en los dos siguientes.
+    - id: md_ded_fomento_autoempleo_jovenes
+      name: Fomento del autoempleo de jóvenes menores de treinta y cinco años
+      amount_or_pct:
+        fixed: 1031
+      limit:
+        note: Cantidad fija en el período del alta en el censo (CEPR, modelo 036/037).
+      income_limit: null
+      conditions:
+      - Menor de treinta y cinco años
+      - Alta por primera vez en el Censo de Empresarios, Profesionales y Retenedores
+      - Actividad desarrollada principalmente en la Comunidad de Madrid
+      - Mantenerse en el censo al menos un año desde el alta
+      article: art. 16 TR Madrid
+      source:
+        boe_id: BOCM-m-2010-90068
+        article: art. 16
+        url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a16
+        file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+        block: a16
+        version: '2023-12-22'
+        quote: Los contribuyentes menores de treinta y cinco años que causen alta por primera vez en el Censo de Empresarios, Profesionales y Retenedores
+        quote_more:
+        - podrán aplicar una deducción en la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas de 1.031 euros.
+        - La deducción se practicará en el periodo impositivo en que se produzca el alta en el citado censo y serán requisitos necesarios para la aplicación de la misma que la actividad se desarrolle principalmente en el territorio de la Comunidad de Madrid y que el contribuyente se mantenga en el citado censo durante al menos un año desde el alta.
+    unit: list
+    source:
+      boe_id: BOCM-m-2010-90068
+      article: art. 3 (relación de deducciones autonómicas)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a3
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a3
+      version: '2024-11-29'
+      quote: a) Por nacimiento o adopción de hijos.
+      quote_more:
+      - f) Por arrendamiento de vivienda habitual.
+    also_sources:
+    - boe_id: BOCM-m-2010-90068
+      article: art. 18.1 y 18.2 (límites de base imponible)
+      url: https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068#a18
+      file: sources/boe/MD_BOCM-m-2010-90068_TR-tributos-cedidos-Madrid.txt
+      block: a18
+      version: '2024-11-29'
+      quote: 1. Solo tendrán derecho a la aplicación de las deducciones establecidas en los artículos 6, 7 y 8 aquellos contribuyentes cuya base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 26.414,22 euros en tributación individual o a 37.322,20 euros en tributación conjunta.
+      quote_more:
+      - Solo tendrán derecho a la aplicación de la deducción establecida en el artículo 4 los contribuyentes cuya base imponible, considerada en los mismos términos anteriores, no sea superior a 30.930 euros en tributación individual o a 37.322,20 euros en tributación conjunta.
+      - no se tendrá derecho a la aplicación de las deducciones contenidas en los artículos 4 y 8 cuando la suma de las bases imponibles de todos los miembros de la unidad familiar de la que el contribuyente pueda formar parte sea superior a 61.860 euros.
+      - 2. Solo tendrán derecho a la aplicación de las deducciones establecidas en los artículos 10, 10 bis, 10 ter, 11, 11 bis, 13, y 13 bis aquellos contribuyentes
+      - no supere la cantidad en euros resultante de multiplicar por 30.930 el número de miembros de dicha unidad familiar.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "TR Madrid arts. 4,8,11,11 bis,13 bis,16,18: every item quote/quote_more present in fresh text of the version in force at 31-12-2025; every number in value (amounts, %, caps, income limits) found in the item quotes and equal to the text. No single quote string exceeds 400 chars."
+    note: 'Catalogadas solo: nacimiento/adopción, alquiler, guardería/gastos educativos de primer ciclo infantil, cuidado de menores/dependientes con empleado/a de hogar, familia numerosa y autoempleo (jóvenes < 35). Madrid NO tiene deducción autonómica general por discapacidad del propio contribuyente (solo acogimiento no remunerado, art. 7, y art. 11 bis). Las deducciones de inversión (acciones de nuevas entidades, MAB, nuevos contribuyentes del extranjero) no se catalogan. Cada ítem lleva su propia source (bloque/versión en vigor a 31-12 del año).'

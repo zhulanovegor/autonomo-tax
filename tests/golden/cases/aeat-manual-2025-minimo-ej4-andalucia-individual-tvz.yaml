@@ -1,0 +1,21 @@
+id: aeat-manual-2025-minimo-ej4-andalucia-individual-tvz
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 4 (Andalucía): individual don T.V.Z.", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-4.html", locator: "Solución 1"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "andalucia"
+  tributacion: "individual"
+  contribuyente: 
+    edad: 46
+  hijos: 
+    - edad: 15
+    - edad: 10
+  reparto_descendientes: "50%"
+  aplica_minimo_ascendientes: false
+expected:
+  minimo_personal_familiar_estatal: 8100
+  minimo_personal_familiar_autonomico: 8455
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 8.100 (estatal) | 8.455 (autonómico)"
+notes: "No aplica mínimo por ascendientes (se lo queda la cónyuge)."
+skip_reason: null

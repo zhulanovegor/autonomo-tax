@@ -1,0 +1,77 @@
+# FAKE TEST FIXTURE - invented numbers, not real tax rules
+year: 2026
+area: reta
+params:
+  reta.brackets:
+    value:
+    - net_monthly_from: 0
+      net_monthly_to: 1000
+      base_min: 910
+      base_max: 1110
+    - net_monthly_from: 1000.01
+      net_monthly_to: 2000
+      base_min: 1200
+      base_max: 2000
+    - net_monthly_from: 2000.01
+      net_monthly_to: null
+      base_min: 2500
+      base_max: 4000
+    unit: brackets
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: FAKE reta table (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: FAKE reta table'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  reta.contribution_rate:
+    value:
+      total: 0.3
+      split:
+        cc: 0.28
+        mei: 0.02
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. fake (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. fake'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  reta.generic_expense_deduction_pct:
+    value: 0.07
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 308 LGSS (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 308 LGSS'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02
+  reta.tarifa_plana:
+    value:
+      monthly: 80
+      months: 12
+      extension_months: 12
+      extension_condition: FAKE
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: art. 38 ter (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: art. 38 ter'
+    effective_from: 2026-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02

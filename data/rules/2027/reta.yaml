@@ -1,0 +1,103 @@
+# Generated 2026-12-02 by rules-agent from the saved BOE snapshots in sources/boe/.
+# Every quote was machine-checked as an exact substring of source.file (whitespace-trimmed lines) when this file was generated.
+# Region: Comunitat Valenciana (vc). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2027
+area: reta
+params:
+  reta.brackets:
+    value: null
+    unit: EUR/month
+    source:
+      boe_id: BOE-A-2022-12482
+      article: DT 1ª.3 RDL 13/2022
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2022-12482#dt
+    effective_from: 2027-01-01
+    effective_to: null
+    status: unknown
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: unsupported, note: "value null; no 2027 table or Orden de cotización exists as of 2026-12-02 (RDL 13/2022 DT 1ª.3 calendar not found); null is the correct state"}
+    todo: No BOE norm fixing the 2027 RETA tables (tabla general/reducida) or the multi-year deployment calendar found as of 2026-12-02. RDL 13/2022 DT 1ª.3 required the Government to set the calendar before 2026-01-01; no such norm found. RDL 3/2026 art. 3.4 only covers 2026 "hasta la aprobación de la LPGE". Expect an Orden de cotización 2027 in Q1 2027.
+    note: Do not carry the 2026 table forward silently. The RETA min/max for tramos 11-12 also depends on the 2027 tope máximo (not fixed yet).
+  reta.contribution_rate:
+    value:
+      cc: null
+      at_ep: null
+      cese: null
+      fp: null
+      mei: 0.01
+      total: null
+    unit: fraction of base
+    source:
+      boe_id: BOE-A-2015-11724
+      article: DT 43ª LGSS (MEI 2027)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#dt-14
+      file: sources/boe/BOE-A-2015-11724_LGSS-DT43-MEI.txt
+      block: dt-14
+      version: '2023-04-01'
+      quote: En el año 2027, será de 1 punto porcentual, del que el 0,83 corresponderá a la empresa y el 0,17 al trabajador.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: unknown
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "only MEI 1,0 pp fixed by DT 43ª LGSS (2027); other components null correctly (no 2027 Orden); status unknown correct"}
+    todo: Only the MEI component for 2027 is fixed by law; cc, at_ep, cese, fp for 2027 await the 2027 Orden de cotización / LPGE.
+    note: mei = 1.0 pp in 2027 per DT 43ª LGSS (quote_mei). In 2025-2026 cc was 28.30, at_ep 1.30, cese 0.90, fp 0.10.
+  reta.generic_expense_deduction_pct:
+    value:
+      general: 0.07
+      societarios_305_2_b_e: 0.03
+    unit: fraction
+    source:
+      boe_id: BOE-A-2015-11724
+      article: art. 308.1.c).2.ª LGSS
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a308
+      file: sources/boe/BOE-A-2015-11724_LGSS-RDL-8-2015_RETA.txt
+      block: a308
+      version: '2023-01-01'
+      quote: 2.ª A los rendimientos indicados en la regla anterior se les aplicará una deducción por gastos genéricos del 7 por ciento, salvo en el caso de las personas trabajadoras por cuenta propia o autónomas incluidos en este régimen especial al amparo de lo establecido en las letras b) y e) del artículo 305.2 de esta ley, en que la deducción será del 3 por ciento.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LGSS art.308.1.c).2ª v2023-01-01: 7 % / 3 % (art.305.2 b,e)"}
+    note: Applied to the rendimientos computables (net income + SS contributions + mutualidad) when regularising the RETA base.
+  reta.tarifa_plana:
+    value:
+      monthly: null
+      months: 12
+      extension_months: 12
+      extension_condition: Rendimientos económicos netos anuales (art. 308.1.c LGSS) inferiores al SMI anual del período de la prórroga; solicitud antes del inicio del período; si el período abarca dos años naturales se cumple en cada uno; alta inicial o sin alta en los 2 años anteriores (3 años si ya disfrutó la reducción)
+    unit: EUR/month
+    source:
+      boe_id: BOE-A-2022-12482
+      article: DT 5ª RDL 13/2022 (importe desde 2026 lo fija la LPGE)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2022-12482#dt-5
+      file: sources/boe/BOE-A-2022-12482_RDL-13-2022-cotizacion-autonomos.txt
+      block: dt-5
+      version: '2023-01-01'
+      quote: A partir del año 2026, el importe de dichas cuotas será fijado por la Ley de Presupuestos Generales del Estado de cada ejercicio.
+    also_sources:
+    - boe_id: BOE-A-2007-13409
+      article: art. 38 ter.1 y .2 Ley 20/2007
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409#a3-5
+      file: sources/boe/BOE-A-2007-13409_Ley-20-2007-Estatuto-autonomo.txt
+      block: a3-5
+      version: '2023-01-01'
+      quote: 1. Con carácter general, se aplicará una cuota reducida por contingencias comunes y profesionales, a contar desde la fecha de efectos del alta y durante los doce meses naturales completos siguientes, quedando los trabajadores excepcionados de cotizar por cese de actividad y por formación profesional.
+      quote_more:
+      - Transcurrido el período indicado en el apartado anterior, podrá también aplicarse una cuota reducida durante los siguientes doce meses naturales completos, respecto a aquellos trabajadores por cuenta propia cuyos rendimientos económicos netos anuales, en los términos del artículo 308.1.c) del texto refundido de la Ley General de la Seguridad Social, sean inferiores al salario mínimo
+    effective_from: 2027-01-01
+    effective_to: null
+    status: unknown
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: unsupported, note: "monthly null: same reasoning, no LPGE 2027/other norm as of 2026-12-02"}
+    note: months=12 and extension rule are in force (art. 38 ter Ley 20/2007, consolidated text unchanged since 2023-01-01). Only the amount is unknown.
+    todo: 'The monthly amount for 2027 is not fixed in any BOE text found: DT 5ª RDL 13/2022 covers only 2023-2025 and delegates 2026+ to the LPGE; no LPGE 2026 exists (budget prorogued) and neither RDL 3/2026 nor Orden PJC/297/2026 mention cuota reducida. Check TGSS/next Orden de cotización.'

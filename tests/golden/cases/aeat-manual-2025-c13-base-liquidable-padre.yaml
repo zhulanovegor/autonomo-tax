@@ -1,0 +1,19 @@
+id: aeat-manual-2025-c13-base-liquidable-padre
+source: {doc: "Manual práctico Renta 2025 — Cap. 13, Caso práctico: aportaciones a plan de pensiones y patrimonio protegido (padre)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c13-determinacion-renta-contribuyente-sujeta-gravamen/caso-practico.html", locator: "Solución, apartado 2"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "state_only"
+  base_imponible_general: 55500
+  aportacion_plan_empleo_propia: 1500
+  contribucion_empresarial: 2500
+  aportacion_plan_pensiones_hijo_discapacitado: 4250
+  aportacion_hijo_propia_al_plan: 20000
+  aportacion_patrimonio_protegido_padre: 6250
+  aportaciones_patrimonio_protegido_otros_cuatro_hijos: 20000
+expected:
+  base_liquidable_general: 41476.19
+tolerance: 0.01
+quote: "Base liquidable general: (47.250 – 5.773,81) = 41.476,19"
+notes: "Reducciones: 4.000 (previsión social empleo) + 4.250 (plan discapacitado, tope conjunto 24.250 menos 20.000) + 5.773,81 (patrimonio protegido proporcional 24.250/26.250*6.250). Base imponible 55.500. Cubre reducciones de base, no de autónomo; baja prioridad."
+skip_reason: "out of scope: feature not modelled (pension-plan / patrimonio protegido reductions arts. 51-54, art. 64 alimentos, artistic-activity reduction) — not relevant for this profile"

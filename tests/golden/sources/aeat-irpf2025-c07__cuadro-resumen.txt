@@ -1,0 +1,63 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/cuadro-resumen.html
+
+ Cuadro resumen
+Fase | 
+Estimación directa (modalidad normal)
+(EDN) | 
+Estimación directa (modalidad simplificada)
+(EDS) | 
+Cuadro resumen: Cálculo del rendimiento neto a integrar en la base imponible
+Fase 1ª | 
+(+) Ingresos íntegros
+(-) Gastos deducibles
+(-) Amortizaciones
+(=) Rendimiento neto
+ | 
+(+) Ingresos íntegros
+(-) Gastos deducibles (excepto provisiones y amortizaciones)
+(-) Amortizaciones tabla simplificada
+(-) Diferencia
+(-) Gastos de difícil justificación: 5% s/diferencia positiva (Máximo 2.000 euros) *
+Nota (*): Es incompatible con la reducción para trabajadores autónomos económicamente dependientes o con único cliente no vinculado
+(=) Rendimiento neto
+ | 
+Fase 2ª | 
+(-) Reducción rendimientos con período de generación superior a dos años u obtenidos de forma notoriamente irregular cuando se imputen en un solo ejercicio (30%). Base reducción máxima: 300.000 euros.
+Régimen transitorio: aplicación de esta reducción a rendimientos que vinieran percibiéndose de forma fraccionada con anterioridad a 1-1-2015.
+(-) Reducción de los rendimientos acogidos al régimen especial "XXXVII Copa América Barcelona” (65%).
+(=) Rendimiento neto reducido
+ | 
+(-) Reducción rendimientos con período de generación superior a dos años u obtenidos de forma notoriamente irregular cuando se imputen en un solo ejercicio (30%). Base reducción máxima: 300.000 euros.
+Régimen transitorio: aplicación de esta reducción a rendimientos que vinieran percibiéndose de forma fraccionada con anterioridad a 1-1-2015.
+(-) Reducción de los rendimientos acogidos al régimen especial "XXXVII Copa América Barcelona” (65%).
+(=) Rendimiento neto reducido
+ | 
+Fase 3ª | 
+(-) Reducción para trabajadores autónomos económicamente dependientes o con único cliente no vinculado:
+Reducción general.
+Incremento adicional para contribuyentes con rendimiento neto de la actividad inferior a 19.747,5 euros y rentas distintas de las anteriores, excluidas las exentas, inferiores a 6.500 euros.
+Incremento adicional por discapacidad.
+(-) Reducción para contribuyentes con rentas totales inferiores a 12.000 euros, incluidas las de la actividad económica (incompatible con la reducción anterior)
+(-) Reducción por inicio de actividad
+(-) Reducción por rendimientos de actividades artísticas obtenidos de manera excepcional
+(=) Rendimiento neto reducido total
+ | 
+(-) Reducción para trabajadores autónomos económicamente dependientes o con único cliente no vinculado *
+Nota (*): Es incompatible con gastos de difícil justificación
+Reducción general.
+Incremento adicional para contribuyentes con rendimiento neto de la actividad inferior a 19.747,5 euros y rentas distintas de las anteriores, excluidas las exentas, inferiores a 6.500 euros.
+Incremento adicional por discapacidad.
+(-) Reducción para contribuyentes con rentas totales inferiores a 12.000 euros, incluidas las de la actividad económica (incompatible con la reducción anterior)
+(-) Reducción por inicio de actividad
+(-) Reducción por rendimientos de actividades artísticas obtenidos de manera excepcional
+(=) Rendimiento neto reducido total
+ | 
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

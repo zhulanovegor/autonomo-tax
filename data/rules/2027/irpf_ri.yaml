@@ -1,0 +1,372 @@
+# Generated 2026-12-02 by regions-agent from the saved BOE snapshots in sources/boe/ (RI_*.txt).
+# Every quote was copied from the snapshot line(s) of the version in force at 31 Dec 2027 (tools/verify_rules.py checks it).
+# Region: La Rioja (ri). Profile: autónomo, EDS. See docs/CONTRACT.md §8 and data/rules/README.md.
+year: 2027
+area: irpf_ri
+params:
+  irpf.ri.general_scale:
+    value:
+    - up_to: 12450
+      rate: 0.08
+    - up_to: 20200
+      rate: 0.106
+    - up_to: 35200
+      rate: 0.136
+    - up_to: 40000
+      rate: 0.178
+    - up_to: 50000
+      rate: 0.183
+    - up_to: 60000
+      rate: 0.19
+    - up_to: 120000
+      rate: 0.245
+    - up_to: null
+      rate: 0.27
+    unit: brackets
+    source:
+      boe_id: BOE-A-2017-13750
+      article: art. 31 (redacción Ley 13/2023, de 28 de diciembre; vigente desde 2024-01-01)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750#a3-3
+      file: sources/boe/RI_BOE-A-2017-13750_Ley-10-2017-tributos-cedidos-La-Rioja.txt
+      block: a3-3
+      version: '2024-01-01'
+      quote: |-
+        0,00 | 0,00 | 12.450,00 | 8,00
+        12.450,00 | 996,00 | 7.750,00 | 10,60
+        20.200,00 | 1.817,50 | 15.000,00 | 13,60
+        35.200,00 | 3.857,50 | 4.800,00 | 17,80
+        40.000,00 | 4.711,90 | 10.000,00 | 18,30
+        50.000,00 | 6.541,90 | 10.000,00 | 19,00
+        60.000,00 | 8.441,90 | 60.000,00 | 24,50
+        120.000,00 | 23.141,90 | En adelante | 27,00
+    also_sources:
+    - boe_id: BOE-A-2017-13750
+      article: art. 31 ter (deflactación condicionada, añadido por Ley 9/2025)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750#a3-16
+      file: sources/boe/RI_BOE-A-2017-13750_Ley-10-2017-tributos-cedidos-La-Rioja.txt
+      block: a3-16
+      version: '2026-01-01'
+      quote: será objeto de deflactación cuando la tasa de variación interanual del índice de precios al consumo (IPC) de la Comunidad Autónoma de La Rioja, correspondiente al mes de diciembre y publicada por el Instituto Nacional de Estadística o el organismo oficial que lo sustituya, sea superior al 3 %.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Re-fetched from BOE API: art. 31 a3-3 v2024-01-01 (Ley 13/2023). Quote present in fresh text of version in force at 31-12-2027; every bound/rate in value equals the table; cuotas íntegras recomputed cumulatively at all bounds: OK. Art. 31 ter (Ley 9/2025, desde 2026-01-01) needs IPC La Rioja >3% AND a later bill with new scale: none in BOE, so no change."
+    note: 'Escala en vigor desde 2024-01-01 (Ley 13/2023, BOE-A-2024-1778), sin cambios posteriores en el texto consolidado a 2026-12-02. Art. 31 ter (Ley 9/2025, desde 2026-01-01) prevé deflactar la escala y los mínimos solo si el IPC de La Rioja de diciembre supera el 3 % y mediante un proyecto de ley que fije la nueva escala: no hay ley publicada con nueva escala, por lo que no se modifica el valor. 2027: sin ley publicada; valor = ley vigente a 2026-12-02.'
+  irpf.ri.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh LIRPF art. 76 (a76) v2024-12-22 (Ley 7/2024 DF 7.2, efectos 1-1-2025) is the version in force at 31-12-2027; quote present; bounds/rates equal; cuotas recomputed (570/5.190/22.440/35.940): OK."
+    note: Escala autonómica del ahorro fijada por la ley estatal (art. 76 LIRPF) para todas las comunidades de régimen común; La Rioja no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %.
+  irpf.ri.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 57 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a57
+      version: '2015-01-01'
+      quote: |-
+        1. El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.
+        2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in La Rioja fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2027: quotes present; values equal. Art. 31 ter (Ley 9/2025) would update mínimos only via a later law/IPC>3%: none published."
+    note: 'La Rioja no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba). Art. 31 ter (Ley 9/2025) solo prevé actualizar mínimos si el IPC de La Rioja supera el 3 %, mediante ley posterior; ninguna publicada a 2026-12-02.'
+  irpf.ri.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 58.1 and 58.2 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a58
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a58
+      version: '2015-01-01'
+      quote: |-
+        2.400 euros anuales por el primero.
+        2.700 euros anuales por el segundo.
+        4.000 euros anuales por el tercero.
+        4.500 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - 2. Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 2.800 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in La Rioja fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2027: quotes present; values equal. Art. 31 ter (Ley 9/2025) would update mínimos only via a later law/IPC>3%: none published."
+    note: 'La Rioja no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba). Art. 31 ter (Ley 9/2025) solo prevé actualizar mínimos si el IPC de La Rioja supera el 3 %, mediante ley posterior; ninguna publicada a 2026-12-02.'
+  irpf.ri.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 59.1 and 59.2 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a59
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a59
+      version: '2015-01-01'
+      quote: 1. El mínimo por ascendientes será de 1.150 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.400 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in La Rioja fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2027: quotes present; values equal. Art. 31 ter (Ley 9/2025) would update mínimos only via a later law/IPC>3%: none published."
+    note: 'La Rioja no ha aprobado importes propios para este mínimo en su texto refundido de tributos cedidos (consolidado en BOE a 2026-12-02): se aplican los importes estatales (art. 56.3 LIRPF solo los modifica si la comunidad los aprueba). Art. 31 ter (Ley 9/2025) solo prevé actualizar mínimos si el IPC de La Rioja supera el 3 %, mediante ley posterior; ninguna publicada a 2026-12-02.'
+  irpf.ri.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+      descendants_override:
+        d33: 3300
+        d65: 9900
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 60.1 LIRPF (importes estatales; aplicables al gravamen autonómico, art. 56.3 LIRPF)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a60
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a60
+      version: '2015-01-01'
+      quote: 1. El mínimo por discapacidad del contribuyente será de 3.000 euros anuales cuando sea una persona con discapacidad y 9.000 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.000 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3 LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma
+    - boe_id: BOE-A-2017-13750
+      article: art. 31 bis (mínimo por discapacidad de descendientes +10 %; desde 2018-01-01)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750#a3-12
+      file: sources/boe/RI_BOE-A-2017-13750_Ley-10-2017-tributos-cedidos-La-Rioja.txt
+      block: a3-12
+      version: '2018-02-01'
+      quote: Así, el mínimo por discapacidad de descendientes será de 3.300 euros anuales. Dicho importe será de 9.900 euros anuales cuando se acredite un grado de discapacidad igual o superior al 65 %.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in La Rioja fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2027: quotes present; values equal. descendants_override d33 3.300 / d65 9.900 = art. 31 bis (a3-12 v2018-02-01, +10% on art. 60.2; asistencia unchanged 3.000) - confirmed in fresh text."
+    note: 'd33/d65/assistance = importes estatales (art. 60 LIRPF) para el contribuyente y los ascendientes. Para DESCENDIENTES con discapacidad La Rioja fija importes propios (art. 31 bis, +10 %): descendants_override.d33 = 3.300 y d65 = 9.900; la cuantía de gastos de asistencia no se modifica (3.000). Confirmado por el ejemplo 6 del Manual práctico Renta 2025 de la AEAT (mínimo autonómico 14.050 vs estatal 13.750). Art. 31 ter (Ley 9/2025) solo prevé actualizar mínimos si el IPC de La Rioja supera el 3 %, mediante ley posterior; ninguna publicada a 2026-12-02.'
+  irpf.ri.deductions:
+    value:
+    - id: ri_ded_nacimiento_adopcion
+      name: Nacimiento y adopción de hijos
+      amount_or_pct:
+        first_child: 600
+        second_child: 750
+        third_or_more: 900
+        multiple_birth_extra_per_child: 60
+      limit:
+        note: Por cada hijo nacido o adoptado en el período que conviva con el contribuyente a fecha de devengo; 50/50 en declaraciones individuales de ambos progenitores.
+      income_limit: null
+      conditions:
+      - Hijo nacido o adoptado en el período impositivo
+      - Convivencia con el contribuyente a fecha de devengo
+      article: art. 32.1 Ley 10/2017 La Rioja
+      quote: |-
+        a) 600 euros, cuando se trate del primero.
+        b) 750 euros, cuando se trate del segundo.
+        c) 900 euros, cuando se trate del tercero y sucesivos.
+      quote_more:
+      - En caso de nacimientos o adopciones múltiples, la deducción que corresponde a cada hijo se incrementará en 60 euros.
+    - id: ri_ded_guarderia_pequenos_municipios
+      name: Escuelas infantiles / cuidador de hijos de 0 a 3 años, residencia en pequeños municipios
+      amount_or_pct:
+        pct: 0.3
+        cap_per_child: 600
+      limit:
+        cap_eur_per_child: 600
+        note: Residencia fijada en el período en un pequeño municipio del anexo I; progenitores con actividad laboral por cuenta propia o ajena fuera del domicilio.
+      income_limit:
+        base_liquidable_general_individual: 18030
+        base_liquidable_general_joint: 30050
+        base_liquidable_ahorro_max: 1800
+      conditions:
+      - Residencia habitual fijada en el período en un pequeño municipio (anexo I) y mantenida a fecha de devengo
+      - Progenitores con actividad laboral por cuenta propia o ajena
+      - Menor matriculado en escuela/centro infantil de La Rioja o cuidador con alta en Seguridad Social
+      article: art. 32.3 Ley 10/2017 La Rioja
+      quote: 3. Deducción del 30% de los gastos en escuelas infantiles, centros de educación infantil o personal contratado para el cuidado de hijos de 0 a 3 años, aplicable a contribuyentes que fijen su residencia habitual en pequeños municipios de La Rioja dentro del periodo impositivo, con el límite máximo de 600 euros por menor.
+      quote_more:
+      - no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+    - id: ri_ded_guarderia_cualquier_municipio
+      name: Gastos en escuelas/centros de educación infantil, hijos de 0 a 3 años (cualquier municipio de La Rioja)
+      amount_or_pct:
+        pct: 0.2
+        cap_per_child: 600
+      limit:
+        cap_eur_per_child: 600
+        note: Gastos de escolarización no subvencionados (preinscripción, matrícula, asistencia, alimentación).
+      income_limit:
+        base_liquidable_general_individual: 18030
+        base_liquidable_general_joint: 30050
+        base_liquidable_ahorro_max: 1800
+      conditions:
+      - Hijo de 0 a 3 años matriculado en centro infantil de La Rioja
+      - Convivencia y derecho al mínimo por descendientes (art. 58 LIRPF)
+      article: art. 32.6 Ley 10/2017 La Rioja
+      quote: 6. Deducción por cada hijo de 0 a 3 años del 20% de los gastos en escuelas infantiles o centros de educación infantil de cualquier municipio de La Rioja, con el límite máximo de 600 euros por menor.
+      quote_more:
+      - no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+    - id: ri_ded_alquiler_vivienda_habitual_menores_36
+      name: Arrendamiento de vivienda habitual para menores de 36 años
+      amount_or_pct:
+        general:
+          pct: 0.1
+          cap_per_contract: 300
+        small_municipality:
+          pct: 0.2
+          cap_per_contract: 400
+      limit:
+        note: Alternativa 10 %/300 € (general) o 20 %/400 € (vivienda en pequeño municipio del anexo I), por contrato; 50/50 si dos contribuyentes.
+      income_limit:
+        base_liquidable_general_individual: 18030
+        base_liquidable_general_joint: 30050
+        base_liquidable_ahorro_max: 1800
+      conditions:
+      - Menor de 36 años a fecha de devengo (en conjunta basta uno de los cónyuges)
+      - Vivienda habitual en La Rioja
+      - Contrato con modelo ITP/AJD presentado
+      - Sin derecho a deducción por inversión en vivienda habitual
+      article: art. 32.12 Ley 10/2017 La Rioja
+      quote: El 10 % de las cantidades no subvencionadas satisfechas en el ejercicio, con el límite anual de 300 € por contrato de arrendamiento, tanto en tributación individual como en conjunta, con carácter general o, en su caso,
+      quote_more:
+      - El 20 % de las cantidades no subvencionadas satisfechas en el ejercicio, con el límite anual de 400 € por contrato de arrendamiento, tanto en tributación individual como en conjunta, siempre y cuando la vivienda habitual se encuentre situada en uno de los pequeños municipios enumerados en el anexo I de esta ley.
+      - 1) Que el contribuyente no haya cumplido los 36 años de edad a la fecha de devengo del impuesto. En caso de tributación conjunta el requisito de la edad habrá de cumplirlo al menos uno de los cónyuges.
+      - no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+    unit: list
+    source:
+      boe_id: BOE-A-2017-13750
+      article: art. 32 (deducciones autonómicas)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750#a3-4
+      file: sources/boe/RI_BOE-A-2017-13750_Ley-10-2017-tributos-cedidos-La-Rioja.txt
+      block: a3-4
+      version: '2026-10-29'
+      quote: De conformidad con lo dispuesto en el artículo 46.1.c) de la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, se establecen las siguientes deducciones a aplicar sobre la cuota íntegra autonómica
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regions-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Ley 10/2017 art. 32: every item quote/quote_more present in fresh text of the version in force at 31-12-2027; every number in value (amounts, %, caps, income limits) found in the item quotes and equal to the text. Art. 32.8 correctly excluded (fresh a3-4 v2026-10-29 reads '8. (Anulado)'); STC 63/2026 fallo quote also_sources present in BOE-A-2026-22714. No other autónomo deduction exists."
+    also_sources:
+    - boe_id: BOE-A-2026-22714
+      article: STC 63/2026, fallo (art. 32.8 Ley 10/2017, añadido por Ley 5/2025)
+      url: https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-22714
+      file: sources/boe/RI_BOE-A-2026-22714_STC-63-2026-art32.8-Ley-5-2025-Rioja.txt
+      quote: declarar, con el alcance previsto en el fundamento jurídico 4, la inconstitucionalidad y nulidad del apartado 1 del artículo único de la Ley del Parlamento de La Rioja 5/2025, de 21 de julio, de medidas fiscales de apoyo al medio rural
+    note: 'Catalogadas: nacimiento/adopción, guardería (pequeños municipios y cualquier municipio) y alquiler de menores de 36. La Rioja NO tiene deducción autonómica general por familia numerosa ni por discapacidad (solo ELA, art. 32.18, y celiaquía, art. 32.20 con efectos desde 2025); no se catalogan. Autoempleo: la única deducción específica (art. 32.8, inicio de actividad agraria, Ley 5/2025) fue anulada por la STC 63/2026 (BOE-A-2026-22714, 29-10-2026): el consolidado a 2026-12-02 dice ''8. (Anulado)''; no se incluye y no hay otra deducción para autónomos. Versión del art. 32 en vigor: 2026-10-29. Cuantías a 2027 = ley vigente a 2026-12-02.'

@@ -1,0 +1,22 @@
+# Loader self-test on FAKE fixture rules. Real cases live in tests/golden/cases/.
+cases:
+  - id: fixture-130-q2
+    source: {doc: fake, url: "https://example.invalid", locator: n/a}
+    year: 2025
+    tool: modelo_130
+    inputs: {quarter: 2, cumulative_income: 20000, cumulative_expenses: 8000, prior_payments: 1000}
+    expected: {pago_130: 1280}
+    tolerance: 0.01
+  - id: fixture-irpf
+    source: {doc: fake, url: "https://example.invalid", locator: n/a}
+    year: 2025
+    tool: irpf_annual
+    inputs:
+      incomes: 40000
+      expenses: [{amount: 8000}, {amount: 3000, kind: reta}]
+    expected: {cuota_diferencial: 7497.5, rendimiento_neto: 27550, minimo_personal_familiar_estatal: 5000}
+    tolerance: 0.01
+  - id: fixture-skipped
+    year: 2025
+    tool: modelo_130
+    skip_reason: "demonstrates xfail"

@@ -1,0 +1,18 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-discapacidad/condiciones-aplicacion-minimo-discapacidad.html
+
+ Condiciones para la aplicación del mínimo por discapacidad
+La determinación de las circunstancias personales y familiares que deben tenerse en cuenta para la aplicación del mínimo por discapacidad se realizará atendiendo a la situación existente a la fecha de devengo del impuesto (normalmente, el 31 de diciembre o en la fecha de fallecimiento del contribuyente si este fallece en un día distinto del 31 de diciembre).
+Sin perjuicio de lo anterior, el mínimo por discapacidad será aplicable en los casos en que el descendiente haya fallecido durante el período impositivo.
+La aplicación del mínimo por discapacidad de ascendientes o descendientes está condicionada a que cada uno de ellos genere derecho a la aplicación del respectivo mínimo, es decir, mínimo por ascendientes o mínimo por descendientes.
+Cuando dos o más contribuyentes tengan derecho a la aplicación del mínimo por discapacidad respecto de los mismos ascendientes o descendientes, su importe se prorrateará entre ellos por partes iguales.
+No obstante, cuando los contribuyentes tengan distinto grado de parentesco con el ascendiente o descendiente, la aplicación del mínimo corresponderá a los de grado más cercano, salvo que estos no tengan rentas anuales, excluidas las exentas, superiores a 8.000 euros, en cuyo caso corresponderá a los del siguiente grado.
+No procederá la aplicación de estos mínimos cuando los ascendientes o descendientes presenten declaración por el IRPF con rentas superiores a 1.800 euros.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

@@ -1,0 +1,21 @@
+source: BOE-A-2014-12328 (LIS) art 12.3.e / 15.e excerpts
+
+3. No obstante, podrán amortizarse libremente:
+a) Los elementos del inmovilizado material, intangible e inversiones inmobiliarias de las sociedades anónimas laborales y de las sociedades limitadas laborales afectos a la realización de sus actividades, adquiridos durante los cinco primeros años a partir de la fecha de su calificación como tales.
+b) Los elementos del inmovilizado material e intangible, excluidos los edificios, afectos a las actividades de investigación y desarrollo.
+Los edificios podrán amortizarse de forma lineal durante un período de 10 años, en la parte que se hallen afectos a las actividades de investigación y desarrollo.
+c) Los gastos de investigación y desarrollo activados como inmovilizado intangible, excluidas las amortizaciones de los elementos que disfruten de libertad de amortización.
+d) Los elementos del inmovilizado material o intangible de las entidades que tengan la calificación de explotaciones asociativas prioritarias de acuerdo con lo dispuesto en la Ley 19/1995, de 4 de julio, de modernización de las explotaciones agrarias, adquiridos durante los cinco primeros años a partir de la fecha de su reconocimiento como explotación prioritaria.
+e) Los elementos del inmovilizado material nuevos, cuyo valor unitario no exceda de 300 euros, hasta el límite de 25.000 euros referido al período impositivo. Si el período impositivo tuviera una duración inferior a un año, el límite señalado será el resultado de multiplicar 25.000 euros por la proporción existente entre la duración del período impositivo respecto del año.
+Las cantidades aplicadas a la libertad de amortización minorarán, a efectos fiscales, el valor de los elementos amortizados.
+Se modifica el apartado 2, con efectos para los periodos impositivos que se inicien a partir de 1 de enero de 
+
+e) Los donativos y liberalidades.
+No se entenderán comprendidos en esta letra e) los gastos por atenciones a clientes o proveedores ni los que con arreglo a los usos y costumbres se efectúen con respecto al personal de la empresa ni los realizados para promocionar, directa o indirectamente, la venta de bienes y prestación de servicios, ni los que se hallen correlacionados con los ingresos.
+No obstante, los gastos por atenciones a clientes o proveedores serán deducibles con el límite del 1 por ciento del importe neto de la cifra de negocios del período impositivo.
+Tampoco se entenderán comprendidos en esta letra e) las retribuciones a los administradores por el desempeño de funciones de alta dirección, u otras funciones derivadas de un contrato de carácter laboral con la entidad.
+f) Los gastos de actuaciones contrarias al ordenamiento jurídico.
+g) Los gastos de servicios correspondientes 
+## a15 letras c) y f) (añadido en la corrección del 2026-12-02; fuente BOE-A-2014-12328, API consolidada)
+c) Las multas y sanciones penales y administrativas, los recargos del período ejecutivo y el recargo por declaración extemporánea sin requerimiento previo.
+f) Los gastos de actuaciones contrarias al ordenamiento jurídico.

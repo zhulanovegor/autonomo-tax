@@ -1,0 +1,20 @@
+id: aeat-manual-2025-cuotas-integras-alimentos-hijos-vc
+source: {doc: "Manual práctico Renta 2025 — Cuota íntegra, Ejemplo: anualidades por alimentos en favor de los hijos (Comunitat Valenciana)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/especialidades-determinacion-cuota-integra-estatal-autonomica/anualidades-alimentos-favor-hijos/ejemplo-anualidades-alimentos-favor-hijos.html", locator: "Ejemplo"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "vc"
+  base_liquidable_general: 63000
+  base_liquidable_ahorro: 5000
+  minimo_personal_familiar: 5550
+  anualidades_alimentos_hijos_decision_judicial: 12000
+expected:
+  base_liquidable_general: 63000
+  base_liquidable_ahorro: 5000
+  minimo_personal_familiar_estatal: 5550
+  cuota_integra_estatal: 8185.4
+  cuota_integra_autonomica: 8157.35
+tolerance: 1.0
+quote: "Cuota íntegra estatal (7.710,40 + 475) = 8.185,40 ... Cuota íntegra autonómica (7.682,35 + 475) = 8.157,35"
+notes: "Caso VC completo con la especialidad art. 64 LIRPF (escalas aplicadas por separado a anualidades 12.000 y resto 51.000; mínimo incrementado en 1.980). Escala VC 2025 usada en la fuente: 12.000 al 9%; hasta 42.000 = 5.530; resto al 20%. Mínimo del contribuyente autonómico VC 6.105. Sin la especialidad de alimentos el resultado sería distinto; si no se implementa, marcar no soportado."
+skip_reason: "out of scope: feature not modelled (pension-plan / patrimonio protegido reductions arts. 51-54, art. 64 alimentos, artistic-activity reduction) — not relevant for this profile"

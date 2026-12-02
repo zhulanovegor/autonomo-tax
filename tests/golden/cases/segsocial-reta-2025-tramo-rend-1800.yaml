@@ -1,0 +1,14 @@
+id: segsocial-reta-2025-tramo-rend-1800
+source: {doc: "Seguridad Social — Cotización autónomos por ingresos reales, tabla de rendimientos y bases de cotización", url: "https://www.seg-social.es/wps/portal/wss/internet/HerramientasWeb/9d2fd4f1-ab0f-42a6-8d10-2e74b378ee24?changeLanguage=es", locator: "Tabla de rendimientos y bases de cotización (general)"}
+year: 2025
+tool: reta_cuota
+inputs:
+  rendimiento_neto_mensual_computable: 1800
+  tabla: "general"
+expected:
+  base_cotizacion_min: 1143.79
+  base_cotizacion_max: 1850
+tolerance: 0.01
+quote: "Tramo 4 (general) 2025: > 1.700 y <= 1.850 € | 1.143,79 — 1.850"
+notes: "Tabla oficial (no ejemplo trabajado). rendimiento_neto_mensual_computable = promedio mensual de rendimientos netos anuales tras la deducción por gastos genéricos (7%); el autónomo elige base entre min y max. La página no publica tipos ni cuota mensual en el texto extraído, por eso solo se verifican límites de base."
+skip_reason: null

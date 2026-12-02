@@ -1,0 +1,30 @@
+id: aeat-manual-2025-minimo-ej3-aragon-conjunta
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 3 (Aragón): conjunta, nieto y ascendiente que convive", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-3.html", locator: "Solución"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "aragon"
+  tributacion: "conjunta_matrimonio"
+  contribuyentes: 
+    - edad: 67
+      discapacidad_pct: 33
+    - edad: 65
+  descendientes: 
+    - edad: 28
+      discapacidad_pct: 65
+    - edad: 23
+    - edad: 20
+    - parentesco: "nieto"
+      edad: 1
+  ascendientes: 
+    - edad: 95
+      discapacidad_pct: 65
+      rentas: 7500
+expected:
+  minimo_personal_familiar_estatal: 53800
+  minimo_personal_familiar_autonomico: 53800
+  reduccion_base_tributacion_conjunta: 3400
+tolerance: 1.0
+quote: "Total mínimo personal y familiar (2) | 53.800 (estatal y autonómico). (2) También podrá aplicarse en la declaración conjunta ... una reducción de la base imponible de 3.400 euros anuales"
+notes: "Desglose: contribuyente 7.850 (5.550 + 2x1.150), descendientes 16.400 (2.400+2.700+4.000+4.500+2.800 por <3 años), ascendientes 2.550 (1.150+1.400), discapacidad 27.000 (3.000+9.000+9.000+3.000+3.000). La tabla autonómica muestra 'Hijo 3 (6 años)' como errata; mismo importe 4.000. Nota: edad 65 del mínimo de la mujer: la fuente aplica el incremento de 1.150 con 65 años."
+skip_reason: null

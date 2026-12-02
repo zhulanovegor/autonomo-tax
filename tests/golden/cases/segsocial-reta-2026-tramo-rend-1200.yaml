@@ -1,0 +1,14 @@
+id: segsocial-reta-2026-tramo-rend-1200
+source: {doc: "Seguridad Social — Cotización autónomos por ingresos reales, tabla de rendimientos y bases de cotización", url: "https://www.seg-social.es/wps/portal/wss/internet/HerramientasWeb/9d2fd4f1-ab0f-42a6-8d10-2e74b378ee24?changeLanguage=es", locator: "Tabla de rendimientos y bases de cotización (general)"}
+year: 2026
+tool: reta_cuota
+inputs:
+  rendimiento_neto_mensual_computable: 1200
+  tabla: "general"
+expected:
+  base_cotizacion_min: 950.98
+  base_cotizacion_max: 1300
+tolerance: 0.01
+quote: "Tramo 1 (general): >= 1.166,7 y <= 1.300 € | 950,98 — 1.300"
+notes: "Tabla oficial (no ejemplo trabajado). rendimiento_neto_mensual_computable = promedio mensual de rendimientos netos anuales tras la deducción por gastos genéricos (7%); el autónomo elige base entre min y max. La página no publica tipos ni cuota mensual en el texto extraído, por eso solo se verifican límites de base."
+skip_reason: null

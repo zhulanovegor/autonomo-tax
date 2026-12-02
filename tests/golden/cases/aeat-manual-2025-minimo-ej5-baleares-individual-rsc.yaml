@@ -1,0 +1,27 @@
+id: aeat-manual-2025-minimo-ej5-baleares-individual-rsc
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 5 (Illes Balears): individual don R.S.C.", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-5.html", locator: "Solución 1"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "illes_balears"
+  tributacion: "individual"
+  contribuyente: 
+    edad: 66
+    discapacidad_pct: 33
+  hijos: 
+    - edad: 24
+      convive_solo_con_contribuyente: true
+      reparto: "100%"
+    - edad: 22
+      reparto: "50%"
+    - edad: 21
+      reparto: "50%"
+    - edad: 26
+      da_derecho: false
+expected:
+  minimo_personal_familiar_estatal: 15450
+  minimo_personal_familiar_autonomico: 16755
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 15.450 (estatal) | 16.755 (autonómico)"
+notes: "Baleares incrementa 10% (mayor de 65, 2º/3º/4º descendiente, ascendientes y discapacidad), ; el mínimo autonómico del contribuyente mostrado es 6.105 + 1.265 (mayor de 65) = 7.370 según la fuente. Hijo de 26 no da derecho."
+skip_reason: null

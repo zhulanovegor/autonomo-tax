@@ -1,0 +1,16 @@
+id: aeat-manual-2025-ahorro-exenta-progresividad-aragon
+source: {doc: "Manual práctico Renta 2025 — Cuota íntegra, Ejemplo: rentas exentas con progresividad en la base del ahorro", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/especialidades-determinacion-cuota-integra-estatal-autonomica/rentas-exentas-progresividad/tratamiento-liquidatorio-rentas-exentas-base-ahorro.html", locator: "Ejemplo"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "aragon"
+  base_liquidable_ahorro: 50000
+  minimo_en_base_ahorro: 4200
+  renta_exenta_con_progresividad_ahorro: 80000
+expected:
+  cuota_ahorro_estatal: 5380
+  cuota_ahorro_autonomica: 5380
+tolerance: 2.0
+quote: "Cuota del ahorro estatal: (50.000 x 10,76%) = 5.380. Cuota del ahorro autonómica: (50.000 x 10,76%) = 5.380"
+notes: "Nicho (exención con progresividad). Tipo medio 10,76% (13.991/130.000) redondeado a 2 decimales en la fuente; escala del ahorro 2025: hasta 50.000 = 5.190, resto 80.000 al 11,5%. Claves no estándar. Tolerancia amplia por redondeo del tipo medio."
+skip_reason: "Out of scope for an autónomo calculator (rentas exentas con progresividad); keep for reference."

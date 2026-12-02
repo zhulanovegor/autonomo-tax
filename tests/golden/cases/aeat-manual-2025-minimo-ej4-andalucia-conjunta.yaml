@@ -1,0 +1,25 @@
+id: aeat-manual-2025-minimo-ej4-andalucia-conjunta
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 4 (Andalucía): conjunta", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-4.html", locator: "Solución (tributación conjunta)"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "andalucia"
+  tributacion: "conjunta_matrimonio"
+  contribuyentes: 
+    - edad: 46
+    - edad: 50
+      discapacidad_pct: 34
+  hijos: 
+    - edad: 15
+    - edad: 10
+  ascendiente: 
+    edad: 70
+    discapacidad_pct: 33
+expected:
+  minimo_personal_familiar_estatal: 17800
+  minimo_personal_familiar_autonomico: 18580
+  reduccion_base_tributacion_conjunta: 3400
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 17.800 (estatal) | 18.580 (autonómico). ... podrá reducirse la base imponible en 3.400 euros anuales"
+notes: "Mínimo del contribuyente 5.550 / 5.790 una sola vez."
+skip_reason: null

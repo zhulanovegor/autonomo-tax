@@ -1,0 +1,23 @@
+id: aeat-manual-2025-minimo-ej1-cantabria-conjunta
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 1 (Cantabria): tributación conjunta", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-1.html", locator: "Solución 3"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "cantabria"
+  tributacion: "conjunta_matrimonio"
+  contribuyentes: 
+    - edad: 57
+    - edad: 56
+  hijos_convivientes_sin_rentas: 
+    - edad: 27
+      discapacidad_pct: 33
+    - edad: 22
+    - edad: 19
+expected:
+  minimo_personal_familiar_estatal: 17650
+  minimo_personal_familiar_autonomico: 17650
+  reduccion_base_tributacion_conjunta: 3400
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 17.650 (estatal y autonómico). Nota (1): ... en la tributación conjunta de la unidad familiar podrá reducirse la base imponible en 3.400 euros anuales"
+notes: "En la tabla estatal 'Total mínimo por contribuyente' aparece 5.500 (errata; debe ser 5.550). 5.550 + 9.100 + 3.000 = 17.650. Reducción base conjunta 3.400 (matrimonio) es regla, no resultado."
+skip_reason: null

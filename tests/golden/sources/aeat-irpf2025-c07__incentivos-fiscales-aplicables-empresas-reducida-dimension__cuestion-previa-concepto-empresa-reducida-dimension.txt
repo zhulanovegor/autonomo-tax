@@ -1,0 +1,39 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/incentivos-fiscales-aplicables-empresas-reducida-dimension/cuestion-previa-concepto-empresa-reducida-dimension.html
+
+ Cuestión previa: concepto de empresa de reducida dimensión
+Normativa: Art. 101 LIS 
+En general
+A los efectos de la aplicación de los beneficios fiscales que se comentan en el presente epígrafe, se consideran empresas de reducida dimensión en el ejercicio 2025 aquellas en las que el importe neto de la cifra de negocios en el período impositivo inmediato anterior (ejercicio 2024) haya sido inferior a 10 millones de euros, cualquiera que sea el importe neto de la cifra de negocios en el propio ejercicio.
+Reglas especiales
+Cuando la empresa fuera de nueva creación, el importe neto de la cifra de negocios se referirá al primer período impositivo en que se desarrolle efectivamente la actividad, elevándose dicha cifra proporcionalmente al año si el tiempo de ejercicio hubiera sido inferior a 12 meses.
+Si el período impositivo inmediato anterior hubiera tenido una duración inferior al año, o la actividad se hubiera desarrollado durante un plazo también inferior, el importe neto de la cifra de negocios se elevará proporcionalmente al año.
+Grupo sociedades: en el supuesto de que una persona física, por sí sola o conjuntamente con el cónyuge u otras personas físicas unidas por vínculos de parentesco en línea directa o colateral, consanguínea o por afinidad, hasta el segundo grado inclusive, se encuentre con relación a las entidades de las que sean socios en alguno de los casos a que se refiere el artículo 42 del Código de Comercio, con independencia de la residencia de las entidades y de la obligación de formular cuentas anuales consolidadas, el importe neto de la cifra de negocios se referirá al conjunto de las entidades o empresas pertenecientes a dicho grupo teniendo en cuenta las eliminaciones e incorporaciones que correspondan por aplicación de la normativa contable.
+En el supuesto de que una misma persona física desarrolle varias actividades económicas, el importe neto de la cifra de negocios se referirá al conjunto de todas las realizadas.
+Entidades en régimen de atribución de rentas: el importe neto de la cifra de negocios se determinará teniendo en cuenta exclusivamente el conjunto de las actividades económicas ejercidas por dichas entidades.
+Ámbito temporal de aplicación de los incentivos fiscales cuando la empresa de reducida dimensión supere los 10 millones de euros de cifra de negocios
+Las empresas de reducida dimensión que en un período impositivo alcancen o superen la cifra de negocios de 10 millones de euros podrán, no obstante, seguir aplicando los incentivos fiscales de su régimen fiscal especial durante los tres períodos impositivos inmediatos y siguientes a aquel, siempre que hayan cumplido las condiciones para ser consideradas como de reducida dimensión tanto en aquel período (en el que alcance o supere el límite de los 10 millones) como en los dos períodos impositivos anteriores a este último.
+Esta medida también se aplica al supuesto en que dicho límite se sobrepase a resultas de una reestructuración empresarial acogida al régimen fiscal establecido en el capítulo VII del título VII de la LIS, siempre que las entidades intervinientes que hayan realizado tal operación cumplan las condiciones para ser consideradas como de reducida dimensión tanto en el período impositivo en que se realice la operación como en los dos períodos impositivos anteriores a este último.
+Ejemplos
+Doña V.G.C. es titular desde 1996 de una empresa cuyo importe neto de la cifra de negocios ha sido:
+Ejercicio 2022: 3.700.000 euros.
+Ejercicios 2023 y 2024: 8.300.000 euros.
+Ejercicio 2025: 10.045.000 euros.
+Don J.L.T. es titular de una empresa cuya cifra neta de negocios en 2024 fue de 10.100.000 euros.
+Don S.M.G. es titular desde el 1 de julio de 2024 de una empresa cuya cifra neta de negocios hasta 31 de diciembre de dicho año fue de 4.600.000 euros.
+Doña A.B.M. es titular desde el 30 de septiembre de 2025 de una empresa cuya cifra neta de negocios hasta 31 de diciembre de dicho año fue de 60.000 euros.
+Determinar las empresas que en el ejercicio 2025 tienen la consideración de empresa de reducida dimensión.
+Soluciones:
+La empresa descrita es de reducida dimensión en el ejercicio 2025, pues el importe neto de su cifra de negocios en el año 2024 es inferior a 10 millones de euros. Además, aunque en el ejercicio 2025 se hayan superado los 10 millones de euros de cifra de negocios podrá seguir aplicando los beneficios fiscales de este régimen especial en los ejercicios 2026, 2027 y 2028 puesto que tanto en el ejercicio 2024, como en los dos anteriores, 2023 y 2022, cumplía los límites de importe neto de cifra de negocios para ser consideradas como de reducida dimensión (inferior a 10 millones de euros en 2024, 2023 y 2022).
+ La empresa descrita no es de reducida dimensión en el ejercicio 2025, sea cual sea el importe neto de su cifra de negocios en este ejercicio.
+La empresa descrita es de reducida dimensión en el ejercicio 2025, ya que el importe neto de su cifra de negocios en el ejercicio 2024 elevado al año fue de 9.200.000 euros, por lo que no supera la cifra establecida de 10 millones de euros.
+La empresa descrita es de reducida dimensión en el ejercicio 2025. Asimismo, debe notarse que esta calificación fiscal también será aplicable en el ejercicio 2026, porque al elevar al año el importe neto de la cifra de negocios la cantidad resultante (240.000 euros) no supera la cantidad máxima fijada de 10 millones de euros.
+Atención: la determinación del importe neto de la cifra de negocios se efectúa de acuerdo con lo comentado al respecto en este mismo Capítulo.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

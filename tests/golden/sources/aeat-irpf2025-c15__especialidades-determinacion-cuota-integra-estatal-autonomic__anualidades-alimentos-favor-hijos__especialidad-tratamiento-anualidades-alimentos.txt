@@ -1,0 +1,45 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/especialidades-determinacion-cuota-integra-estatal-autonomica/anualidades-alimentos-favor-hijos/especialidad-tratamiento-anualidades-alimentos.html
+
+ Especialidad en el tratamiento de las anualidades por alimentos a favor de los hijos
+Normativa: Arts. 64 y 75 Ley del IRPF 
+Las anualidades por alimentos fijadas a favor de los hijos y satisfechas por el contribuyente no reducen la base imponible general del pagador, pero sí se tienen en cuenta para calcular su cuota íntegra estatal y autonómica del IRPF mediante las especialidades que establecen, respectivamente, los artículos 64 y 75 de la Ley del IRPF, cuya finalidad es reducir en estos casos la progresividad del impuesto.
+Para los hijos que reciben dichas anualidades por alimentos estas constituyen rentas exentas conforme el artículo 7 de la Ley del IRPF.
+Por otra parte, recordar que, en el caso de pensiones compensatorias y anualidades por alimentos en favor de personas distintas de los hijos, el pagador podrá aplicar las reducciones en la base imponible que establece el artículo 55 de la Ley del IRPF que se comenta en el Capítulo 13 de este Manual.
+Para ello, los contribuyentes que satisfagan en el ejercicio 2025 anualidades por alimentos a sus hijos por decisión judicial (o fijadas a través de un convenio regulador decretado judicialmente o formalizado ante el Secretario judicial o en escritura pública ante Notario) sin derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley del IRPF determinarán, cuando el importe de las anualidades sea inferior a la base liquidable general, las cuotas correspondientes a la base liquidable general (parte estatal y parte autonómica) con arreglo al siguiente procedimiento:
+El importe de las anualidades por alimentos se diferenciará del resto de la base liquidable general, obteniéndose de esta forma dos bases para la aplicación de las escalas de gravamen:
+Base "A": importe de la anualidad por alimentos.
+Base "B": resto de la base liquidable general.
+A cada una de las citadas bases se le aplicará, en la parte estatal, la escala de gravamen general para 2025 y, en la parte autonómica, la escala autonómica que corresponda. Como consecuencia de dicha aplicación, se obtiene para la base "A" una cuota 1 y una cuota 2, y para la base "B" una cuota 3 y una cuota 4.
+Se sumarán las cuotas obtenidas en la fase anterior para determinar la cuota general estatal y la cuota general autonómica. Dicha suma es la siguiente:
+Cuota general estatal (cuota 5) = cuota 1 + cuota 3
+Cuota general autonómica (cuota 6) = cuota 2 + cuota 4
+Aplicación de las escalas de gravamen general y autonómica, a la parte de base liquidable general correspondiente al mínimo personal y familiar incrementado en 1.980 euros anuales. Como resultado de esta operación, se obtienen la cuota 7 (cuota general estatal) y la cuota 8 (cuota autonómica).
+Minoración de las cuotas 5 y 6 determinadas en el paso 3 anterior en el importe de las cuotas 7 y 8, sin que puedan resultar negativas como consecuencia de dicha minoración.
+Cuota general estatal = cuota 5 − cuota 7.
+Cuota general autonómica = cuota 6 − cuota 8.
+Precisiones
+¿Quién se aplica las especialidades en la determinación de la cuota íntegra estatal y autonómica por el pago de anualidades por alimentos a favor de los hijos?
+El progenitor o progenitores que tengan la guarda y custodia de los hijos podrán aplicarse el mínimo por descendientes, por los descendientes que con ellos conviven, y no podrán aplicar las especialidades aplicables en los supuestos de anualidades por alimentos a favor de los hijos recogidas en los artículos 64 y 75 de la Ley del IRPF. En caso de que se extinga la guarda y custodia sobre un hijo por alcanzar este la mayoría de edad, se aplicará lo anteriormente reflejado mientras que el contribuyente progenitor de que se trate mantenga la convivencia con el hijo.
+Por otro lado, el progenitor que satisfaga anualidades por alimentos en favor de los hijos en los términos previstos por el artículo 7. k) de la Ley del IRPF y que no tenga asignada la guarda y custodia de estos, ni siquiera de forma compartida, aplicará el régimen previsto para las anualidades por alimentos, pero no el mínimo por descendientes. Por tanto, la dependencia económica que supone el pago de aquellas no puede asimilarse a convivencia a efectos de la aplicación del mínimo por descendientes. Véanse al respecto las resoluciones del TEAC de 29 de mayo de 2023 (reclamaciones números 00/08646/2022/00/00 y 00/10590/2022), recaídas en recurso extraordinario de alzada para unificación de criterio.
+En resumen, el régimen previsto en los artículos 64 y 75 de la Ley del IRPF sólo es aplicable a los progenitores que satisfaciendo anualidades por alimentos en favor de los hijos por decisión judicial no conviven en ninguna medida con ellos. A diferencia de éstos, los progenitores que tengan la guarda y custodia exclusiva o compartida tendrán derecho a la aplicación por los hijos del mínimo por descendientes.
+¿Dónde tienen que estar fijadas las anualidades por alimentos a favor de los hijos?
+A partir de las modificaciones introducidas por la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria, el régimen establecido en los artículos 64 y 75 de la Ley del IRPF para las anualidades por alimentos a favor de los hijos satisfechas por decisión judicial, se extiende a las acordadas en el convenio regulador formulado por los cónyuges ante el Secretario judicial o en escritura pública ante Notario, a que se refiere el artículo 90 del Código Civil, tenga o no carácter obligatorio su inclusión.
+¿Cúal es la fecha desde la que tienen incidencia en la tributación del IRPF, los pagos efectuados en concepto de anualidades por alimentos en favor de los hijos? 
+De acuerdo con lo establecido en el artículo 89 del Código Civil, “Los efectos de la disolución del matrimonio por divorcio se producirán desde la firmeza de la sentencia o decreto que así lo declare o desde la manifestación del consentimiento de ambos cónyuges otorgado en escritura pública conforme a lo dispuesto en el artículo 87.”
+Por tanto, a efectos de la aplicación del régimen de especialidades aplicables en los supuestos de anualidades por alimentos a favor de los hijos previsto en los artículos 64 y 75 de la Ley del IRPF, deberán tenerse en cuenta únicamente las cantidades satisfechas por dicho concepto desde la firmeza de la sentencia judicial o decreto, o desde el otorgamiento de escritura pública que declare el divorcio.
+¿Cómo se calcula el importe de las anualidades por alimentos a favor de los hijos a las que se aplica el régimen de especialidades?
+Para el cálculo de las anualidades por alimentos a favor de los hijos a las que se aplica el régimen de especialidades de los artículos 64 y 75 de la Ley del IRPF se tomará en cuenta el importe dinerario que efectivamente se haya satisfecho en concepto de anualidad por alimentos, teniendo en cuenta lo dispuesto en el artículo 142 del Código Civil que señala lo siguiente:
+"Se entiende por alimentos todo lo que es indispensable para el sustento, habitación, vestido y asistencia médica.
+Los alimentos comprenden también la educación e instrucción del alimentista mientras sea menor de edad y aún después, cuando no haya terminado su formación por causa que no le sea imputable.
+Entre los alimentos se incluirán los gastos de embarazo y parto, en cuanto no estén cubiertos de otro modo”.
+Téngase en cuenta que la actualización del importe de las anualidades por alimentos conforme al IPC se declarará en el periodo impositivo en el que se satisfaga dicha actualización.
+Atención: los contribuyentes que satisfagan anualidades por alimentos a sus hijos previstas en el artículo 7 de la Ley del IRPF aplicarán la escala general de gravamen separadamente a las anualidades por alimentos del resto de la base liquidable general, pero no el mínimo por descendientes. Véanse al respecto las Resoluciones del TEAC de 29 mayo 2023, Reclamaciones números 00/08646/2022/00/00 y 00/10590/2022, recaídas ambas en recurso extraordinario de alzada para unificación de criterio.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

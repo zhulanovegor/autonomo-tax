@@ -1,0 +1,371 @@
+# Generated 2026-12-02 by regional-rules-agent from the saved snapshots in sources/boe/ (CB_*.txt).
+# Every quote must be an exact substring of source.file (whitespace-normalised) in the version in force at 31 Dec of the year (see data/rules/README.md).
+# Region: Cantabria (cb). Profile: autónomo, EDS. Contract: docs/CONTRACT.md section 8.
+year: 2025
+area: irpf_cb
+params:
+  irpf.cb.general_scale:
+    value:
+    - up_to: 13000
+      rate: 0.085
+    - up_to: 21000
+      rate: 0.11
+    - up_to: 35200
+      rate: 0.145
+    - up_to: 60000
+      rate: 0.18
+    - up_to: 90000
+      rate: 0.225
+    - up_to: null
+      rate: 0.245
+    unit: brackets
+    source:
+      boe_id: BOCT-c-2008-90028
+      article: art. 1 TR Cantabria (escala autonómica; redacción art. 3.1 Ley 3/2023, vigente desde 2024-01-01)
+      url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a1
+      file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+      block: a1
+      version: '2024-01-01'
+      quote: |-
+        0 | 0 | 13.000,00 | 8,50
+        13.000,00 | 1.105,00 | 8.000,00 | 11,00
+        21.000,00 | 1.985,00 | 14.200,00 | 14,50
+        35.200,00 | 4.044,00 | 24.800,00 | 18,00
+        60.000,00 | 8.508,00 | 30.000,00 | 22,50
+        90.000,00 | 15.258,00 | En adelante | 24,50
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.1 TR Cantabria v2024-01-01 fresh (last version); cuotas 1.105/1.985/4.044/8.508/15.258 recomputed exact; bounds/rates match"}
+    note: 'Última modificación de la escala: Ley de Cantabria 3/2023 (versión 2024-01-01). Las leyes de medidas fiscales posteriores (Ley 3/2024 -> BOE-A-2025-643, Ley 5/2026 -> BOE-A-2026-10431) no tocan el art. 1.'
+  irpf.cb.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "LIRPF art.76 v2024-12-22 fresh (BOE API); cuotas 0/570/5.190/22.440/35.940 recomputed exact; bounds/rates match; same text in force 2025-2027"}
+    note: 'Escala autonómica del ahorro fijada por ley estatal (art. 76 LIRPF), igual para todas las CCAA de régimen común: la CA no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %.'
+  irpf.cb.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 57
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a57
+      version: '2015-01-01'
+      quote: |-
+        1. El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.
+        2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "No own minimos in Cantabria text; AEAT Manual Renta 2025 c14 does not list Cantabria among CCAA with own minimos -> state art.57 correct"}
+    note: 'Sin importes propios en la norma autonómica consolidada de Cantabria: se aplican los importes estatales (irpf.state.min_taxpayer). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cb.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 58.1 and 58.2
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a58
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a58
+      version: '2015-01-01'
+      quote: |-
+        2.400 euros anuales por el primero.
+        2.700 euros anuales por el segundo.
+        4.000 euros anuales por el tercero.
+        4.500 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - 2. Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 2.800 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "State art.58 applies (no own amounts) -> 2.400/2.700/4.000/4.500, +2.800 correct"}
+    note: 'Sin importes propios en la norma autonómica consolidada de Cantabria: se aplican los importes estatales (irpf.state.min_descendants). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cb.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 59.1 and 59.2
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a59
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a59
+      version: '2015-01-01'
+      quote: 1. El mínimo por ascendientes será de 1.150 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.400 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "State art.59 applies -> 1.150 / +1.400 correct"}
+    note: 'Sin importes propios en la norma autonómica consolidada de Cantabria: se aplican los importes estatales (irpf.state.min_ascendants). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cb.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 60.1
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a60
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a60
+      version: '2015-01-01'
+      quote: 1. El mínimo por discapacidad del contribuyente será de 3.000 euros anuales cuando sea una persona con discapacidad y 9.000 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.000 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "State art.60 applies -> 3.000/9.000/+3.000 correct"}
+    note: 'Sin importes propios en la norma autonómica consolidada de Cantabria: se aplican los importes estatales (irpf.state.min_disability). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cb.deductions:
+    value:
+    - id: cb_ded_alquiler_vivienda_habitual
+      name: Arrendamiento de vivienda habitual
+      amount_or_pct:
+        pct: 0.1
+        cap: 300
+        cap_joint: 600
+      limit:
+        cap_eur: 300
+        cap_joint_eur: 600
+      income_limit: null
+      conditions:
+      - edad < 36 años, o >= 65 años (exonerado de este requisito si discapacidad >= 65 %)
+      - alquiler pagado > 10 % de la renta del contribuyente
+      - pago por medios bancarios con justificación (no efectivo)
+      article: art. 2.1 TR Cantabria
+      source:
+        boe_id: BOCT-c-2008-90028
+        article: art. 2.1 TR Cantabria
+        url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+        file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+        block: a2
+        version: '2025-01-01'
+        quote: 'El contribuyente podrá deducir el 10 por ciento, hasta un límite de 300 euros anuales de las cantidades satisfechas en el periodo impositivo por el arrendamiento de su vivienda habitual si reúne los siguientes requisitos:'
+        quote_more:
+        - a) Tener menos de 36 años cumplidos, o tener 65 o más años.
+        - b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la renta del contribuyente.
+        - En el caso de tributación conjunta, el importe máximo de la deducción será de 600 euros
+    - id: cb_ded_nacimiento_adopcion
+      name: Nacimiento o adopción de hijos
+      amount_or_pct:
+        per_birth_or_adoption: 1400
+        times: ejercicio del nacimiento y los dos siguientes
+      limit: null
+      income_limit: null
+      conditions:
+      - se aplica el año del nacimiento/adopción y los dos siguientes; prorrata 50/50 en declaración individual
+      - nacimientos/adopciones desde 2024-01-01
+      - compatible con la deducción estatal
+      article: art. 2.10 TR Cantabria
+      source:
+        boe_id: BOCT-c-2008-90028
+        article: art. 2.10 TR Cantabria
+        url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+        file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+        block: a2
+        version: '2025-01-01'
+        quote: El contribuyente se podrá deducir 1.400 euros por nacimiento o adopción de hijos, en el ejercicio en que se produzca y los dos siguientes, prorrateándose por mitad a cada progenitor o adoptante en caso de declaración individual.
+    - id: cb_ded_guarderia
+      name: Gastos de guardería (hijos < 3 años)
+      amount_or_pct:
+        pct: 0.15
+        cap_per_child: 300
+      limit:
+        cap_eur_per_child: 300
+      income_limit: null
+      conditions:
+      - hijos biológicos o adoptados menores de tres años
+      - justificación con factura y pago bancario
+      article: art. 2.8 TR Cantabria
+      source:
+        boe_id: BOCT-c-2008-90028
+        article: art. 2.8 TR Cantabria
+        url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+        file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+        block: a2
+        version: '2025-01-01'
+        quote: El contribuyente se podrá deducir un 15 por ciento en los gastos de guardería de los hijos biológicos o adoptados con un límite de 300 euros anuales por hijo menor de tres años.
+        quote_more:
+        - 11.2 Deducción por gastos de guardería. Si la vivienda habitual del contribuyente se encuentra situada en municipios afectados por riesgo de despoblamiento, se podrá deducir un 30 % en los gastos de guardería de los hijos o adoptados con un límite de 600 euros anuales por hijo menor de tres años.
+    - id: cb_ded_cuidado_familiares_discapacidad
+      name: Cuidado de familiares (descendiente < 3 años, ascendiente > 70, o familiar con discapacidad >= 65 %)
+      amount_or_pct:
+        per_person: 100
+      limit: null
+      income_limit:
+        gross_income_of_relative_max: 6000
+        note: en discapacidad el límite es 1,5 veces el IPREM
+      conditions:
+      - convivir más de 183 días del año con el contribuyente (no exigido a menores de 3 años)
+      - incompatible con la deducción por nacimiento/adopción para los mismos hijos
+      article: art. 2.2 TR Cantabria
+      source:
+        boe_id: BOCT-c-2008-90028
+        article: art. 2.2 TR Cantabria
+        url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+        file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+        block: a2
+        version: '2025-01-01'
+        quote: El contribuyente podrá deducir 100 euros por cada descendiente menor de tres años, por cada ascendiente mayor de setenta,
+        quote_more:
+        - a) Convivir más de ciento ochenta y tres días del año natural con el contribuyente. Se exceptúa del cumplimiento de este requisito a los menores de tres años. b) No tener rentas brutas anuales superiores a 6.000 euros. En los supuestos de discapacidad el límite será de 1,5 veces el IPREM.
+    - id: cb_ded_alquiler_municipio_despoblamiento
+      name: Arrendamiento de vivienda habitual en municipio con riesgo de despoblamiento
+      amount_or_pct:
+        pct: 0.2
+        cap: 600
+        cap_joint: 1200
+      limit:
+        cap_eur: 600
+        cap_joint_eur: 1200
+      income_limit: null
+      conditions:
+      - incompatible con la deducción general de alquiler (art. 2.1)
+      - municipios de la orden de delimitación de riesgo de despoblamiento
+      article: art. 2.11.1 TR Cantabria
+      source:
+        boe_id: BOCT-c-2008-90028
+        article: art. 2.11.1 TR Cantabria
+        url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+        file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+        block: a2
+        version: '2025-01-01'
+        quote: El arrendatario podrá deducir el 20 por ciento, hasta un límite de 600 euros anuales en tributación individual y 1.200 euros en tributación conjunta
+    - id: cb_ded_traslado_actividad_despoblamiento
+      name: Traslado de residencia a un municipio con riesgo de despoblamiento por motivos laborales por cuenta ajena o PROPIA (autónomos)
+      amount_or_pct:
+        per_year_two_years: 500
+      limit:
+        cap: parte autonómica de la cuota íntegra de rendimientos del trabajo y de actividades económicas
+      income_limit: null
+      conditions:
+      - se aplica el año del cambio de residencia y el siguiente
+      - permanecer en la nueva residencia el año del traslado y los tres siguientes
+      - traslado desde cualquier punto de España motivado por actividad laboral por cuenta ajena o por cuenta propia
+      article: art. 2.11.3 TR Cantabria
+      source:
+        boe_id: BOCT-c-2008-90028
+        article: art. 2.11.3 TR Cantabria
+        url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+        file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+        block: a2
+        version: '2025-01-01'
+        quote: El contribuyente podrá deducirse 500 euros en el periodo impositivo en el que se produzca el cambio de residencia y en el siguiente.
+        quote_more:
+        - El traslado de la residencia habitual desde cualquier punto de España a un municipio afectado por riesgo de despoblamiento debe venir motivado por la realización de una actividad laboral bien por cuenta ajena o bien por cuenta propia.
+    unit: list
+    source:
+      boe_id: BOCT-c-2008-90028
+      article: art. 2 TR Cantabria (deducciones)
+      url: https://www.boe.es/buscar/act.php?id=BOCT-c-2008-90028#a2
+      file: sources/boe/CB_BOCT-c-2008-90028_DLeg-62-2008-Cantabria-tributos-cedidos.txt
+      block: a2
+      version: '2025-01-01'
+      quote: Artículo 2. Deducciones sobre la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas.
+    also_sources:
+    - boe_id: BOE-A-2026-10431
+      article: DF 3ª Ley de Cantabria 5/2026 (entrada en vigor)
+      url: https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-10431
+      file: sources/boe/CB_BOE-A-2026-10431_Ley-5-2026-Cantabria-medidas-fiscales-y-administrativas.txt
+      quote: Lo dispuesto en la presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial de Cantabria».
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Items art.2.1 (10 %/300; 600 joint; <36 or >=65), 2.2 (100; 6.000), 2.8 (15 %/300), 2.10 (1.400, 3 years), 2.11.1 (20 %/600/1.200), 2.11.3 (500) equal fresh v2025-01-01 (BOE-A-2025-643)"}
+    note: 'Deducciones autonómicas de Cantabria (TR Decreto Legislativo 62/2008, art. 2): solo las relevantes (alquiler, nacimiento/adopción, guardería, cuidado de familiares/discapacidad, despoblamiento, traslado por actividad). Cantabria NO tiene deducción propia por familia numerosa ni deducción específica de autónomos/inicio de actividad (la 2.6 es inversión en acciones de nuevas entidades, no catalogada); aplica solo la estatal. Versión de art. 2 en vigor a 31-12-2025: 2025-01-01 (Ley 3/2024). Ley de Cantabria 5/2026 (BOE-A-2026-10431, versión 2026-05-01) NO es retroactiva: entra en vigor el día siguiente a su publicación en el BOC (DF 3ª), por lo que no afecta a 2025.'
+    todo: Otras deducciones del art. 2 (obras de mejora, donativos, acogimiento, inversión en acciones, enfermedad, monoparentales, ayuda doméstica, vivienda < 36 años, etc.) no catalogadas.

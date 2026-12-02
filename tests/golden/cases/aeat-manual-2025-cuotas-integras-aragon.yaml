@@ -1,0 +1,19 @@
+id: aeat-manual-2025-cuotas-integras-aragon
+source: {doc: "Manual práctico Renta 2025 — Cálculo de las cuotas íntegras estatal y autonómica, Ejemplo práctico (Aragón)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/ejemplo-practico-calculo-cuotas-integras-autonomica.html", locator: "Ejemplo práctico"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "aragon"
+  base_liquidable_general: 23900
+  base_liquidable_ahorro: 2800
+  minimo_personal_familiar: 5550
+expected:
+  base_liquidable_general: 23900
+  base_liquidable_ahorro: 2800
+  minimo_personal_familiar_estatal: 5550
+  cuota_integra_estatal: 2406.5
+  cuota_integra_autonomica: 2360.64
+tolerance: 1.0
+quote: "Cuota íntegra estatal (2.140,50 + 266) = 2.406,50; Cuota íntegra autonómica (2.094,64 + 266) = 2.360,64"
+notes: "Escala autonómica es la de Aragón 2025 (no la valenciana): solo cuota_integra_estatal es independiente de región. Desglose literal: cuota general estatal 2.140,50 (2.667,75 - 527,25); general autonómica 2.094,64; ahorro 266 en ambas. Fuente da 2.360,64 (suma 2.094,64+266). Empezar la prueba desde base liquidable."
+skip_reason: null

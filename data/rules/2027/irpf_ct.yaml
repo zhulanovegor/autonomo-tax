@@ -1,0 +1,376 @@
+# Generated 2026-12-02 by rules-agent-regions from the saved BOE snapshots in sources/boe/ (prefix CT_).
+# Every quote was taken line by line from the consolidated version in force at 31 December of the tax year.
+# Region: Cataluña (ct). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md and docs/CONTRACT.md §8.
+year: 2027
+area: irpf_ct
+params:
+  irpf.ct.general_scale:
+    value:
+    - up_to: 12500
+      rate: 0.095
+    - up_to: 22000
+      rate: 0.125
+    - up_to: 33000
+      rate: 0.16
+    - up_to: 53000
+      rate: 0.19
+    - up_to: 90000
+      rate: 0.215
+    - up_to: 120000
+      rate: 0.235
+    - up_to: 175000
+      rate: 0.245
+    - up_to: null
+      rate: 0.255
+    unit: brackets
+    source:
+      boe_id: BOE-A-2024-6951
+      article: art. 611-1 DL 1/2024 (Libro sexto Código tributario de Cataluña; escala autonómica)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951#a6
+      file: sources/boe/CT_BOE-A-2024-6951_DL-1-2024-Codigo-tributario-libro6.txt
+      block: a6
+      version: '2025-03-27'
+      quote: |-
+        0,00 | 0,00 | 12.500,00 | 9,50
+        12.500,00 | 1.187,50 | 9.500,00 | 12,50
+        22.000,00 | 2.375,00 | 11.000,00 | 16,00
+        33.000,00 | 4.135,00 | 20.000,00 | 19,00
+        53.000,00 | 7.935,00 | 37.000,00 | 21,50
+        90.000,00 | 15.890,00 | 30.000,00 | 23,50
+        120.000,00 | 22.940,00 | 55.000,00 | 24,50
+        175.000,00 | 36.415,00 | En adelante | 25,50
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Re-fetched from BOE API: art. 611-1 a6 v2025-03-27 (DL 5/2025 art. 3.1, efectos 1-1-2025; convalidado Res. 201/XV, DOGC 9412 de 14-5-2025). Quote present in fresh text of version in force at 31-12-2027; every bound/rate in value equals the table; cuotas íntegras recomputed cumulatively at all bounds: OK."
+    note: Scale in force since 2025-03-27 (BOE-A-2025-10270, Decreto-ley 5/2025 art. 3.1) with effects from 1 Jan 2025 (retroactive vs. the text of 2024-03-15, which had 10,5/12/14/15/18,8/21,5/23,5/24,5/25,5 on different bounds). Same text applies 2026 and 2027 (no later amendment of art. 611-1 in the consolidated text at 2026-12-02).
+  irpf.ct.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh LIRPF art. 76 (a76) v2024-12-22 (Ley 7/2024 DF 7.2, efectos 1-1-2025) is the version in force at 31-12-2027; quote present; bounds/rates equal; cuotas recomputed (570/5.190/22.440/35.940): OK."
+    note: Autonomic savings scale is fixed by state law for all common-regime regions (no own savings scale). State (art. 66) + autonomic (art. 76) = 19/21/23/27/30%.
+  irpf.ct.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2024-6951
+      article: art. 611-2 (mínimo del contribuyente)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951#a6-2
+      file: sources/boe/CT_BOE-A-2024-6951_DL-1-2024-Codigo-tributario-libro6.txt
+      block: a6-2
+      version: '2024-03-15'
+      quote: El importe del mínimo personal del contribuyente es, con carácter general, de 5.550 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "art. 611-2 (a6-2) v2024-03-15: only general amount 5.550, no later version, no other Catalan norm changes it (checked all 234 blocks of DL 1/2024); extras are state art. 57-60. Fresh LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01: quotes present; values equal (5.550/1.150/1.400; 2.400/2.700/4.000/4.500/+2.800; 1.150/1.400, 8.000; 3.000/9.000/+3.000)."
+    note: Cataluña fixes only the general amount (5.550, equal to the state amount) in art. 611-2 DL 1/2024. over_65 / over_75 (additional amounts) are the state ones, art. 57.2 LIRPF, via art. 56.3 LIRPF.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 57 (importes adicionales por edad, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a57
+      version: '2015-01-01'
+      quote: 1. El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.
+      quote_more:
+      - 2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+  irpf.ct.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 56.3 (mínimo personal y familiar; sin cuantías propias de la CA se aplican las estatales arts. 57-60)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "art. 611-2 (a6-2) v2024-03-15: only general amount 5.550, no later version, no other Catalan norm changes it (checked all 234 blocks of DL 1/2024); extras are state art. 57-60. Fresh LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01: quotes present; values equal (5.550/1.150/1.400; 2.400/2.700/4.000/4.500/+2.800; 1.150/1.400, 8.000; 3.000/9.000/+3.000)."
+    note: 'Cataluña has no own amounts for this mínimo in the law saved here, so the state amounts apply to the autonomic scale too (art. 56.3 LIRPF: the mínimo personal y familiar is the state one, ''incrementados o disminuidos'' only by amounts approved by the Comunidad Autónoma). Amounts quoted from the state article (art. 58) in also_sources. Libro sexto DL 1/2024 only contains art. 611-2 (mínimo del contribuyente) in chapter I.'
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 58
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a58
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a58
+      version: '2015-01-01'
+      quote: 2.400 euros anuales por el primero.
+      quote_more:
+      - 2.700 euros anuales por el segundo.
+      - 4.000 euros anuales por el tercero.
+      - 4.500 euros anuales por el cuarto y siguientes.
+      - 2. Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 2.800 euros anuales.
+  irpf.ct.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 56.3 (mínimo personal y familiar; sin cuantías propias de la CA se aplican las estatales arts. 57-60)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "art. 611-2 (a6-2) v2024-03-15: only general amount 5.550, no later version, no other Catalan norm changes it (checked all 234 blocks of DL 1/2024); extras are state art. 57-60. Fresh LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01: quotes present; values equal (5.550/1.150/1.400; 2.400/2.700/4.000/4.500/+2.800; 1.150/1.400, 8.000; 3.000/9.000/+3.000)."
+    note: 'Cataluña has no own amounts for this mínimo in the law saved here, so the state amounts apply to the autonomic scale too (art. 56.3 LIRPF: the mínimo personal y familiar is the state one, ''incrementados o disminuidos'' only by amounts approved by the Comunidad Autónoma). Amounts quoted from the state article (art. 59) in also_sources. Libro sexto DL 1/2024 only contains art. 611-2 (mínimo del contribuyente) in chapter I.'
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 59
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a59
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a59
+      version: '2015-01-01'
+      quote: 1. El mínimo por ascendientes será de 1.150 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.400 euros anuales.
+  irpf.ct.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 56.3 (mínimo personal y familiar; sin cuantías propias de la CA se aplican las estatales arts. 57-60)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "art. 611-2 (a6-2) v2024-03-15: only general amount 5.550, no later version, no other Catalan norm changes it (checked all 234 blocks of DL 1/2024); extras are state art. 57-60. Fresh LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01: quotes present; values equal (5.550/1.150/1.400; 2.400/2.700/4.000/4.500/+2.800; 1.150/1.400, 8.000; 3.000/9.000/+3.000)."
+    note: 'Cataluña has no own amounts for this mínimo in the law saved here, so the state amounts apply to the autonomic scale too (art. 56.3 LIRPF: the mínimo personal y familiar is the state one, ''incrementados o disminuidos'' only by amounts approved by the Comunidad Autónoma). Amounts quoted from the state article (art. 60) in also_sources. Same amounts per disabled ascendant/descendant (art. 60.2). Libro sexto DL 1/2024 only contains art. 611-2 (mínimo del contribuyente) in chapter I.'
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 60
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a60
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a60
+      version: '2015-01-01'
+      quote: 1. El mínimo por discapacidad del contribuyente será de 3.000 euros anuales cuando sea una persona con discapacidad y 9.000 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.000 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+  irpf.ct.deductions:
+    value:
+    - id: ct_ded_nacimiento_adopcion
+      name: Deducción por nacimiento o adopción de un hijo o una hija (también acogimiento familiar)
+      amount_or_pct:
+        joint_both_parents: 300
+        individual_each_parent: 150
+        single_parent_family: 300
+      limit: null
+      income_limit: null
+      conditions:
+      - Hijo o hija nacido o adoptado en el periodo (o acogimiento familiar de menores acordado según la Ley 14/2010)
+      - Incompatible la deducción por adopción con la de acogimiento
+      - No hay límite de renta en el texto consolidado
+      article: art. 612-1 DL 1/2024 (redacción DL 5/2025, efectos 1-1-2025)
+      source:
+        boe_id: BOE-A-2024-6951
+        article: art. 612-1
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951#a6-3
+        file: sources/boe/CT_BOE-A-2024-6951_DL-1-2024-Codigo-tributario-libro6.txt
+        block: a6-3
+        version: '2025-03-27'
+        quote: a) En la declaración conjunta de los progenitores, la deducción es de 300 euros.
+        quote_more:
+        - b) En la declaración individual, la deducción de cada uno de los progenitores es de 150 euros.
+        - c) En la declaración del progenitor o progenitora de una familia monoparental, la deducción es de 300 euros.
+        - 2. La misma deducción es aplicable en caso de acogimiento familiar de personas menores de edad. El acogimiento debe haberse acordado de conformidad con lo que establece la Ley 14/2010, de 27 de mayo, de los derechos y las oportunidades en la infancia y la adolescencia.
+    - id: ct_ded_alquiler_vivienda_habitual
+      name: Deducción por alquiler de la vivienda habitual (incluye mayor importe para familia numerosa o monoparental)
+      amount_or_pct:
+        pct: 0.1
+        cap: 500
+        large_or_single_parent_family:
+          pct: 0.1
+          cap: 1000
+        joint_filing_cap: 1000
+      limit:
+        cap_eur: 500
+        cap_large_or_single_parent_family_eur: 1000
+        per_dwelling_cap_eur: 1000
+        shared_equally_between_declarants_same_dwelling: true
+      income_limit:
+        individual: 30000
+        joint: 45000
+        measure: base imponible general + del ahorro, menos el mínimo personal y familiar
+      conditions:
+      - 'Alguna de: 35 años o menos en el devengo; 183 días o más en paro; discapacidad >= 65 %; viudo/a con 65 años o más (aplicable una sola vez)'
+      - 'Familia numerosa (Ley 40/2003) o monoparental: 10 % con máximo 1.000 euros, mismo requisito de renta'
+      - 'Tributación conjunta: máximo 1.000 euros y límite 45.000 si algún declarante cumple la circunstancia'
+      - Identificar al arrendador con su NIF
+      - 'Una misma vivienda: máximo 1.000 euros, a repartir entre los declarantes con derecho'
+      - Incompatible con la deducción por alquiler en municipio rural del art. 61 Ley 8/2025 (art. 61.4)
+      article: art. 612-3 DL 1/2024 (redacción DL 5/2025 y Ley 8/2025 DF 3, efectos 1-1-2025)
+      source:
+        boe_id: BOE-A-2024-6951
+        article: art. 612-3
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951#a6-5
+        file: sources/boe/CT_BOE-A-2024-6951_DL-1-2024-Codigo-tributario-libro6.txt
+        block: a6-5
+        version: '2025-08-20'
+        quote: '1. Los contribuyentes pueden deducir el 10 %, hasta un máximo de 500 euros anuales, de las cantidades satisfechas en el período impositivo en concepto de alquiler de la vivienda habitual, siempre que cumplan los siguientes requisitos:'
+        quote_more:
+        - – Tener 35 años o menos en la fecha de devengo del impuesto.
+        - – Haber estado en paro 183 días o más durante el ejercicio.
+        - – Tener un grado de discapacidad igual o superior al 65 %.
+        - – Ser viudo o viuda y tener 65 años o más.
+        - b) Que la suma de su base imponible general y del ahorro, menos el mínimo personal y familiar, no sea superior a 30.000 euros anuales.
+        - 2. Los contribuyentes pueden deducir el 10 %, hasta un máximo de 1.000 euros anuales, de las cantidades satisfechas en el período impositivo en concepto de alquiler de la vivienda habitual, siempre que en la fecha de devengo pertenezcan a una familia numerosa o monoparental y cumplan el requisito establecido por la letra b del apartado 1.
+        - 3. En el caso de tributación conjunta, si alguno de los declarantes se encuentra en alguna de las circunstancias especificadas por la letra a del apartado 1 y por el apartado 2, el importe máximo de la deducción es de 1.000 euros y el de la suma de la base imponible general y del ahorro, menos el mínimo personal y familiar, de la unidad familiar es de 45.000 euros.
+        - 5. Una misma vivienda no puede dar lugar a la aplicación de un importe de deducción superior a 1.000 euros. De acuerdo con esto, si en relación con una misma vivienda resulta que más de un contribuyente tiene derecho a la deducción conforme a este precepto, cada uno de ellos podrá aplicar en su declaración una deducción por este concepto por el importe que se obtenga de dividir la cantidad
+        - 6. A efectos de la aplicación de esta deducción, son familias numerosas las que define la Ley 40/2003, de 18 de noviembre, de protección a las familias numerosas.
+    - id: ct_ded_alquiler_vivienda_habitual_municipio_rural
+      name: Deducción por alquiler de la vivienda habitual en un municipio rural (Ley 8/2025, Estatuto de los municipios rurales)
+      amount_or_pct:
+        pct: 0.15
+        cap: 600
+        special_attention:
+          pct: 0.2
+          cap: 600
+        joint_filing_cap: 1200
+      limit:
+        cap_eur: 600
+        cap_joint_eur: 1200
+        shared_equally_between_declarants_same_dwelling: true
+      income_limit:
+        individual: 30000
+        joint: 45000
+        measure: "base imponible general + del ahorro; art. 61.2.b dice 'salvo el mínimo personal y familiar' (individual) y art. 61.3 'menos el mínimo personal y familiar' (conjunta): redacción literal ambigua, ver note"
+      conditions:
+      - 'Vivienda habitual situada en un municipio rural; 20 % si es municipio rural de atención especial'
+      - 'Alguna de: 35 años o menos en el devengo; o miembro de una unidad familiar con hijos de hasta 16 años escolarizados en la escuela de la zona educativa (escolarización no exigible para hijos de hasta 3 años) (art. 61.2.a)'
+      - 'Tributación conjunta: máximo 1.200 euros y límite 45.000 si algún declarante cumple el art. 61.2.a (art. 61.3)'
+      - Solo puede aplicarse una vez y es incompatible con la deducción por alquiler del art. 612-3 del Código tributario (art. 61.4)
+      - 'Una misma vivienda: el importe se divide entre los declarantes con derecho (art. 61.5)'
+      - Identificar al arrendador con su NIF (art. 61.6)
+      article: art. 61 Ley 8/2025 de Cataluña (efectos 1-1-2026, DF 10ª)
+      source:
+        boe_id: BOE-A-2025-16833
+        article: art. 61 Ley 8/2025 (Estatuto de los municipios rurales)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-16833#a6-3
+        file: sources/boe/CT_BOE-A-2025-16833_Ley-8-2025-Cataluna-municipios-rurales-art61.txt
+        block: a6-3
+        version: '2026-01-01'
+        quote: "1. La persona contribuyente puede deducir el 15 %, hasta un máximo de 600 euros anuales, de los importes pagados en el período impositivo en concepto de alquiler de la vivienda habitual situada en un municipio rural. Este porcentaje es del 20 % si la vivienda habitual se encuentra en un municipio rural de atención especial."
+        quote_more:
+        - "a) Que tenga treinta y cinco años o menos en la fecha de devengo del impuesto, o bien que sea miembro de una unidad familiar con hijos de hasta dieciséis años escolarizados en la escuela de la zona educativa o en el centro adscrito a la escuela primaria de referencia. Este requisito de escolarización no es exigible en el caso de los hijos de hasta tres años."
+        - "b) Que la suma de su base imponible general y la del ahorro, salvo el mínimo personal y familiar, en la declaración del impuesto sobre la renta de las personas físicas, no sea superior a 30.000 euros anuales."
+        - "3. En el caso de tributación conjunta, si alguno de los declarantes se encuentra en alguna de las circunstancias establecidas por el apartado 2.a), el importe máximo de la deducción es de 1.200 euros, y el límite máximo de la suma de la base imponible general y del ahorro, menos el mínimo personal y familiar, de la unidad familiar es de 45.000 euros."
+        - "4. La deducción por alquiler de la vivienda habitual en un municipio rural solo puede aplicarse una vez, con independencia del hecho de que en un mismo sujeto pasivo puedan concurrir más de una de las circunstancias establecidas por el apartado 2.a), y es incompatible con la deducción por alquiler establecida por el artículo 612-3 del Código tributario de Cataluña."
+        - "5. Si, en relación con una misma vivienda, resulta que más de una persona contribuyente tiene derecho a la deducción, cada una de ellas puede aplicar en su declaración una deducción por el importe que se obtenga de dividir, entre el número de declarantes, el importe resultante de la aplicación del porcentaje de deducción o del límite máximo de deducción, que es de 1.200 euros."
+        - "6. Las personas contribuyentes deben identificar al arrendador de la vivienda haciendo constar su número de identificación fiscal en la declaración-liquidación correspondiente."
+    unit: list
+    source:
+      boe_id: BOE-A-2024-6951
+      article: 'Libro sexto, título I, capítulo II (arts. 612-1 a 612-15): deducciones de la cuota íntegra autonómica'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951#ci-2
+      file: sources/boe/CT_BOE-A-2024-6951_DL-1-2024-Codigo-tributario-libro6.txt
+      block: ci-2
+      version: '2024-03-15'
+      quote: Deducciones de la cuota íntegra autonómica
+    also_sources:
+    - boe_id: BOE-A-2025-16833
+      article: DF 10ª Ley 8/2025 (efectos IRPF desde el 1 de enero del año posterior a la aprobación = 1-1-2026)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2025-16833#df-10
+      file: sources/boe/CT_BOE-A-2025-16833_Ley-8-2025-Cataluna-municipios-rurales-art61.txt
+      block: df-10
+      version: '2025-08-20'
+      quote: "La presente ley entra en vigor a los veinte días de haber sido publicada en el «Diari Oficial de la Generalitat de Catalunya», salvo las medidas relativas al impuesto sobre la renta de las personas físicas establecidas por el capítulo I del título V, que surten efectos a partir del 1 de enero del año posterior a la aprobación de la presente ley."
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent-regions
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Round 2: new item art.61 Ley 8/2025 (15 %/20 %, 600; joint 1.200 and 45.000; 30.000 individual; incompatible with 612-3; DF 10 effects 1-1-2026) quotes verbatim, amounts equal fresh v2026-01-01. Open textual conflict: 61.2.b says \"salvo el mínimo personal y familiar\", 61.3, arts. 57/58/59/63/612-3 say \"menos\"; best reading \"menos\" (systematic), cannot be proven from the text."}
+    note: 'Cataluña (DL 1/2024 Libro sexto arts. 612-1..612-15) has no deduction for guardería/childcare, no stand-alone large-family or disability deduction (family/disability only as eligibility for the rent deduction 612-3) and none for autónomos/starting an activity. There are two rent deductions for the habitual home: art. 612-3 (general) and, from 1-1-2026, art. 61 Ley 8/2025 (municipios rurales; 15 %/20 % up to 600 EUR, age <= 35 or family with children; incompatible with 612-3, art. 61.4). Art. 61.2.b (individual) says base imponible general + ahorro "salvo el mínimo personal y familiar" while art. 61.3 (joint) says "menos": literal wording ambiguous, the engine should treat the limit as measured after deducting the mínimo personal y familiar like art. 612-3 (to be confirmed). Art. 612-9 (business angel, investors) and 612-10 (more than one payer) were not catalogued. Art. 612-15 (celiac) enters into force only if the Government has not approved the aid system by 31-12-2026 (Ley 11/2026 DF 8.2) and is out of scope.'
+    todo: None of the requested deductions childcare / large family / disability / autónomo exists as a separate Catalan deduction in the consolidated text at 2026-12-02; recheck when a 2027 medidas fiscales law is published.

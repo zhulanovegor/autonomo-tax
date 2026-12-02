@@ -1,0 +1,58 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-1-determinacion-rendimiento-neto/gastos-fiscalmente-deducibles/servicios-exteriores/arrendamientos-canones.html
+
+ a. Arrendamientos y cánones
+En general
+Se entienden incluidos en esta rúbrica los gastos originados en concepto de alquileres, cánones, asistencia técnica, etc., por la cesión al contribuyente de bienes o derechos que se hallen afectos a la actividad, cuando no se adquiera la titularidad de los mismos. 
+Por el concepto de “cánones” se incluirán las cantidades fijas o variables que se satisfacen por el derecho al uso o a la concesión de uso de las distintas manifestaciones de la propiedad industrial.
+Por el concepto de “arrendamiento”, las cantidades satisfechas por el alquiler o arrendamiento operativo o por cesión de bienes muebles e inmuebles para el uso o a disposición de la empresa.
+Especialidades
+Sin perjuicio de lo anterior han de tenerse en cuenta a efectos de determinar las cantidades deducibles por este concepto las especialidades que se comentan en los siguientes apartados.
+1. Contratos de arrendamiento financiero "leasing"
+Normativa: Art. 106 LIS 
+Se establece un régimen fiscal específico para los contratos de arrendamiento financiero en los que se den los siguientes requisitos:
+Que el arrendador sea una entidad de crédito o un establecimiento financiero de crédito. 
+Que tengan una duración mínima de 2 años cuando tengan por objeto bienes muebles y de 10 años cuando tengan por objeto bienes inmuebles o establecimientos industriales.
+No obstante, reglamentariamente, para evitar prácticas abusivas, se podrán establecer otros plazos mínimos de duración en función de las características de los distintos bienes que puedan constituir su objeto.
+Que las cuotas de arrendamiento financiero aparezcan expresadas en los respectivos contratos diferenciando la parte que corresponda a la recuperación del coste del bien por la entidad arrendadora, excluido el valor de la opción de compra y la carga financiera exigida por ella, todo ello sin perjuicio de la aplicación del gravamen indirecto que corresponda.
+Que el importe anual de la parte de las cuotas de arrendamiento financiero correspondiente a la recuperación del coste del bien debe permanecer igual o tener carácter creciente a lo largo del período contractual.
+Concepto de contratos de arrendamiento financiero: con efectos a partir del 28 de junio de 2014, la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito (BOE de 27 de junio) define en su disposición adicional tercera el concepto de operaciones de arrendamiento financiero como "aquellos contratos que tengan por objeto exclusivo la cesión del uso de bienes muebles o inmuebles, adquiridos para dicha finalidad según las especificaciones del futuro usuario, a cambio de una contraprestación consistente en el abono periódico de cuotas. Los bienes objeto de cesión habrán de quedar afectados por el usuario únicamente a sus explotaciones agrícolas, pesqueras, industriales, comerciales, artesanales, de servicios o profesionales. El contrato de arrendamiento financiero incluirá necesariamente una opción de compra, a su término, en favor del usuario".
+Cumplidos estos requisitos su régimen de deducibilidad fiscal es el siguiente:
+a. La totalidad de la parte de las cuotas correspondiente a la carga financiera satisfecha a la entidad arrendadora tiene la consideración de gasto fiscalmente deducible.
+b. La parte de las cuotas de arrendamiento financiero satisfechas a la entidad arrendadora que corresponda a la recuperación del coste del bien tiene la consideración de gasto deducible con las dos limitaciones siguientes:
+La cantidad deducible no podrá ser superior al resultado de aplicar al coste del bien el doble del coeficiente de amortización lineal máximo según las tablas de amortización oficialmente aprobadas. 
+En el caso de contribuyentes (empresarios o profesionales) que tengan la consideración fiscal de empresa de reducida dimensión, el coeficiente de amortización lineal según tablas se multiplicará por tres a estos efectos.
+La tabla de coeficientes de amortización aplicables en la modalidad normal del método de estimación directa se contiene en el artículo 12.1.a) LIS. En la modalidad simplificada del citado régimen, la tabla de amortización aplicable se contiene en la Orden de 27 de marzo de 1998 (BOE de 28 de marzo).
+Para el cálculo del citado límite se tendrá en cuenta el momento de la puesta en condiciones de funcionamiento del bien. Los excesos que, como consecuencia de esta limitación, no sean deducibles podrán deducirse en los períodos impositivos siguientes, con el mismo límite doble o triple del coeficiente de amortización anteriormente señalado.
+En el supuesto de que el objeto del contrato sea terrenos, solares y otros activos no amortizables, esta parte de la cuota no constituye gasto deducible. En caso de que tal condición concurra solo en una parte del bien objeto de la operación, podrá deducirse únicamente la proporción que corresponda a los elementos susceptibles de amortización, que deberá ser expresada diferenciadamente en el respectivo contrato.
+Atención: en el caso de que el contrato no reúna los requisitos previstos en el artículo 106 de la LIS, tendrá la consideración de gasto fiscalmente deducible la carga financiera satisfecha, así como un importe equivalente a las cuotas de amortización que, de acuerdo con los sistemas de amortización establecidos el artículo 12.1 de la LIS, corresponderían al bien objeto del contrato.
+Ejemplo: 
+Don S.T.V. ejerce la actividad de fabricación de calzado y determina el rendimiento neto de dicha actividad por el método de estimación directa, modalidad normal.
+El día 30 de junio de 2025 adquiere una furgoneta de reparto nueva en régimen de arrendamiento financiero ("leasing") con arreglo a las siguientes condiciones:
+Duración del contrato: 2 años.
+Cuotas anuales: 8.000 euros, de las que 600 euros representan la carga financiera y el resto corresponde a la recuperación del coste del bien.
+Opción de compra: 1.200 euros a la finalización del segundo año.
+Coste del elemento: 16.000 euros.
+Determinar las cantidades que don S.T.V. podrá deducir en el ejercicio las satisfechas por el contrato de arrendamiento financiero efectuado, sabiendo que el coeficiente de amortización lineal según tablas de la furgoneta es el 16 por 100, que la furgoneta fue puesta a disposición y entró en funcionamiento el día 1 de julio de 2025 y que la actividad económica de la que es titular tiene el ejercicio 2025 la consideración de empresa de reducida dimensión.
+Solución: 
+Al tener la actividad económica desarrollada la consideración fiscal de empresa de reducida dimensión en el ejercicio 2025, el titular podrá deducir de sus rendimientos íntegros los siguientes gastos fiscalmente deducibles:
+Carga financiera (600/12 meses) x 6 meses = 300
+Recuperación del coste del bien (cantidad satisfecha deducible) [(8.000 /12 meses) x 6 meses] - 300 = 3.700
+Total gastos deducibles (300 + 3.700) = 4.000
+Nota: la cantidad satisfecha correspondiente a la recuperación del coste del bien tiene en su totalidad la consideración de gasto deducible, al no superar los límites legalmente establecidos. La determinación de dicho límite se realiza de la siguiente forma:
+Coeficiente lineal máximo aplicable según tablas: 16%
+Coeficiente lineal máximo aplicable en 2025: (16 x 3) = 48%
+Importe máximo de amortización fiscal: (48% s/16.000) x 6/12 = 3.840
+2. Especialidades en el IRPF de las cesiones a la actividad económica de bienes y derechos pertenecientes de forma privativa a miembros de la unidad familiar
+Normativa: Art. 30.2.3ª Ley IRPF 
+Cuando el cónyuge o los hijos menores del contribuyente que convivan con él, realicen cesiones de bienes o derechos que sirvan al objeto de la actividad económica de que se trate, el titular de dicha actividad podrá deducir, para la determinación de los rendimientos de la misma, la contraprestación estipulada por dicha cesión, siempre que no exceda del valor de mercado y, a falta de aquella, podrá deducirse este último.
+Correlativamente, la contraprestación estipulada, o el valor de mercado, se considerarán rendimiento del capital del cónyuge o los hijos menores a todos los efectos tributarios.
+Importante: a diferencia de lo anterior, la utilización de elementos patrimoniales comunes a ambos cónyuges por parte del cónyuge que desarrolle una actividad económica no tiene la consideración fiscal de cesión ni genera retribución alguna entre ellos. Por tanto, aunque se hubiera estipulado contraprestación, esta no será deducible.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

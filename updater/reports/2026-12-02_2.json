@@ -1,0 +1,154 @@
+{
+  "generated": "2026-12-02",
+  "since": "2026-11-25",
+  "until": "2026-12-02",
+  "exit_code": 0,
+  "amendments": [],
+  "norm_updates": [],
+  "journal_hits": [],
+  "rdl_events": [],
+  "rdl_status": [
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-11-17",
+      "id": "BOE-A-2026-20823",
+      "key": "29/2026",
+      "norms": [
+        "LIRPF",
+        "RIRPF",
+        "LIVA"
+      ],
+      "promulgacion": "2026-10-06",
+      "publicacion": "2026-10-07",
+      "resolution_id": "BOE-A-2026-23755",
+      "resolved_on": "2026-11-13",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20823"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-01",
+      "id": "BOE-A-2026-21872",
+      "key": "31/2026",
+      "norms": [
+        "LGSS"
+      ],
+      "promulgacion": "2026-10-20",
+      "publicacion": "2026-10-21",
+      "resolution_id": "BOE-A-2026-24292",
+      "resolved_on": "2026-11-20",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21872"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-22",
+      "id": "BOE-A-2026-23602",
+      "key": "33/2026",
+      "norms": [
+        "LIRPF"
+      ],
+      "promulgacion": "2026-11-10",
+      "publicacion": "2026-11-11",
+      "resolution_id": "BOE-A-2026-24294",
+      "resolved_on": "2026-11-20",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23602"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-22",
+      "id": "BOE-A-2026-23604",
+      "key": "35/2026",
+      "norms": [
+        "LGSS"
+      ],
+      "promulgacion": "2026-11-10",
+      "publicacion": "2026-11-11",
+      "resolution_id": "BOE-A-2026-24296",
+      "resolved_on": "2026-11-20",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23604"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-29",
+      "id": "BOE-A-2026-24120",
+      "key": "38/2026",
+      "norms": [
+        "LIRPF",
+        "RIRPF"
+      ],
+      "promulgacion": "2026-11-17",
+      "publicacion": "2026-11-18",
+      "resolution_id": "BOE-A-2026-25021",
+      "resolved_on": "2026-11-28",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2027-01-01",
+      "id": "BOE-A-2026-24438",
+      "key": "41/2026",
+      "norms": [
+        "LGT"
+      ],
+      "promulgacion": "2026-11-20",
+      "publicacion": "2026-11-21",
+      "resolution_id": "BOE-A-2026-25024",
+      "resolved_on": "2026-11-28",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2027-01-05",
+      "id": "BOE-A-2026-24700",
+      "key": "42/2026",
+      "norms": [
+        "LGSS"
+      ],
+      "promulgacion": "2026-11-24",
+      "publicacion": "2026-11-25",
+      "resolution_id": null,
+      "resolved_on": null,
+      "status": "pending",
+      "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2027-01-05",
+      "id": "BOE-A-2026-24701",
+      "key": "43/2026",
+      "norms": [
+        "LIRPF",
+        "RIRPF",
+        "LIVA",
+        "RIVA",
+        "LGT"
+      ],
+      "promulgacion": "2026-11-24",
+      "publicacion": "2026-11-25",
+      "resolution_id": null,
+      "resolved_on": null,
+      "status": "pending",
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+    }
+  ],
+  "review_params": [],
+  "dgt_new": [],
+  "errors": [],
+  "days_scanned": [
+    "2026-12-02"
+  ],
+  "days_no_boe": []
+}

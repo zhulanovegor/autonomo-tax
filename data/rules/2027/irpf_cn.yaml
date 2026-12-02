@@ -1,0 +1,359 @@
+# Generated 2026-12-02 by regional-rules-agent from the saved snapshots in sources/boe/ (CN_*.txt).
+# Every quote must be an exact substring of source.file (whitespace-normalised) in the version in force at 31 Dec of the year (see data/rules/README.md).
+# Region: Canarias (cn). Profile: autónomo, EDS. Contract: docs/CONTRACT.md section 8.
+year: 2027
+area: irpf_cn
+params:
+  irpf.cn.general_scale:
+    value:
+    - up_to: 13748
+      rate: 0.09
+    - up_to: 19422
+      rate: 0.115
+    - up_to: 35924
+      rate: 0.14
+    - up_to: 57566
+      rate: 0.185
+    - up_to: 93268
+      rate: 0.235
+    - up_to: 123745
+      rate: 0.25
+    - up_to: null
+      rate: 0.26
+    unit: brackets
+    source:
+      boe_id: BOC-j-2009-90008
+      article: art. 18 bis TR Canarias (escala autonómica; redacción DF 11.17 Ley 9/2025, efectos 1-1-2025)
+      url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a18bis
+      file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+      block: a18bis
+      version: '2026-01-01'
+      quote: |-
+        1 | 0 | 0 | 13.748,00 | 9,00
+        2 | 13.748,00 | 1.237,32 | 5.674,00 | 11,50
+        3 | 19.422,00 | 1.889,83 | 16.502,00 | 14,00
+        4 | 35.924,00 | 4.200,11 | 21.642,00 | 18,50
+        5 | 57.566,00 | 8.203,88 | 35.702,00 | 23,50
+        6 | 93.268,00 | 16.593,85 | 30.477,00 | 25,00
+        7 | 123.745,00 | 24.213,1 | en adelante | 26,00
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Same as 2026; no later version through 2027"}
+    note: 'Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cn.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "LIRPF art.76 v2024-12-22 fresh (BOE API); cuotas 0/570/5.190/22.440/35.940 recomputed exact; bounds/rates match; same text in force 2025-2027"}
+    note: 'Escala autonómica del ahorro fijada por ley estatal (art. 76 LIRPF), igual para todas las CCAA de régimen común: la CA no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cn.min_taxpayer:
+    value:
+      base: 5606
+      over_65: 1162
+      over_75: 1414
+    unit: EUR/year
+    source:
+      boe_id: BOC-j-2009-90008
+      article: art. 18 quater.Uno TR Canarias
+      url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a1-11
+      file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+      block: a1-11
+      version: '2025-01-01'
+      quote: a) El mínimo del contribuyente será, con carácter general, de 5.606 euros anuales. b) Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.162 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.414 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.18 quater.Uno fresh (only version 2025-01-01; Ley 5/2024 DF 10.24, effects 1-1-2024): 5.606; +1.162; +1.414 match; Ley 9/2025 does not touch it"}
+    note: 'Mínimos propios de Canarias (art. 18 quater, añadido por Ley 5/2024 con efectos desde 1-1-2024; superan en un 1,01 % los estatales). over_75 es el importe ADICIONAL sobre over_65. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cn.min_descendants:
+    value:
+      first: 2424
+      second: 2727
+      third: 4040
+      fourth_plus: 4545
+      under_3_extra: 2828
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOC-j-2009-90008
+      article: art. 18 quater.Dos TR Canarias
+      url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a1-11
+      file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+      block: a1-11
+      version: '2025-01-01'
+      quote: a) 2.424 euros anuales por el primer descendiente que genere derecho a la aplicación del mínimo por descendientes. b) 2.727 euros anuales por el segundo. c) 4.040 euros anuales por el tercero. d) 4.545 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - Cuando el descendiente sea menor de 3 años, la cuantía que corresponda al mínimo por descendientes, de las indicadas en este artículo, se aumentará en 2.828 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.18 quater.Dos fresh: 2.424/2.727/4.040/4.545; <3 +2.828 match"}
+    note: 'Mínimos propios de Canarias (art. 18 quater). Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cn.min_ascendants:
+    value:
+      over_65: 1162
+      over_75: 1414
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOC-j-2009-90008
+      article: art. 18 quater.Tres TR Canarias
+      url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a1-11
+      file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+      block: a1-11
+      version: '2025-01-01'
+      quote: a) 1.162 euros anuales por cada ascendiente que genere derecho a la aplicación del mínimo por ascendientes.
+      quote_more:
+      - b) Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere la letra anterior se aumentará en 1.414 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.18 quater.Tres fresh: 1.162; >75 +1.414 match"}
+    note: 'Mínimos propios de Canarias (art. 18 quater). over_75 es el importe ADICIONAL. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cn.min_disability:
+    value:
+      d33: 3030
+      d65: 9090
+      assistance: 3030
+    unit: EUR/year
+    source:
+      boe_id: BOC-j-2009-90008
+      article: art. 18 quater.Cuatro TR Canarias
+      url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a1-11
+      file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+      block: a1-11
+      version: '2025-01-01'
+      quote: a) El mínimo por discapacidad del contribuyente será de 3.030 euros anuales cuando sea una persona que acredite un grado de discapacidad igual o superior al 33 % y 9.090 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 %.
+      quote_more:
+      - b) Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.030 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 %.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.18 quater.Cuatro fresh: 3.030/9.090; asistencia 3.030 match"}
+    note: 'Mínimos propios de Canarias (art. 18 quater). Mismos importes por ascendiente/descendiente con discapacidad (letra c). Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cn.deductions:
+    value:
+    - id: cn_ded_alquiler_vivienda_habitual
+      name: Alquiler de la vivienda habitual
+      amount_or_pct:
+        pct: 0.24
+        cap: 740
+        cap_under_40_or_over_75: 760
+      limit:
+        cap_eur: 740
+        cap_if_age_under_40_or_over_75: 760
+      income_limit:
+        individual: 46455
+        joint_increase: 15315
+        measure: rentas obtenidas en el periodo impositivo
+      conditions:
+      - alquiler pagado > 10 % de las rentas (netas de subvenciones)
+      - 'vivienda habitual: residencia > 1 año'
+      - consignar NIF del arrendador, referencia catastral y canon anual
+      article: art. 15 TR Canarias
+      source:
+        boe_id: BOC-j-2009-90008
+        article: art. 15.1 TR Canarias
+        url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a15
+        file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+        block: a15
+        version: '2026-01-01'
+        quote: 1. Los contribuyentes podrán deducirse el 24% de las cantidades satisfechas en el periodo impositivo, con un máximo de 740 euros anuales, por el alquiler de su vivienda habitual
+        quote_more:
+        - a) Que no hayan obtenido rentas superiores a 46.455 euros en el periodo impositivo.
+        - Este importe se incrementará en 15.315 euros en el supuesto de opción por la tributación conjunta.
+        - El importe de la deducción prevista tendrá un máximo de 760 euros anuales si el contribuyente tiene una edad inferior a 40 años o una edad igual o superior a 75 años y cumple los anteriores requisitos.
+    - id: cn_ded_nacimiento_adopcion
+      name: Nacimiento o adopción de hijos
+      amount_or_pct:
+        per_child:
+          first_or_second: 265
+          third: 530
+          fourth: 796
+          fifth_plus: 928
+        disability_65_extra:
+          first_or_second: 600
+          third_plus: 1100
+      limit: null
+      income_limit:
+        individual: 46455
+        joint_total: 61770
+        measure: rentas del periodo impositivo
+      conditions:
+      - hijo nacido o adoptado en el periodo que conviva con el contribuyente
+      - extra por discapacidad >= 65 % si convive desde el nacimiento/adopción
+      - prorrata 50/50 en declaración individual de ambos progenitores
+      article: art. 10 TR Canarias
+      source:
+        boe_id: BOC-j-2009-90008
+        article: art. 10.1.a) TR Canarias
+        url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a10
+        file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+        block: a10
+        version: '2026-01-01'
+        quote: 'a) Por cada hijo nacido o adoptado en el periodo impositivo que conviva con el contribuyente: – 265 euros, cuando se trate del primer o segundo hijo. – 530 euros, cuando se trate del tercero. – 796 euros, cuando se trate del cuarto. – 928 euros, cuando se trate del quinto o sucesivos.'
+        quote_more:
+        - – 600 euros, cuando se trate del primer o segundo hijo que padezca dicha discapacidad. – 1.100 euros, cuando se trate del tercer o posterior hijo que padezca dicha discapacidad,
+        - 2. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en que se origina el derecho a la deducción por importe superior a 46.455 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 61.770 euros.
+    - id: cn_ded_guarderia
+      name: Gastos de custodia en guarderías (hijos < 3 años)
+      amount_or_pct:
+        pct: 0.18
+        cap_per_child: 530
+      limit:
+        cap_eur_per_child: 530
+        prorated_by_months_in_year_child_turns_3: true
+      income_limit:
+        individual: 46455
+        joint_total: 61770
+        measure: rentas del periodo impositivo
+      conditions:
+      - guardería autorizada; factura con NIF de la guardería
+      - descendientes menores de 3 años (o tutela/acogimiento no remunerado)
+      article: art. 12 TR Canarias
+      source:
+        boe_id: BOC-j-2009-90008
+        article: art. 12.1 TR Canarias
+        url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a12
+        file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+        block: a12
+        version: '2026-01-01'
+        quote: 1. Por los descendientes menores de 3 años, los progenitores o tutores con quienes convivan podrán deducirse el 18% de las cantidades satisfechas en el periodo impositivo por los gastos de custodia en guarderías autorizadas para su apertura y funcionamiento, con un máximo de 530 euros anuales por cada descendiente.
+        quote_more:
+        - 2. Son requisitos, para poder practicar esta deducción, que los contribuyentes no hayan obtenido rentas por importe superior a 46.455 euros en el periodo impositivo. En el supuesto de tributación conjunta, este requisito se entenderá cumplido si la renta de la unidad familiar no excede de 61.770 euros.
+    - id: cn_ded_familia_numerosa
+      name: Familia numerosa
+      amount_or_pct:
+        general: 597
+        special: 796
+        general_with_disability_65: 1326
+        special_with_disability_65: 1459
+      limit: null
+      income_limit: null
+      conditions:
+      - título de familia numerosa a fecha de devengo
+      - la practica el contribuyente con quien conviven; prorrata si conviven con más de uno
+      - compatible con la deducción por nacimiento o adopción
+      article: art. 13 TR Canarias
+      source:
+        boe_id: BOC-j-2009-90008
+        article: art. 13.1 TR Canarias
+        url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a13
+        file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+        block: a13
+        version: '2026-01-01'
+        quote: – 597 euros, cuando se trate de familia numerosa de categoría general. – 796 euros, cuando se trate de familia numerosa de categoría especial.
+        quote_more:
+        - Cuando alguno de los cónyuges o descendientes a quienes sea de aplicación el mínimo personal y familiar del impuesto tenga un grado de minusvalía física, psíquica o sensorial igual o superior al 65%, la deducción anterior será de 1.326 y 1.459 euros, respectivamente.
+    - id: cn_ded_discapacidad_contribuyente
+      name: Contribuyentes con discapacidad (>= 33 %) y mayores de 65 años
+      amount_or_pct:
+        disability_33: 400
+        over_65: 160
+      limit: null
+      income_limit:
+        individual: 46455
+        joint_total: 61770
+        measure: rentas del periodo impositivo
+      conditions:
+      - compatibles entre sí
+      - por cada contribuyente
+      article: art. 11 TR Canarias
+      source:
+        boe_id: BOC-j-2009-90008
+        article: art. 11.1 TR Canarias
+        url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a11
+        file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+        block: a11
+        version: '2026-01-01'
+        quote: a) 400 euros por cada contribuyente con discapacidad igual o superior al 33%. b) 160 euros por cada contribuyente mayor de 65 años.
+        quote_more:
+        - 2. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en el que se origina el derecho a la deducción por importe superior a 46.455 euros; y, en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 61.770 euros.
+    - id: cn_ded_traslado_residencia_actividad
+      name: Traslado de residencia a otra isla para realizar una actividad laboral por cuenta ajena o una actividad económica (autónomos incluidos)
+      amount_or_pct:
+        per_year_two_years: 300
+      limit:
+        two_periods: true
+        cap: parte autonómica de la cuota íntegra de rendimientos del trabajo y de actividades económicas
+      income_limit:
+        individual: 46455
+        joint_total: 61770
+        measure: rentas del periodo impositivo
+      conditions:
+      - permanecer en la isla de destino el año del traslado y los tres siguientes
+      - se aplica el año del cambio de residencia y el siguiente
+      - 'tributación conjunta: 300 euros por cada contribuyente que traslade'
+      article: art. 8 TR Canarias
+      source:
+        boe_id: BOC-j-2009-90008
+        article: art. 8.1 TR Canarias
+        url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a8
+        file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+        block: a8
+        version: '2026-01-01'
+        quote: 1. Los contribuyentes que trasladen su residencia habitual desde la isla en la que esta figurare a cualquiera de las demás islas del archipiélago
+        quote_more:
+        - para realizar una actividad laboral por cuenta ajena o una actividad económica, siempre que permanezcan en la isla de destino durante el año en el que se produzca el traslado y los tres siguientes
+        - podrán practicar una deducción de 300 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia y en el siguiente
+        - 4. Solo tendrán derecho a la aplicación de esta deducción los contribuyentes que no hayan obtenido rentas en el periodo impositivo en el que se origina el derecho a la deducción por importe superior a 46.455 euros; y en el supuesto de tributación conjunta, cuando la unidad familiar no haya obtenido rentas por importe superior a 61.770 euros.
+    unit: list
+    source:
+      boe_id: BOC-j-2009-90008
+      article: art. 8-15 TR Canarias (deducciones)
+      url: https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008#a15
+      file: sources/boe/CN_BOC-j-2009-90008_DLeg-1-2009-Canarias-tributos-cedidos.txt
+      block: a15
+      version: '2026-01-01'
+      quote: Artículo 15. Deducción por alquiler de vivienda habitual.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Same as 2026"}
+    note: 'Deducciones autonómicas de Canarias (TR DL 1/2009, arts. 8-15): solo las relevantes (alquiler, nacimiento/adopción, guardería, familia numerosa, discapacidad, traslado de residencia por actividad). Límite general (art. 18): la suma no puede superar la cuota íntegra autonómica. No hay deducción específica de autónomos/inicio de actividad (art. 9: inversión en acciones de nuevas entidades, no catalogada). El impuesto indirecto de Canarias es el IGIC (Modelo 420), no el IVA: no se modela aquí.  Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+    todo: Otras deducciones (obras de rehabilitación, desempleados, enfermedad, acogimiento, monoparentales, donaciones) no catalogadas.

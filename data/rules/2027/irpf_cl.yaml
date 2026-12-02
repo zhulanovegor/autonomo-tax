@@ -1,0 +1,360 @@
+# Generated 2026-12-02 by regional-rules-agent from the saved snapshots in sources/boe/ (CL_*.txt).
+# Every quote must be an exact substring of source.file (whitespace-normalised) in the version in force at 31 Dec of the year (see data/rules/README.md).
+# Region: Castilla y León (cl). Profile: autónomo, EDS. Contract: docs/CONTRACT.md section 8.
+year: 2027
+area: irpf_cl
+params:
+  irpf.cl.general_scale:
+    value:
+    - up_to: 12450
+      rate: 0.09
+    - up_to: 20200
+      rate: 0.12
+    - up_to: 35200
+      rate: 0.14
+    - up_to: 53407.2
+      rate: 0.185
+    - up_to: null
+      rate: 0.215
+    unit: brackets
+    source:
+      boe_id: BOCL-h-2013-90254
+      article: art. 1 TR Castilla y León (escala autonómica; redacción art. 1.1 Ley 2/2022, efectos 1-1-2022)
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a1
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a1
+      version: '2022-12-13'
+      quote: |-
+        0,00 | 0,00 | 12.450,00 | 9,0
+        12.450,00 | 1.120,5 | 7.750,00 | 12,0
+        20.200,00 | 2.050,5 | 15.000,00 | 14,0
+        35.200,00 | 4.150,5 | 18.207,20 | 18,5
+        53.407,20 | 7.518,83 | En adelante | 21,5»
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.1 TR CyL v2022-12-13 fresh (last); cuotas 1.120,5/2.050,5/4.150,5/7.518,83 recomputed exact; bounds/rates match"}
+    note: 'Escala vigente sin cambios desde el ejercicio 2022 (Ley 2/2022). Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cl.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "LIRPF art.76 v2024-12-22 fresh (BOE API); cuotas 0/570/5.190/22.440/35.940 recomputed exact; bounds/rates match; same text in force 2025-2027"}
+    note: 'Escala autonómica del ahorro fijada por ley estatal (art. 76 LIRPF), igual para todas las CCAA de régimen común: la CA no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cl.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOCL-h-2013-90254
+      article: art. 1 bis.1 TR Castilla y León
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a1bis
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a1bis
+      version: '2015-01-01'
+      quote: a) El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales. b) Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.1 bis.1 fresh (v2015-01-01, own amounts equal to state): 5.550/1.150/1.400 match"}
+    note: 'Importes propios fijados en el art. 1 bis (añadido por Ley 10/2014), iguales a los estatales. over_75 es el importe ADICIONAL sobre over_65. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cl.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOCL-h-2013-90254
+      article: art. 1 bis.2 TR Castilla y León
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a1bis
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a1bis
+      version: '2015-01-01'
+      quote: – 2.400 euros anuales por el primer descendiente. – 2.700 euros anuales por el segundo. – 4.000 euros anuales por el tercero. – 4.500 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - b) En el supuesto contemplado en el apartado 2 del artículo 58 de la Ley 35/2006, de 28 de noviembre, el mínimo a que se refiere el apartado a) anterior se aumentará en 2.800 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.1 bis.2 fresh: 2.400/2.700/4.000/4.500; <3 +2.800 match"}
+    note: 'Importes propios (art. 1 bis), iguales a los estatales. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cl.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOCL-h-2013-90254
+      article: art. 1 bis.3 TR Castilla y León
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a1bis
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a1bis
+      version: '2015-01-01'
+      quote: a) En el supuesto previsto en el apartado 1 del artículo 59 de la Ley 35/2006, de 28 de noviembre, 1.150 euros anuales.
+      quote_more:
+      - b) En el supuesto previsto en el apartado 2 del artículo 59 de la Ley 35/2006, de 28 de noviembre, el mínimo a que se refiere el apartado a) anterior se aumentará en 1.400 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.1 bis.3 fresh: 1.150; >75 +1.400 match"}
+    note: 'Importes propios (art. 1 bis), iguales a los estatales. over_75 es el importe ADICIONAL. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cl.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    unit: EUR/year
+    source:
+      boe_id: BOCL-h-2013-90254
+      article: art. 1 bis.4 TR Castilla y León
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a1bis
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a1bis
+      version: '2015-01-01'
+      quote: – 3.000 euros anuales cuando el contribuyente sea una persona con discapacidad. – 9.000 euros anuales cuando el contribuyente sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - – En el supuesto previsto en el párrafo segundo del apartado 1 del artículo 60 de la Ley 35/2006, de 28 de noviembre, los mínimos regulados en este apartado se aumentarán en 3.000 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Art.1 bis.4 fresh: 3.000/9.000; +3.000 match"}
+    note: 'Importes propios (art. 1 bis), iguales a los estatales. Mismos importes por ascendiente/descendiente con discapacidad (art. 1 bis.4.b). Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+  irpf.cl.deductions:
+    value:
+    - id: cl_ded_alquiler_jovenes
+      name: Arrendamiento de vivienda habitual por jóvenes (< 36 años)
+      amount_or_pct:
+        pct: 0.2
+        cap: 459
+        rural:
+          pct: 0.25
+          cap: 612
+      limit:
+        cap_eur: 459
+        cap_rural_eur: 612
+        reduced_by_public_housing_aid: true
+      income_limit:
+        individual: 18900
+        joint: 31500
+        measure: base imponible total (general + ahorro) menos mínimo personal y familiar; art. 10.1
+      conditions:
+      - contribuyente menor de 36 años
+      - vivienda habitual en Castilla y León
+      - 'rural: municipio o entidad local menor <= 10.000 habitantes (<= 3.000 si dista < 30 km de la capital de provincia)'
+      - límite de renta del art. 10.1 aplica (no excluida)
+      article: art. 7.4 y 7.5 TR Castilla y León
+      source:
+        boe_id: BOCL-h-2013-90254
+        article: art. 7.4 y 7.5 TR Castilla y León
+        url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a7
+        file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+        block: a7
+        version: '2024-05-15'
+        quote: Los contribuyentes menores de 36 años que durante el período impositivo satisfagan cantidades en concepto de alquiler de su vivienda habitual situada en Castilla y León podrán deducirse el 20 % de las cantidades satisfechas con un límite de 459 euros, con carácter general.
+        quote_more:
+        - El porcentaje establecido en el apartado anterior será el 25 % con un límite de 612 euros cuando la vivienda habitual se encuentre situada en un municipio o en una entidad local menor de la Comunidad de Castilla y León que no exceda de 10.000 habitantes, con carácter general, o de 3.000 habitantes, si dista menos de 30 kilómetros de la capital de la provincia.
+    - id: cl_ded_nacimiento_adopcion
+      name: Nacimiento o adopción
+      amount_or_pct:
+        general:
+          first: 1010
+          second: 1475
+          third_plus: 2351
+        rural_5000:
+          first: 1420
+          second: 2070
+          third_plus: 3300
+        disability_33_multiplier: 2
+        multiple_births:
+          two: 0.5
+          three_or_more: 1.0
+          extra_two_years: 901
+        adoption_costs:
+          general: 784
+          international: 3625
+      limit: null
+      income_limit:
+        note: 'art. 10.1 excluye de la limitación de renta los artículos 3 y 4: sin límite de renta'
+      conditions:
+      - hijo nacido o adoptado en el periodo que genere derecho al mínimo por descendiente
+      - 'rural: residentes en municipios/entidades locales menores <= 5.000 habitantes'
+      - importes duplicados si el hijo tiene discapacidad >= 33 %
+      - compatibles entre sí; incompatibles con ayudas de la Junta de análoga naturaleza (art. 10.3.c)
+      article: art. 4 TR Castilla y León
+      source:
+        boe_id: BOCL-h-2013-90254
+        article: art. 4.1 y 4.2 TR Castilla y León
+        url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a4
+        file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+        block: a4
+        version: '2024-05-15'
+        quote: – 1.010 euros si se trata del primer hijo. – 1.475 euros si se trata del segundo hijo. – 2.351 euros si se trata del tercer hijo o sucesivos.
+        quote_more:
+        - – 1.420 euros si se trata del primer hijo. – 2.070 euros si se trata del segundo hijo. – 3.300 euros si se trata del tercer hijo o sucesivos.
+        - Las cantidades que resulten de los apartados anteriores se duplicarán en caso de que el nacido o adoptado tenga reconocido un grado de discapacidad igual o superior al 33 %.
+        - a) Un 50% de la cantidad que corresponda por aplicación de alguno de los apartados anteriores, si los partos o adopciones son de dos hijos. b) Un 100% de la cantidad que corresponda por aplicación de alguno de los apartados anteriores, si los partos o adopciones son de tres o más hijos. c) 901 euros durante los dos años siguientes al nacimiento o adopción.
+        - a) 784 euros con carácter general. b) La deducción de la letra anterior será de 3.625 euros en el supuesto de adopción internacional
+    - id: cl_ded_cuidado_hijos_menores_guarderia
+      name: Cuidado de hijos menores de 4 años (guardería / empleada de hogar), progenitores que trabajan por cuenta propia o ajena
+      amount_or_pct:
+        option_a_empleada_hogar:
+          pct: 0.3
+          cap: 322
+        option_b_guarderia:
+          pct: 1.0
+          cap: 1320
+        cuotas_ss_empleada_hogar:
+          pct: 0.15
+          cap: 300
+      limit:
+        cap_guarderia_eur: 1320
+        minus_state_maternity_increase: true
+        cannot_exceed_actual_expense: true
+      income_limit:
+        individual: 18900
+        joint: 31500
+        measure: base imponible total (general + ahorro) menos mínimo personal y familiar; art. 10.1
+      conditions:
+      - hijos con derecho al mínimo por descendiente y menores de 4 años a fecha de devengo
+      - progenitores que realicen una actividad por cuenta propia o ajena, dados de alta en la Seguridad Social o Mutualidad (autónomos incluidos)
+      - 'guardería: centro de Castilla y León inscrito en el registro de centros para la conciliación'
+      - meses completos
+      article: art. 5 TR Castilla y León
+      source:
+        boe_id: BOCL-h-2013-90254
+        article: art. 5.1 TR Castilla y León
+        url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a5
+        file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+        block: a5
+        version: '2021-02-26'
+        quote: '1. Los contribuyentes que por motivos de trabajo, por cuenta propia o ajena, tengan que dejar a sus hijos menores al cuidado de una persona empleada de hogar o en guarderías o centros escolares, podrán optar por deducirse una de las siguientes cantidades: a) El 30 por 100 de las cantidades satisfechas en el período impositivo a la persona empleada del hogar, con el límite máximo de 322 euros.'
+        quote_more:
+        - b) El 100 por 100 de los gastos satisfechos de preinscripción y de matrícula, así como los gastos de asistencia en horario general y ampliado y los gastos de alimentación, siempre que se hayan producido por meses completos,
+        - escuelas infantiles, centros y guarderías infantiles de la Comunidad de Castilla y León, inscritas en el registro de centros para la conciliación de la vida familiar y laboral, con el límite máximo de 1.320 euros.
+        - b) Que los progenitores que tienen derecho a la aplicación del mínimo por descendiente respecto a los hijos que cumplen los requisitos de la letra a) realicen una actividad por cuenta propia o ajena, por la cual estén dados de alta en el régimen correspondiente de la Seguridad Social o Mutualidad.
+        - podrán deducirse el 15 por 100 de las cantidades que hayan satisfecho en el período impositivo por las cuotas a la Seguridad Social de un trabajador incluido en el Sistema Especial de Empleados de Hogar del Régimen General de la Seguridad Social, con el límite máximo de 300 euros.
+    - id: cl_ded_familia_numerosa
+      name: Familia numerosa
+      amount_or_pct:
+        general: 600
+        four_descendants: 1500
+        five_descendants: 2500
+        extra_from_sixth_descendant: 1000
+        disability_65_extra: 600
+      limit: null
+      income_limit:
+        note: 'art. 10.1 excluye el artículo 3 de la limitación de renta: sin límite de renta'
+      conditions:
+      - miembros de familia numerosa que conviven con los restantes miembros
+      - la deducción 4 y 5 descendientes se refiere a descendientes que den derecho al mínimo por descendiente
+      - prorrata entre contribuyentes con derecho (art. 10.3.a)
+      article: art. 3 TR Castilla y León
+      source:
+        boe_id: BOCL-h-2013-90254
+        article: art. 3.1 TR Castilla y León
+        url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a3
+        file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+        block: a3
+        version: '2023-03-07'
+        quote: a) Con carácter general, 600 euros. b) En el caso de que se trate de una familia numerosa con cuatro descendientes que den derecho a la aplicación del mínimo por descendiente, la deducción por familia numerosa será de 1.500 euros.
+        quote_more:
+        - c) En el caso de que se trate de una familia numerosa con cinco descendientes que den derecho a la aplicación del mínimo por descendiente, la deducción por familia numerosa será de 2.500 euros.
+        - d) La deducción del apartado anterior se incrementará en 1.000 euros adicionales a partir del sexto y sucesivos descendientes que den derecho a la aplicación del mínimo por descendiente.
+        - 2. Cuando alguno de los cónyuges o descendientes a los que sea de aplicación el mínimo por descendiente tenga un grado de discapacidad igual o superior al 65 %, las deducciones previstas en las letras a), b) y c) del apartado anterior se incrementarán en 600 euros.
+    - id: cl_ded_discapacidad
+      name: Contribuyentes con discapacidad
+      amount_or_pct:
+        under_65_with_disability_65_or_over_65_with_33: 300
+        over_65_with_disability_65: 656
+      limit: null
+      income_limit:
+        individual: 18900
+        joint: 31500
+        measure: base imponible total (general + ahorro) menos mínimo personal y familiar; art. 10.1
+      conditions:
+      - no usuarios de residencias públicas o concertadas de la Comunidad
+      - '300 euros: < 65 años con discapacidad >= 65 %, o >= 65 años con discapacidad >= 33 %'
+      - '656 euros: >= 65 años con discapacidad >= 65 %'
+      article: art. 6 TR Castilla y León
+      source:
+        boe_id: BOCL-h-2013-90254
+        article: art. 6 TR Castilla y León
+        url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a6
+        file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+        block: a6
+        version: '2013-09-19'
+        quote: a) 300 euros, si tienen menos de 65 años de edad y su grado de discapacidad es igual o superior al 65 % o, si tienen una edad igual o superior a 65 años, su grado de discapacidad es igual o superior al 33 %. b) La deducción de la letra anterior será de 656 euros cuando, si tienen una edad igual o superior a 65 años, su grado de discapacidad es igual o superior al 65 %.
+    unit: list
+    source:
+      boe_id: BOCL-h-2013-90254
+      article: arts. 3-7 y 10 TR Castilla y León (deducciones)
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a3
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a3
+      version: '2023-03-07'
+      quote: Artículo 3. Deducciones por familia numerosa.
+    also_sources:
+    - boe_id: BOCL-h-2013-90254
+      article: art. 10.1 TR Castilla y León (límite de renta)
+      url: https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254#a10
+      file: sources/boe/CL_BOCL-h-2013-90254_DLeg-1-2013-CyL-tributos-propios-y-cedidos.txt
+      block: a10
+      version: '2024-05-15'
+      quote: 1. Las deducciones reguladas en este capítulo, salvo las previstas en los artículos 3, 4, artículo 7 (apartado 2 y 3), artículo 8 y artículo 9 [letras f) y g)], no serán de aplicación a los contribuyentes cuya base imponible total, menos el mínimo personal y familiar, supere la cuantía de 18.900 euros en tributación individual o 31.500 euros en el caso de tributación conjunta.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "Items art.3,4,5,6,7.4-7.5 compared with fresh v2023-03-07/2024-05-15/2021-02-26/2013-09-19; amounts, rural variants and income limits 18.900/31.500 (art.10.1; arts.3,4 excluded) match; Ley 4/2024 only changed art.4.2 (5.000 hab.) already reflected"}
+    note: 'Deducciones autonómicas de Castilla y León (TR DLeg 1/2013, arts. 3-7, 10): solo las relevantes. Límite de renta común (art. 10.1): no aplica a arts. 3 y 4; para el resto base imponible total menos mínimo personal y familiar <= 18.900 EUR individual / 31.500 EUR conjunta. CyL no tiene deducción específica para autónomos como tales: el art. 5 (cuidado de hijos) incluye expresamente a quien trabaja por cuenta propia; el art. 8 (fomento del emprendimiento: 20 % hasta 10.000 EUR) es una deducción de inversión en acciones/participaciones de sociedades y no se cataloga. Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
+    todo: Otras deducciones (vivienda rural, rehabilitación, donaciones, movilidad sostenible, patrimonio cultural, emprendimiento) no catalogadas.

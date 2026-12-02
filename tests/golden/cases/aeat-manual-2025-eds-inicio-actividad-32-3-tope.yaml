@@ -1,0 +1,15 @@
+id: aeat-manual-2025-eds-inicio-actividad-32-3-tope
+source: {doc: "Manual práctico Renta 2025 — EDS, Reducción por inicio de actividad (art. 32.3 LIRPF)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-3-determinacion-rendimiento-neto-total/reduccion-rendimiento-neto-inicio-actividad-economica.html", locator: "Límite máximo de la reducción"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "state_only"
+  start_reduction: true
+  rendimiento_neto_reducido_previo_gt: 100000
+  sugerido_para_test: 120000
+expected:
+  reduccion_32_3: 20000
+tolerance: 1.0
+quote: "Si los rendimientos netos superaran los 100.000 euros anuales, la reducción se aplicará sobre dicha cuantía, no pudiéndose aplicar sobre la que exceda de tal cantidad. Es decir, la reducción por inicio de actividad sería en este caso de 20.000 euros."
+notes: "No hay ejemplo numérico con cifras concretas en el Manual: la fuente solo da el tope (20% sobre máx. 100.000 = 20.000) para cualquier rendimiento > 100.000; el test debe usar un valor >100.000 (p.ej. 120.000). Reducción del 20% en el primer ejercicio con rendimiento positivo y el siguiente."
+skip_reason: null

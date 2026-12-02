@@ -1,0 +1,1497 @@
+{
+  "generated": "2026-12-02",
+  "since": "2026-11-01",
+  "until": "2026-12-02",
+  "exit_code": 10,
+  "amendments": [
+    {
+      "norm": "LIRPF",
+      "norm_id": "BOE-A-2006-20764",
+      "norm_name": "Ley 35/2006 del IRPF",
+      "id": "BOE-A-2026-24701",
+      "relacion": "SE MODIFICA",
+      "texto": ", con los efectos indicados, el art. 101.11 y la disposición transitoria 32 y SE AÑADE, con efectos desde el 1 de enero de 2026, la disposición adicional 67, por Real Decreto-ley 43/2026, de 24 de noviembre",
+      "efectos": "с 1 de enero de 2026",
+      "keys": [
+        "art:101",
+        "da:67",
+        "dt:32"
+      ],
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "rango": "Real Decreto-ley",
+      "numero": "43/2026",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_disposicion": "2026-11-24",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "rdl_key": "43/2026",
+      "params": [
+        "activity.eds.difficult_expenses_pct",
+        "activity.eds.difficult_expenses_cap",
+        "activity.m130.rate",
+        "activity.withholding_professional"
+      ]
+    },
+    {
+      "norm": "LIRPF",
+      "norm_id": "BOE-A-2006-20764",
+      "norm_name": "Ley 35/2006 del IRPF",
+      "id": "BOE-A-2026-24120",
+      "relacion": "SE MODIFICA",
+      "texto": ", con efectos desde el 1 de enero de 2027, la disposición adicional 61, por Real Decreto-ley 38/2026, de 17 de noviembre",
+      "efectos": "с 1 de enero de 2027",
+      "keys": [
+        "da:61"
+      ],
+      "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "rango": "Real Decreto-ley",
+      "numero": "38/2026",
+      "fecha_publicacion": "2026-11-18",
+      "fecha_disposicion": "2026-11-17",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "rdl_key": "38/2026",
+      "params": []
+    },
+    {
+      "norm": "LIRPF",
+      "norm_id": "BOE-A-2006-20764",
+      "norm_name": "Ley 35/2006 del IRPF",
+      "id": "BOE-A-2026-23602",
+      "relacion": "SE MODIFICA",
+      "texto": ", con efectos desde el 1 de enero de 2025, la disposición adicional 5, por Real Decreto-ley 33/2026, de 10 de noviembre",
+      "efectos": "с 1 de enero de 2025",
+      "keys": [
+        "da:5"
+      ],
+      "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
+      "rango": "Real Decreto-ley",
+      "numero": "33/2026",
+      "fecha_publicacion": "2026-11-11",
+      "fecha_disposicion": "2026-11-10",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23602",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "rdl_key": "33/2026",
+      "params": []
+    },
+    {
+      "norm": "RIRPF",
+      "norm_id": "BOE-A-2007-6820",
+      "norm_name": "Real Decreto 439/2007, Reglamento del IRPF",
+      "id": "BOE-A-2026-24701",
+      "relacion": "SE MODIFICA",
+      "texto": "lo indicado del art. 33.1.a), los arts. 109.2, 110 y SE AÑADE la disposición transitoria 22, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre",
+      "efectos": "см. текст нормы (разные даты)",
+      "keys": [
+        "art:109",
+        "art:110",
+        "art:33",
+        "dt:22"
+      ],
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "rango": "Real Decreto-ley",
+      "numero": "43/2026",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_disposicion": "2026-11-24",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
+      "rdl_key": "43/2026",
+      "params": [
+        "activity.m130.rate",
+        "activity.m130.deduction_110_3c",
+        "activity.m130.exemption_70pct_withholding"
+      ]
+    },
+    {
+      "norm": "RIRPF",
+      "norm_id": "BOE-A-2007-6820",
+      "norm_name": "Real Decreto 439/2007, Reglamento del IRPF",
+      "id": "BOE-A-2026-24120",
+      "relacion": "SE MODIFICA",
+      "texto": ", con efectos desde el 1 de enero de 2027, el art. 85, por Real Decreto-ley 38/2026, de 17 de noviembre",
+      "efectos": "с 1 de enero de 2027",
+      "keys": [
+        "art:85"
+      ],
+      "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "rango": "Real Decreto-ley",
+      "numero": "38/2026",
+      "fecha_publicacion": "2026-11-18",
+      "fecha_disposicion": "2026-11-17",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
+      "rdl_key": "38/2026",
+      "params": []
+    },
+    {
+      "norm": "LIVA",
+      "norm_id": "BOE-A-1992-28740",
+      "norm_name": "Ley 37/1992 del IVA",
+      "id": "BOE-A-2026-24701",
+      "relacion": "SE MODIFICA",
+      "texto": ", con los efectos indicados, el art. 120.1, la disposición transitoria 13 y AÑADE, con efectos desde el 1 de enero de 2027, el capítulo XII al título IX, por Real Decreto-ley 43/2026, de 24 de noviembre",
+      "efectos": "с 1 de enero de 2027",
+      "keys": [
+        "art:120",
+        "dt:13"
+      ],
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "rango": "Real Decreto-ley",
+      "numero": "43/2026",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_disposicion": "2026-11-24",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+      "rdl_key": "43/2026",
+      "params": [
+        "iva.annual_regime_2027"
+      ]
+    },
+    {
+      "norm": "RIVA",
+      "norm_id": "BOE-A-1992-28925",
+      "norm_name": "Real Decreto 1624/1992, Reglamento del IVA",
+      "id": "BOE-A-2026-24701",
+      "relacion": "SE MODIFICA",
+      "texto": "lo indicado del art. 33.2, los arts. 30.3, 33.1, 71 y SE AÑADE el capítulo X al título VIII y la disposición transitoria 7, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre",
+      "efectos": "см. текст нормы (разные даты)",
+      "keys": [
+        "art:30",
+        "art:33",
+        "art:71",
+        "dt:7"
+      ],
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "rango": "Real Decreto-ley",
+      "numero": "43/2026",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_disposicion": "2026-11-24",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925",
+      "rdl_key": "43/2026",
+      "params": [
+        "iva.annual_regime_2027",
+        "calendar.deadlines"
+      ]
+    },
+    {
+      "norm": "LGSS",
+      "norm_id": "BOE-A-2015-11724",
+      "norm_name": "RDL 8/2015, Ley General de la Seguridad Social",
+      "id": "BOE-A-2026-24700",
+      "relacion": "SE MODIFICA",
+      "texto": "el art. 177, por Real Decreto-ley 42/2026, de 24 de noviembre",
+      "efectos": "",
+      "keys": [
+        "art:177"
+      ],
+      "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+      "rango": "Real Decreto-ley",
+      "numero": "42/2026",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_disposicion": "2026-11-24",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "rdl_key": "42/2026",
+      "params": []
+    },
+    {
+      "norm": "LGSS",
+      "norm_id": "BOE-A-2015-11724",
+      "norm_name": "RDL 8/2015, Ley General de la Seguridad Social",
+      "id": "BOE-A-2026-23604",
+      "relacion": "SE MODIFICA",
+      "texto": "el art. 71.1.h), por Real Decreto-ley 35/2026, de 10 de noviembre",
+      "efectos": "",
+      "keys": [
+        "art:71"
+      ],
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "rango": "Real Decreto-ley",
+      "numero": "35/2026",
+      "fecha_publicacion": "2026-11-11",
+      "fecha_disposicion": "2026-11-10",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23604",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "rdl_key": "35/2026",
+      "params": []
+    },
+    {
+      "norm": "LGT",
+      "norm_id": "BOE-A-2003-23186",
+      "norm_name": "Ley 58/2003 General Tributaria",
+      "id": "BOE-A-2026-24701",
+      "relacion": "SE MODIFICA",
+      "texto": ", con efectos desde el 1 de enero de 2027, el art. 65.2, por Real Decreto-ley 43/2026, de 24 de noviembre",
+      "efectos": "с 1 de enero de 2027",
+      "keys": [
+        "art:65"
+      ],
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "rango": "Real Decreto-ley",
+      "numero": "43/2026",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_disposicion": "2026-11-24",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "rdl_key": "43/2026",
+      "params": []
+    },
+    {
+      "norm": "LGT",
+      "norm_id": "BOE-A-2003-23186",
+      "norm_name": "Ley 58/2003 General Tributaria",
+      "id": "BOE-A-2026-24438",
+      "relacion": "SE MODIFICA",
+      "texto": "el art. 95.1, por Real Decreto-ley 41/2026, de 20 de noviembre",
+      "efectos": "",
+      "keys": [
+        "art:95"
+      ],
+      "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "rango": "Real Decreto-ley",
+      "numero": "41/2026",
+      "fecha_publicacion": "2026-11-21",
+      "fecha_disposicion": "2026-11-20",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+      "url_norm": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "rdl_key": "41/2026",
+      "params": []
+    }
+  ],
+  "norm_updates": [
+    {
+      "norm": "LIRPF",
+      "id": "BOE-A-2006-20764",
+      "name": "Ley 35/2006 del IRPF",
+      "old": null,
+      "new": "20261125T115541Z",
+      "estatus_derogacion": "N",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "params_all": [
+        "activity.dietas",
+        "activity.eds.difficult_expenses_cap",
+        "activity.eds.difficult_expenses_pct",
+        "activity.health_insurance_cap",
+        "activity.m130.rate",
+        "activity.reduction_32_2",
+        "activity.start_reduction_pct",
+        "activity.supplies_home_office_pct",
+        "activity.withholding_professional",
+        "irpf.state.general_scale",
+        "irpf.state.joint_reduction_marriage",
+        "irpf.state.joint_reduction_single_parent",
+        "irpf.state.min_ascendants",
+        "irpf.state.min_descendants",
+        "irpf.state.min_disability",
+        "irpf.state.min_taxpayer",
+        "irpf.state.savings_scale",
+        "irpf.vc.general_scale",
+        "irpf.vc.min_ascendants",
+        "irpf.vc.min_descendants",
+        "irpf.vc.min_disability",
+        "irpf.vc.min_taxpayer",
+        "irpf.vc.savings_scale"
+      ]
+    },
+    {
+      "norm": "RIRPF",
+      "id": "BOE-A-2007-6820",
+      "name": "Real Decreto 439/2007, Reglamento del IRPF",
+      "old": null,
+      "new": "20261125T122145Z",
+      "estatus_derogacion": "N",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
+      "params_all": [
+        "activity.dietas",
+        "activity.eds.difficult_expenses_cap",
+        "activity.eds.difficult_expenses_pct",
+        "activity.m130.deduction_110_3c",
+        "activity.m130.exemption_70pct_withholding",
+        "activity.m130.rate",
+        "activity.withholding_professional",
+        "calendar.deadlines"
+      ]
+    },
+    {
+      "norm": "LIVA",
+      "id": "BOE-A-1992-28740",
+      "name": "Ley 37/1992 del IVA",
+      "old": null,
+      "new": "20261201T101811Z",
+      "estatus_derogacion": "N",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+      "params_all": [
+        "iva.annual_regime_2027",
+        "iva.deduction_right_non_subject_exports",
+        "iva.place_of_supply_b2b_services",
+        "iva.rates"
+      ]
+    },
+    {
+      "norm": "RIVA",
+      "id": "BOE-A-1992-28925",
+      "name": "Real Decreto 1624/1992, Reglamento del IVA",
+      "old": null,
+      "new": "20261125T131013Z",
+      "estatus_derogacion": "N",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925",
+      "params_all": [
+        "calendar.deadlines",
+        "iva.annual_regime_2027"
+      ]
+    },
+    {
+      "norm": "LGSS",
+      "id": "BOE-A-2015-11724",
+      "name": "RDL 8/2015, Ley General de la Seguridad Social",
+      "old": null,
+      "new": "20261201T075813Z",
+      "estatus_derogacion": "N",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "params_all": [
+        "reta.brackets",
+        "reta.contribution_rate",
+        "reta.generic_expense_deduction_pct",
+        "reta.tarifa_plana"
+      ]
+    },
+    {
+      "norm": "LGT",
+      "id": "BOE-A-2003-23186",
+      "name": "Ley 58/2003 General Tributaria",
+      "old": null,
+      "new": "20261201T065646Z",
+      "estatus_derogacion": "N",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "params_all": [
+        "calendar.deadlines"
+      ]
+    }
+  ],
+  "journal_hits": [
+    {
+      "id": "BOE-A-2026-23104",
+      "date": "2026-11-04",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23104"
+    },
+    {
+      "id": "BOE-A-2026-23174",
+      "date": "2026-11-05",
+      "section": "I. Disposiciones generales",
+      "dept": "MINISTERIO DE HACIENDA",
+      "title": "Orden HAC/1161/2026, de 4 de noviembre, por la que se desarrollan para el año 2027 el método de estimación objetiva del Impuesto sobre la Renta de las Personas Físicas y el régimen especial simplificado del Impuesto sobre el Valor Añadido.",
+      "matches": [
+        "IRPF",
+        "IVA",
+        "estimacion objetiva"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23174"
+    },
+    {
+      "id": "BOE-A-2026-23602",
+      "date": "2026-11-11",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23602"
+    },
+    {
+      "id": "BOE-A-2026-23603",
+      "date": "2026-11-11",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 34/2026, de 10 de noviembre, de medidas urgentes para el refuerzo de la seguridad operacional en el transporte ferroviario y la protección social del personal ferroviario.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23603"
+    },
+    {
+      "id": "BOE-A-2026-23604",
+      "date": "2026-11-11",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23604"
+    },
+    {
+      "id": "BOE-A-2026-23605",
+      "date": "2026-11-11",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 36/2026, de 10 de noviembre, de medidas para el adecuado despliegue de la reforma del Sistema para la Autonomía y Atención a la Dependencia.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23605"
+    },
+    {
+      "id": "BOE-A-2026-24119",
+      "date": "2026-11-18",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 37/2026, de 17 de noviembre, por el que se aprueban medidas urgentes en materia de retribuciones del personal al servicio del sector público.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24119"
+    },
+    {
+      "id": "BOE-A-2026-24120",
+      "date": "2026-11-18",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "matches": [
+        "IRPF",
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120"
+    },
+    {
+      "id": "BOE-A-2026-24121",
+      "date": "2026-11-18",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; el Real Decreto 902/2020, de 13 de octubre, de igualdad retributiva entre mujeres y hombres; la Ley 3/2023, de 28 de febrero, de Empleo; y el Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121"
+    },
+    {
+      "id": "BOE-A-2026-24437",
+      "date": "2026-11-21",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24437"
+    },
+    {
+      "id": "BOE-A-2026-24438",
+      "date": "2026-11-21",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438"
+    },
+    {
+      "id": "BOE-A-2026-24563",
+      "date": "2026-11-23",
+      "section": "III. Otras disposiciones",
+      "dept": "MINISTERIO DE HACIENDA",
+      "title": "Resolución de 10 de noviembre de 2026, de la Dirección del Servicio de Planificación y Relaciones Institucionales de la Agencia Estatal de Administración Tributaria, por la que se publica el Convenio con la Hacienda Foral de Navarra y las Diputaciones Forales del País Vasco, sobre la utilización por las haciendas forales vascas y navarra del sistema desarrollado por la AEAT para la gestión del régimen de garantías del ingreso del Impuesto sobre el Valor Añadido correspondiente a las entregas sujetas y no exentas de determinados carburantes posteriores al abandono del régimen de depósito distinto del aduanero, y sobre los intercambios de información consecuencia de la entrada en funcionamiento del sistema.",
+      "matches": [
+        "IVA"
+      ],
+      "priority": "средний",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24563"
+    },
+    {
+      "id": "BOE-A-2026-24700",
+      "date": "2026-11-25",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700"
+    },
+    {
+      "id": "BOE-A-2026-24701",
+      "date": "2026-11-25",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "matches": [
+        "autonomos",
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+    },
+    {
+      "id": "BOE-A-2026-24702",
+      "date": "2026-11-25",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24702"
+    },
+    {
+      "id": "BOE-A-2026-24703",
+      "date": "2026-11-25",
+      "section": "I. Disposiciones generales",
+      "dept": "JEFATURA DEL ESTADO",
+      "title": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras para la renovación de la flota española por razones medioambientales.",
+      "matches": [
+        "Real Decreto-ley"
+      ],
+      "priority": "высокий",
+      "counts": true,
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703"
+    }
+  ],
+  "rdl_events": [
+    {
+      "rdl": "29/2026",
+      "event": "convalidated",
+      "from": "pending",
+      "resolution_id": "BOE-A-2026-23755",
+      "published": "2026-11-13",
+      "titulo": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20823",
+      "resolution_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23755"
+    },
+    {
+      "rdl": "31/2026",
+      "event": "convalidated",
+      "from": "pending",
+      "resolution_id": "BOE-A-2026-24292",
+      "published": "2026-11-20",
+      "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21872",
+      "resolution_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24292"
+    },
+    {
+      "rdl": "33/2026",
+      "event": "convalidated",
+      "from": "pending",
+      "resolution_id": "BOE-A-2026-24294",
+      "published": "2026-11-20",
+      "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23602",
+      "resolution_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24294"
+    },
+    {
+      "rdl": "35/2026",
+      "event": "convalidated",
+      "from": "pending",
+      "resolution_id": "BOE-A-2026-24296",
+      "published": "2026-11-20",
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23604",
+      "resolution_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24296"
+    },
+    {
+      "rdl": "38/2026",
+      "event": "convalidated",
+      "from": "pending",
+      "resolution_id": "BOE-A-2026-25021",
+      "published": "2026-11-28",
+      "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120",
+      "resolution_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25021"
+    },
+    {
+      "rdl": "41/2026",
+      "event": "convalidated",
+      "from": "pending",
+      "resolution_id": "BOE-A-2026-25024",
+      "published": "2026-11-28",
+      "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+      "resolution_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25024"
+    }
+  ],
+  "rdl_status": [
+    {
+      "key": "43/2026",
+      "id": "BOE-A-2026-24701",
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "promulgacion": "2026-11-24",
+      "publicacion": "2026-11-25",
+      "deadline": "2027-01-05",
+      "status": "pending",
+      "norms": [
+        "LIRPF",
+        "RIRPF",
+        "LIVA",
+        "RIVA",
+        "LGT"
+      ],
+      "resolution_id": null,
+      "resolved_on": null,
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+    },
+    {
+      "key": "38/2026",
+      "id": "BOE-A-2026-24120",
+      "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "promulgacion": "2026-11-17",
+      "publicacion": "2026-11-18",
+      "deadline": "2026-12-29",
+      "status": "convalidated",
+      "norms": [
+        "LIRPF",
+        "RIRPF"
+      ],
+      "resolution_id": "BOE-A-2026-25021",
+      "resolved_on": "2026-11-28",
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120"
+    },
+    {
+      "key": "33/2026",
+      "id": "BOE-A-2026-23602",
+      "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
+      "promulgacion": "2026-11-10",
+      "publicacion": "2026-11-11",
+      "deadline": "2026-12-22",
+      "status": "convalidated",
+      "norms": [
+        "LIRPF"
+      ],
+      "resolution_id": "BOE-A-2026-24294",
+      "resolved_on": "2026-11-20",
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23602"
+    },
+    {
+      "key": "29/2026",
+      "id": "BOE-A-2026-20823",
+      "titulo": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
+      "promulgacion": "2026-10-06",
+      "publicacion": "2026-10-07",
+      "deadline": "2026-11-17",
+      "status": "convalidated",
+      "norms": [
+        "LIRPF",
+        "RIRPF",
+        "LIVA"
+      ],
+      "resolution_id": "BOE-A-2026-23755",
+      "resolved_on": "2026-11-13",
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20823"
+    },
+    {
+      "key": "42/2026",
+      "id": "BOE-A-2026-24700",
+      "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+      "promulgacion": "2026-11-24",
+      "publicacion": "2026-11-25",
+      "deadline": "2027-01-05",
+      "status": "pending",
+      "norms": [
+        "LGSS"
+      ],
+      "resolution_id": null,
+      "resolved_on": null,
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700"
+    },
+    {
+      "key": "35/2026",
+      "id": "BOE-A-2026-23604",
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "promulgacion": "2026-11-10",
+      "publicacion": "2026-11-11",
+      "deadline": "2026-12-22",
+      "status": "convalidated",
+      "norms": [
+        "LGSS"
+      ],
+      "resolution_id": "BOE-A-2026-24296",
+      "resolved_on": "2026-11-20",
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23604"
+    },
+    {
+      "key": "31/2026",
+      "id": "BOE-A-2026-21872",
+      "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+      "promulgacion": "2026-10-20",
+      "publicacion": "2026-10-21",
+      "deadline": "2026-12-01",
+      "status": "convalidated",
+      "norms": [
+        "LGSS"
+      ],
+      "resolution_id": "BOE-A-2026-24292",
+      "resolved_on": "2026-11-20",
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21872"
+    },
+    {
+      "key": "41/2026",
+      "id": "BOE-A-2026-24438",
+      "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "promulgacion": "2026-11-20",
+      "publicacion": "2026-11-21",
+      "deadline": "2027-01-01",
+      "status": "convalidated",
+      "norms": [
+        "LGT"
+      ],
+      "resolution_id": "BOE-A-2026-25024",
+      "resolved_on": "2026-11-28",
+      "boe_derogacion": "N",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438"
+    }
+  ],
+  "review_params": [
+    {
+      "param": "activity.eds.difficult_expenses_pct",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "data/rules/2026/activity.yaml",
+        "tracked.yaml"
+      ],
+      "norm": "LIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": ", con los efectos indicados, el art. 101.11 y la disposición transitoria 32 y SE AÑADE, con efectos desde el 1 de enero de 2026, la disposición adicional 67, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "activity.eds.difficult_expenses_cap",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "data/rules/2026/activity.yaml",
+        "tracked.yaml"
+      ],
+      "norm": "LIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": ", con los efectos indicados, el art. 101.11 y la disposición transitoria 32 y SE AÑADE, con efectos desde el 1 de enero de 2026, la disposición adicional 67, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "activity.m130.rate",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "data/rules/2025/activity.yaml",
+        "data/rules/2026/activity.yaml",
+        "data/rules/2027/activity.yaml",
+        "tracked.yaml"
+      ],
+      "norm": "LIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": ", con los efectos indicados, el art. 101.11 y la disposición transitoria 32 y SE AÑADE, con efectos desde el 1 de enero de 2026, la disposición adicional 67, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "activity.withholding_professional",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "tracked.yaml"
+      ],
+      "norm": "LIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": ", con los efectos indicados, el art. 101.11 y la disposición transitoria 32 y SE AÑADE, con efectos desde el 1 de enero de 2026, la disposición adicional 67, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "activity.m130.rate",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "tracked.yaml"
+      ],
+      "norm": "RIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": "lo indicado del art. 33.1.a), los arts. 109.2, 110 y SE AÑADE la disposición transitoria 22, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "activity.m130.deduction_110_3c",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "data/rules/2025/activity.yaml",
+        "data/rules/2026/activity.yaml",
+        "data/rules/2027/activity.yaml",
+        "tracked.yaml"
+      ],
+      "norm": "RIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": "lo indicado del art. 33.1.a), los arts. 109.2, 110 y SE AÑADE la disposición transitoria 22, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "activity.m130.exemption_70pct_withholding",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "data/rules/2025/activity.yaml",
+        "data/rules/2026/activity.yaml",
+        "data/rules/2027/activity.yaml",
+        "tracked.yaml"
+      ],
+      "norm": "RIRPF",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": "lo indicado del art. 33.1.a), los arts. 109.2, 110 y SE AÑADE la disposición transitoria 22, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "iva.annual_regime_2027",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "tracked.yaml"
+      ],
+      "norm": "LIVA",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": ", con los efectos indicados, el art. 120.1, la disposición transitoria 13 y AÑADE, con efectos desde el 1 de enero de 2027, el capítulo XII al título IX, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "iva.annual_regime_2027",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "tracked.yaml"
+      ],
+      "norm": "RIVA",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": "lo indicado del art. 33.2, los arts. 30.3, 33.1, 71 y SE AÑADE el capítulo X al título VIII y la disposición transitoria 7, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    },
+    {
+      "param": "calendar.deadlines",
+      "why": "точное совпадение статьи",
+      "origins": [
+        "tracked.yaml"
+      ],
+      "norm": "RIVA",
+      "change_id": "BOE-A-2026-24701",
+      "change": "Real Decreto-ley 43/2026",
+      "texto": "lo indicado del art. 33.2, los arts. 30.3, 33.1, 71 y SE AÑADE el capítulo X al título VIII y la disposición transitoria 7, todo ello con los efectos indicados, por Real Decreto-ley 43/2026, de 24 de noviembre"
+    }
+  ],
+  "dgt_new": [
+    {
+      "id": "V5648-26",
+      "hechos": "La entidad consultante A es una sociedad anónima española. Su capital social pertenece a una familia en la siguiente proporción: - Padre (socio principal y cabeza de familia): 64%. - Esposa: 13%. - Hijo 1: 10%. - Hijo 2: 10%. A tiempo de presentación de la consulta, el administrador de la compañía e",
+      "cuestion": "1. Si la operación descrita podría acogerse al régimen fiscal previsto en el Capítulo VII del Título VII de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades. 2. Si las razones expuestas se consideran “motivos económicos válidos” a efectos de la aplicación del referido régimen fiscal",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5648-26"
+    },
+    {
+      "id": "V5689-26",
+      "hechos": "El consultante va a aportar valores cotizados en mercados organizados al patrimonio protegido constituido a favor de su hija regulado en el derecho civil de Cataluña.",
+      "cuestion": "1º) Tributación correspondiente a la hija por la aportación realizada y por la transmisión de los valores aportados. 2º) Efectos sobre la reducción a aplicar en el IRPF del consultante por la aportación realizada, en caso de transmisión de los valores antes del transcurso plazo de los cuatro ejercic",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5689-26"
+    },
+    {
+      "id": "V5693-26",
+      "hechos": "El consultante es autónomo y compró el 20 de diciembre 2025 una maquinaria de segunda mano para el taller de coches, documentándose la adquisición mediante factura emitida en marzo de 2026 con una base imponible de 12.000 euros. Manifiesta que la puesta en condiciones de funcionamiento de la maquina",
+      "cuestion": "Coeficiente lineal máximo anual por el que puede amortizarse la máquina de segunda mano y desde qué momento puede iniciar su amortización.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5693-26"
+    },
+    {
+      "id": "V5813-26",
+      "hechos": "En 2025 el consultante ha percibido del Instituto Nacional de la Seguridad Social atrasos correspondientes al complemento de jubilación por aportación demográfica devengados entre 2018 y 2024.",
+      "cuestion": "1. Procedimiento para regularizar los ejercicios afectados, en particular, como proceder si la cuota resultante es de 0,00 euros y el programa RENTA WEB no permite su presentación. 2. Si es correcta la imputación de la totalidad de la retención practicada por el INSS respecto del complemento en 2025",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5813-26"
+    },
+    {
+      "id": "V5725-26",
+      "hechos": "La sociedad consultante desarrolla actualmente tres actividades: una actividad agrícola de carácter residual, la cesión de nombres comerciales a terceros mediante el cobro de cánones y, como actividad principal, establecimientos de óptica que operan bajo tres marcas o nombres comerciales diferenciad",
+      "cuestion": "Se pregunta si las tres cadenas de ópticas pueden considerarse ramas de actividad independientes y, por tanto, si su aportación a tres sociedades de nueva creación puede acogerse al régimen fiscal especial previsto en el Capítulo VII del Título VII de la Ley 27/2014, de 27 de noviembre, del Impuesto",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5725-26"
+    },
+    {
+      "id": "V5995-26",
+      "hechos": "El consultante es una persona física que forma parte de una comunidad de propietarios de una urbanización de viviendas unifamiliares que ha contratado la ejecución de unas obras de reparación de cornisas y pintura tanto de elementos comunes como privativos.",
+      "cuestion": "Tipo del Impuesto sobre el Valor Añadido aplicable a las obras que va a contratar la comunidad de propietarios.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5995-26"
+    },
+    {
+      "id": "V5952-26",
+      "hechos": "El consultante, abogado autónomo establecido en territorio de aplicación del Impuesto, prestará servicios jurídicos a un profesional de la abogacía con residencia fiscal en el Reino Unido, identificado a efectos del Impuesto sobre el Valor Añadido en dicho país y sin establecimiento permanente en te",
+      "cuestion": "Si los servicios prestados por el consultante al abogado residente en Reino Unido están sujetos al Impuesto sobre el Valor Añadido.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5952-26"
+    },
+    {
+      "id": "V5993-26",
+      "hechos": "La consultante es una persona física propietaria de un inmueble calificado como oficina respecto del que ha obtenido licencia para convertir su uso en residencial y realizar las obras de reforma pertinentes y que lo destinará a su uso particular.",
+      "cuestion": "Tipo del impuesto sobre el Valor Añadido aplicable a dichas obras.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5993-26"
+    },
+    {
+      "id": "V5987-26",
+      "hechos": "La consultante es una entidad mercantil que realiza ejecuciones de obra de reparación y renovación de viviendas de particulares, actuando en nombre propio frente a estos, y que subcontrata algunas de las prestaciones con otras entidades o empresarios o profesionales que le facturan a la consultante ",
+      "cuestion": "Requisitos para la aplicación del tipo reducido previsto en el artículo 91.Uno.2.10º de la Ley 37/1992 a dichas obras de renovación y reparación de viviendas. En particular, aclaración del requisito relativo a los materiales aportados y su forma de cálculo.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5987-26"
+    },
+    {
+      "id": "V5810-26",
+      "hechos": "Sociedad participada en un 50 por ciento por un socio persona física que es, a su vez, su administrador y que percibe por los trabajos que desempeña en el seno de la misma rendimientos que se califican como rendimientos del trabajo, al tratarse las actividades que desarrolla la sociedad de actividad",
+      "cuestion": "Posible aplicación de las exenciones previstas en el artículo 42.3, apartados b) y c), de la Ley del Impuesto sobre la Renta de las Personas Físicas.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5810-26"
+    },
+    {
+      "id": "V5980-26",
+      "hechos": "La consultante es una sociedad limitada que tributa en régimen de consolidación fiscal. La consultante realiza donativos dinerarios a favor de entidades sin fines lucrativos beneficiarias del mecenazgo a las que resulta de aplicación el régimen fiscal especial regulado en la Ley 49/2002, por los cua",
+      "cuestion": "Si, no habiendo efectuado la consultante ni el grupo fiscal donativos con derecho a deducción en el ejercicio 2023, el límite a la aplicación en la autoliquidación del Impuesto sobre Sociedades del ejercicio 2023 de las deducciones por donativos realizados en los ejercicios 2015 a 2021 anteriores y ",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5980-26"
+    },
+    {
+      "id": "V5867-26",
+      "hechos": "La consultante es una sociedad española que se plantea comenzar a ejercer una actividad económica de arrendamiento de viviendas localizadas en España. Esta actividad será, en todo caso, su actividad económica principal. Para llevar a cabo dicha actividad, la entidad consultante, como cesionaria, adq",
+      "cuestion": "1. Si la entidad consultante, que se subroga en la totalidad de los derechos y obligaciones del título concesional descrito, ostentando conforme al artículo 97 de la Ley 33/2003 un derecho real sobre las edificaciones y los derechos y obligaciones del propietario sobre ellas, asumiendo el riesgo ope",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5867-26"
+    },
+    {
+      "id": "V5782-26",
+      "hechos": "La entidad consultante (PJ1) es una sociedad holding radicada en el territorio de las Islas Canarias, y, según se manifiesta en el escrito de consulta, es titular del 100% de las acciones o participaciones correspondientes a otras cuatro sociedades del grupo (PJ2, PJ3. PJ4 y PJ5). Estas cuatro socie",
+      "cuestion": "Si las operaciones de aportación no dineraria descritas podrían acogerse a los beneficios fiscales previstos en el Capítulo VII del Título VII de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades, por apreciarse la concurrencia de motivos económicos válidos para las mismas.",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5782-26"
+    },
+    {
+      "id": "V5958-26",
+      "hechos": "El consultante, trabajador autónomo, desarrolla actualmente la actividad de profesor de música y tiene previsto iniciar una segunda actividad consistente en la creación y venta de productos digitales propios (partituras en PDF, archivos de audio y material didáctico) a través de una plataforma tecno",
+      "cuestion": "Se solicita que se indique: 1. El epígrafe del IAE que corresponde a esta actividad. 2. Si debe presentarse una declaración censal (modelo 036 o 037) para incorporar esta nueva actividad. 3. El tratamiento correcto a efectos del IVA de los importes percibidos de la plataforma. 4. Si debe emitirse fa",
+      "keyword": "autónomo",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5958-26"
+    },
+    {
+      "id": "V5619-26",
+      "hechos": "El consultante ejerce desde octubre de 2024 la actividad de reparto de plataformas digitales bajo el régimen de estimación directa, al no estar dicha actividad en el ámbito de aplicación del método de estimación objetiva del IRPF. Desde finales de 2024 el consultante ha cambiado su actividad, pasand",
+      "cuestion": "Si el consultante puede determinar el rendimiento de la actividad de transporte de mercancías por carretera con arreglo al método de estimación objetiva en el IRPF.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5619-26"
+    },
+    {
+      "id": "V5634-26",
+      "hechos": "La entidad consultante es una sociedad de responsabilidad limitada sujeta al Impuesto sobre Sociedades que, en el ejercicio 2018, adquirió un vehículo turismo que incorporó a su patrimonio empresarial, registrándolo en su contabilidad como inmovilizado material y amortizándolo desde entonces. El veh",
+      "cuestion": "Si dicha indemnización debe integrarse íntegramente en la base imponible del Impuesto sobre Sociedades del ejercicio 2026, o si, por el contrario, dado que las amortizaciones del vehículo no han sido fiscalmente deducibles en los ejercicios anteriores, sería posible excluir de la base imponible la p",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5634-26"
+    },
+    {
+      "id": "V5636-26",
+      "hechos": "La consultante, la sociedad X, participó como sociedad beneficiaria en una operación de escisión parcial, en la que la entidad Y actuó como sociedad escindida. En el momento de la operación, los socios de ambas sociedades eran los mismos, personas físicas, y participaban en idéntica proporción. Como",
+      "cuestion": "Si, a efectos del Impuesto sobre Sociedades de la entidad X, el valor fiscal de adquisición del inmueble debe entenderse incrementado hasta el valor atribuido por la Administración tributaria en la regularización practicada a la sociedad escindida, teniendo en cuenta que dicha regularización determi",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5636-26"
+    },
+    {
+      "id": "V5637-26",
+      "hechos": "La entidad consultante es una sociedad de responsabilidad limitada cuya actividad principal consiste en el aserrado de madera. La entidad está estudiando iniciar una actividad de minado de criptomonedas mediante la instalación de los correspondientes equipos informáticos en las mismas instalaciones ",
+      "cuestion": "¿Como tributa los ingresos obtenidos con las criptomonedas en el Impuesto sobre Sociedades? En materia del Impuesto sobre el Valor Añadido ¿Las facturas de suministro eléctrico serían deducibles igualmente al 100% al utilizarse el calor generado por los equipos informáticos de minado de criptomoneda",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5637-26"
+    },
+    {
+      "id": "V5672-26",
+      "hechos": "La consultante ejerce una actividad profesional de enseñanza, encontrándose dada de alta en el epígrafe 934 del IAE. Como consecuencia de la contratación de sus servicios para impartir clases particulares a un alumno en Roma, ha arrendado una vivienda en dicha ciudad durante cuatro meses. La viviend",
+      "cuestion": "Solicita conocer si las cantidades satisfechas por el alquiler de la vivienda pueden considerarse gasto deducible de su actividad económica en el IRPF.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5672-26"
+    },
+    {
+      "id": "V5722-26",
+      "hechos": "La consultante es una sociedad de responsabilidad limitada que se dedica a la automatización, implementación e integración de la maquinaria y de robots para terceros clientes. Además, se encarga de la venta, reparación y mantenimiento de maquinaria. Su actividad requiere desplazamientos continuos a ",
+      "cuestion": "Se pregunta si se mantiene durante el ejercicio 2026 la posibilidad de aplicar la libertad de amortización para la adquisición de vehículos eléctricos o híbridos enchufables nuevos afectos a una actividad económica. Y, en caso afirmativo, los requisitos que deben cumplirse para poder aplicar dicho i",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5722-26"
+    },
+    {
+      "id": "V5819-26",
+      "hechos": "La consultante es copropietaria de una finca rústica que se ha segregado en dos parcelas. Asimismo, ha solicitado ante la Comisión Regional de Urbanismo el poder edificar dos viviendas, una en cada parcela, conllevando esa tramitación la contratación de un arquitecto, ya que dicha Comisión solicita ",
+      "cuestion": "Si llegado el momento de la venta, se pueden incluir en la declaración de la renta como gastos deducibles los honorarios de arquitecto, ingeniero, y licencias municipales, al igual que gastos de notaría y registro de la propiedad.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5819-26"
+    },
+    {
+      "id": "V5734-26",
+      "hechos": "El consultante desarrolla una actividad agrícola determinando el rendimiento neto de su actividad con arreglo al método de estimación objetiva en el IRPF. Es su intención constituir una sociedad limitada en la que participaría en un 51 por ciento de su capital social, sociedad que se dedicaría a la ",
+      "cuestion": "Si al forma parte de esa sociedad debería renunciar al método de estimación objetiva en el Impuesto sobre la Renta de las Personas Físicas.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5734-26"
+    },
+    {
+      "id": "V5793-26",
+      "hechos": "En 2025, al consultante le fue concedida una ayuda por la Diputación de Sevilla en el marco del programa de subvenciones destinadas a deportistas con la condición de rendimiento, con méritos en pruebas deportivas olímpicas o paralímpicas.",
+      "cuestion": "Calificación de la ayuda a efectos de su tributación en el IRPF.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5793-26"
+    },
+    {
+      "id": "V5801-26",
+      "hechos": "La consultante, que desarrolla la actividad profesional de abogado, manifiesta que ha celebrado un acuerdo transaccional con una clienta con el objeto de evitar una reclamación judicial, debido a la existencia de divergencias en relación con la ejecución de un encargo profesional, obligándose al pag",
+      "cuestion": "Carácter deducible de la cantidad satisfecha.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5801-26"
+    },
+    {
+      "id": "V5826-26",
+      "hechos": "El consultante pretende desarrollar la actividad profesional de abogado de forma individual, determinando su rendimiento neto con arreglo al método de estimación directa simplificada en el IRPF. Al mismo tiempo, pretende constituir con otra persona una entidad en régimen de atribución de rentas que ",
+      "cuestion": "Si resulta compatible en el IRPF el desarrollo de una actividad individual por el método de estimación directa y una actividad a través de una entidad en régimen de atribución de rentas con arreglo al método de estimación objetiva.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5826-26"
+    },
+    {
+      "id": "V5820-26",
+      "hechos": "El consultante desarrolla una actividad económica por cuenta propia y ha recibido un tratamiento médico en el ámbito de la sanidad privada para solucionar determinados problemas de salud.",
+      "cuestion": "Si los gastos derivados del tratamiento médico tienen la consideración de gasto deducible en el Impuesto sobre la Renta de las Personas Físicas.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5820-26"
+    },
+    {
+      "id": "V5893-26",
+      "hechos": "La consultante ejerce la actividad de floristería, clasificada en el epígrafe 659.7 de la sección primera de las tarifas del IAE, determinando su rendimiento neto bajo el régimen de estimación directa simplificada. En 2027 pretende cambiarse a estimación objetiva y además posteriormente se daría de ",
+      "cuestion": "Si la consultante puede determinar el rendimiento neto de ambas actividades a partir de 2027 con arreglo al método de estimación objetiva en el IRPF.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5893-26"
+    },
+    {
+      "id": "V5857-26",
+      "hechos": "La consultante es una sociedad de responsabilidad limitada cuya actividad principal consiste en el arrendamiento de naves industriales. A comienzos del ejercicio 2026, la consultante ha destinado un excedente de tesorería, ajeno a su actividad inmobiliaria ordinaria, a la adquisición de bitcoin. Dic",
+      "cuestion": "Se plantea cuál debe ser el tratamiento contable y fiscal aplicable a la inversión en bitcoin realizada por la entidad consultante. En particular, se consulta si dicha inversión puede calificarse como inmovilizado intangible amortizable, o, en su defecto, como un activo financiero a valor razonable ",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5857-26"
+    },
+    {
+      "id": "V5787-26",
+      "hechos": "La consultante manifiesta que es una entidad sin ánimo de lucro cuyas actividades se circunscriben al ámbito deportivo. Indica, asimismo, que es una entidad parcialmente exenta en el Impuesto sobre Sociedades.",
+      "cuestion": "1. Si puede recibir una donación dineraria y destinarla a la adquisición de material deportivo y servicios en el marco de sus actividades propias. 1. Si es una entidad de las previstas en el artículo 9.2 de la Ley del Impuesto sobre Sociedades o bien una de las previstas en el artículo 9.3 de dicha ",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5787-26"
+    },
+    {
+      "id": "V5745-26",
+      "hechos": "La sociedad consultante es una sociedad limitada residente en España que pretende transmitir a título gratuito un bien inmueble de su propiedad (único activo de su patrimonio) en favor de una fundación (la cual participa indirectamente en el capital social de la consultante). Esta donación se efectú",
+      "cuestion": "Si resulta de aplicación la exención prevista en el artículo 23 de la Ley 49/2002 a la renta positiva que se ponga de manifiesto con ocasión de la donación del inmueble realizada por la consultante en favor de la fundación, teniendo en cuenta que la entidad beneficiaria de la donación participa indi",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5745-26"
+    },
+    {
+      "id": "V5856-26",
+      "hechos": "La consultante está valorando la posibilidad de lanzar una oferta inicial de monedas con la emisión de un “token fungible” en blockchain. El tipo de token es de los llamados “utility token”. La cantidad máxima de tokens a emitir sería de 500.000.000, que se distribuirían de la siguiente manera: 35% ",
+      "cuestion": "Tributación a efectos del Impuesto sobre Sociedades y del Impuesto sobre el Valor Añadido.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5856-26"
+    },
+    {
+      "id": "V5933-26",
+      "hechos": "La persona física consultante, de 78 años, es propietario, con carácter privativo de varios inmuebles afectos a la actividad de arrendamiento de bienes inmuebles urbanos y rústicos, así como dos oficinas afectas a dicha actividad. Para ello, tiene a varios trabajadores contratados con relación labor",
+      "cuestion": "1. Si a la operación planteada le resultaría de aplicación el régimen fiscal descrito en el Capítulo VII del Título VII de la LIS. 2. Si a la aportación no dineraria le resultaría de aplicación lo dispuesto en el artículo 87.2 de la LIS, o si, en cambio, se tendría que realizar la aportación como ap",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5933-26"
+    },
+    {
+      "id": "V5773-26",
+      "hechos": "La empresa consultante tiene como actividad principal el análisis y adquisición al contado o a plazos de créditos comerciales y financieros, así como la compra de acciones, participaciones y en general de cualquier tipo de valor mobiliario de renta fija o variable por cuenta propia. Actualmente, la ",
+      "cuestion": "Si las potenciales pérdidas de la inversión realizada en un “mercado de predicción” como el descrito constituye un gasto fiscalmente deducible en el Impuesto sobre Sociedades de la consultante.",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5773-26"
+    },
+    {
+      "id": "V5858-26",
+      "hechos": "La consultante, la entidad A, es una sociedad anónima cuyo capital social está íntegramente participado por personas físicas. En 201X, ante la intención de salida de una parte relevante de sus accionistas, se llevó a cabo una operación de reestructuración. A tal efecto, el 23 de abril de 201X se con",
+      "cuestion": "Si, a efectos de la aplicación de lo dispuesto en el artículo 16.5 de la Ley del Impuesto sobre Sociedades y, en su caso, en el artículo 83 de dicha Ley, la inaplicación del límite adicional de deducibilidad de los gastos financieros exige que, en el momento de adquisición de las participaciones, la",
+      "keyword": "estimación directa",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5858-26"
+    },
+    {
+      "id": "V5622-26",
+      "hechos": "La consultante, nacional española, viene disfrutando de una beca ICEX Vives para prácticas formativas, concedida por el Instituto Español de Comercio Exterior (ICEX), en Londres, ciudad en la que reside por el período de duración de la beca, el cual es de 12 meses (de 1 de octubre de 2024 hasta 30 d",
+      "cuestion": "Obligaciones tributarias por el IRNR y si son deducibles las retenciones practicadas por el IRPF en el IRNR.",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5622-26"
+    },
+    {
+      "id": "V5632-26",
+      "hechos": "Una persona física cuenta con una participación del 32,96% de la entidad consultante, siendo, además, administradora solidaria de la misma. La entidad tiene por objeto social la explotación agrícola y ganadera. Se pretende llevar a cabo una reducción de capital con devolución de aportaciones, median",
+      "cuestion": "1. Tributación en el Impuesto sobre Sociedades de la entidad consultante, derivada de la operación de reducción de capital con devolución de aportaciones consistente en la entrega de la parte segregada de la finca rústica a la socia persona física. 2. Tributación en el Impuesto sobre la Renta de las",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5632-26"
+    },
+    {
+      "id": "V5718-26",
+      "hechos": "El consultante presta servicios por cuenta ajena como consultor técnico. Aunque se le exige la titulación correspondiente para el desempeño de su puesto, la colegiación en el colegio profesional no constituye un requisito exigido por la empresa ni resulta necesaria para el ejercicio de sus funciones",
+      "cuestion": "Si resultan deducibles las cuotas satisfechas al colegio profesional y, en particular, si el requisito de colegiación obligatoria previsto en el artículo 19 de la Ley del IRPF se entiende cumplido por el mero ejercicio de la profesión de arquitecto o ingeniero o si es necesario que la colegiación re",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5718-26"
+    },
+    {
+      "id": "V5736-26",
+      "hechos": "El consultante es una persona física que desarrolla una actividad económica consiste en la consultoría, desarrollo web, diseño y producción de activos digitales para páginas web. En el ejercicio de esa actividad, el consultante realiza desplazamientos profesionales para reuniones con clientes, prese",
+      "cuestion": "Derecho a la deducción en IVA e IRPF de los gastos de adquisición de la motocicleta.",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5736-26"
+    },
+    {
+      "id": "V6006-26",
+      "hechos": "La sociedad consultante tiene por objeto la promoción inmobiliaria y el arrendamiento de viviendas, acogida por esta actividad al régimen especial de arrendamiento de viviendas previsto en el Capítulo III del Título VII de la Ley 27/2014. La sociedad consultante promovió en 2021 la construcción de u",
+      "cuestion": "Si la operación consultada está sujeta al Impuesto sobre el Valor Añadido y, en su caso, tipo impositivo aplicable.",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V6006-26"
+    },
+    {
+      "id": "V5962-26",
+      "hechos": "El consultante ha realizado obras en su vivienda habitual consistentes en la sustitución del suelo y la renovación de la cocina y los cuartos de baño, incluyendo materiales y mobiliario de mejores calidades que los existentes, sin modificar las instalaciones, ampliar los espacios ni alterar su distr",
+      "cuestion": "Si el importe satisfecho por las obras realizadas en la vivienda habitual puede incorporarse al valor de adquisición del inmueble a efectos del Impuesto sobre la Renta de las Personas Físicas.",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5962-26"
+    },
+    {
+      "id": "V6008-26",
+      "hechos": "La entidad consultante es un club náutico, constituido como asociación deportiva y cultural privada, sin ánimo de lucro y con personalidad jurídica y capacidad de obrar, que tiene por objeto el fomento, la práctica y la promoción de la actividad deportiva, así como la realización de actividades soci",
+      "cuestion": "Se pregunta lo siguiente en relación con el Impuesto sobre Sociedades: - Si los ingresos derivados de cuotas de socios, cuotas de alta y aportaciones similares deben considerarse rentas exentas. - Si los ingresos derivados de cursos de vela, formación náutica y expedición de licencias federativas pu",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V6008-26"
+    },
+    {
+      "id": "V5833-26",
+      "hechos": "La consultante va a proceder a realizar una obra de rehabilitación en 2026 en un inmueble del que es titular, el cual fue adquirido por herencia. Actualmente no dispone de condiciones de habitabilidad. No cuenta con ningún tipo de suministro ni con instalaciones básicas, no habiendo tenido nunca céd",
+      "cuestion": "Calificación de los gastos relacionados con la obra y demás gastos inherentes en el cálculo de la ganancia patrimonial.",
+      "keyword": "gastos deducibles",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5833-26"
+    },
+    {
+      "id": "V5887-26",
+      "hechos": "Los consultantes, de 76 y 74 años y casados en régimen de gananciales, tienen intención de transmitir la vivienda que constituye su residencia habitual desde 2002, al resultarles excesivamente grande para sus necesidades actuales. Señalan que han residido de forma continuada en dicho inmueble desde ",
+      "cuestion": "Si en su caso resulta de aplicación la exención del artículo 33.4.b) de la LIRPF.",
+      "keyword": "suministros vivienda",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5887-26"
+    },
+    {
+      "id": "V6009-26",
+      "hechos": "La entidad consultante desarrolla principalmente actividades inmobiliarias, incluyendo la explotación, promoción, urbanización, adquisición y transmisión de bienes inmuebles, así como la gestión y comercialización de activos inmobiliarios de diversa naturaleza. Adicionalmente, realiza actividades de",
+      "cuestion": "Se pregunta si una concesión administrativa adjudicada mediante un procedimiento negociado sin publicidad por haberse declarado desierta una licitación pública previa puede seguir considerándose obtenida en condiciones de mercado y mediante concurrencia competitiva, requisito exigido para que dicha ",
+      "keyword": "suministros vivienda",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V6009-26"
+    },
+    {
+      "id": "V5789-26",
+      "hechos": "La sociedad consultante es una sociedad de responsabilidad limitada cuyo objeto social consiste en las siguientes actividades: -El desarrollo del suelo para su edificación, adquisición de terrenos para su gestión urbanística, planeamiento, ordenación y urbanización, por cuenta propia o de terceros, ",
+      "cuestion": "Si resulta de aplicación el régimen especial de las fusiones, escisiones, aportaciones de activos, canje de valores y cambio de domicilio social de una Sociedad Europea o una Sociedad Cooperativa Europea de un Estado Miembro a otro de la Unión Europea previsto en la Ley 27/2014, de 27 de noviembre, ",
+      "keyword": "suministros vivienda",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5789-26"
+    },
+    {
+      "id": "V6004-26",
+      "hechos": "La consultante es una comunidad de propietarios de un edificio que ha llegado a un acuerdo con el propietario de un local comercial del edificio y la entidad mercantil arrendataria del citado local en virtud del cual se van a realizar unas obras que suponen la modificación de elementos comunes y est",
+      "cuestion": "Si la comunidad de propietarios ostenta, a efectos del Impuesto sobre el Valor Añadido, la condición de empresario o profesional y si debe repercutir el citado Impuesto al propietario o a la mercantil arrendataria.",
+      "keyword": "suministros vivienda",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V6004-26"
+    },
+    {
+      "id": "V5616-26",
+      "hechos": "Las entidades SA, SB y SC, españolas, están participadas al 100% por un fondo de inversión inmobiliario sin personalidad jurídica con residencia fiscal en Alemania. Debido a la falta de personalidad jurídica del fondo, éste no puede poseer activos ni actuar por sí mismo. Por tanto, los activos perte",
+      "cuestion": "1. Si la actividad de gestión y explotación en régimen de arrendamiento de los inmuebles que desarrollan/van a desarrollar SA, SB y SC cumplen con los requisitos señalados en el artículo 5 de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades a los efectos de determinar que dichas ent",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5616-26"
+    },
+    {
+      "id": "V5617-26",
+      "hechos": "La consultante es un profesional médico que trabaja por cuenta ajena en un hospital. Adicionalmente participa, como investigador principal, en un proyecto de investigación realizado por una fundación en colaboración con laboratorios farmacéuticos, y que retribuirá los servicios prestados por la cons",
+      "cuestion": "1. Si los servicios que va a prestar están sujetos al Impuesto sobre el Valor Añadido. 2. Calificación de las retribuciones percibidas en el IRPF, así como tipo de retención aplicable.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5617-26"
+    },
+    {
+      "id": "V5623-26",
+      "hechos": "A es una sociedad anónima unipersonal con domicilio social en España. B es una sociedad de responsabilidad limitada unipersonal con domicilio social igualmente en España. B es titular del 100 por ciento del capital social de A. Por tanto, la estructura societaria existente presenta una configuración",
+      "cuestion": "1. Si la operación descrita, consistente en la fusión inversa por absorción de B por A, en la que la sociedad absorbida es titular del 100 por ciento del capital de la sociedad absorbente, y que implica la disolución sin liquidación de la primera y la transmisión en bloque de su patrimonio por suces",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5623-26"
+    },
+    {
+      "id": "V5626-26",
+      "hechos": "PF1 ejerce como persona física dos actividades económicas, consistiendo la primera de ellas en el arrendamiento de bienes inmuebles incluyendo un edificio (con 30 viviendas, 31 plazas de garaje, 10 trasteros y un local) y otros 5 locales comerciales. El alta censal en la actividad de alquiler de viv",
+      "cuestion": "Si el motivo económico señalado es válido para que la operación de aportación no dineraria propuesta pueda acogerse al régimen especial de fusiones, escisiones, aportaciones de activos y canje de valores previsto en el capítulo VII del Título VII de la Ley 27/2014, del Impuesto sobre Sociedades.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5626-26"
+    },
+    {
+      "id": "V5658-26",
+      "hechos": "La entidad consultante, residente en territorio español, desarrolla como actividad principal el arrendamiento de viviendas, encontrándose dada de alta en el epígrafe 861.1 del Impuesto sobre Actividades Económicas. En la actualidad, la entidad mantiene arrendadas once viviendas a personas físicas qu",
+      "cuestion": "Si, para la aplicación del régimen fiscal especial de las entidades dedicadas al arrendamiento de viviendas, regulado en el capítulo III del título VII de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades, resulta necesario que la actividad de arrendamiento de viviendas tenga la cons",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5658-26"
+    },
+    {
+      "id": "V5659-26",
+      "hechos": "La entidad consultante fue constituida en 2021 por SA, socio único en su fundación. Esta entidad fue constituida con el objeto de ser transmitida a un tercero o terceros, por lo que se mantuvo inactiva hasta que dicha transmisión se hizo efectiva. En abril de 2022 se formalizó escritura pública de c",
+      "cuestion": "Si la entidad consultante puede aplicar el tipo de gravamen reducido previsto en el artículo 29.1 de la Ley 27/2014, de 27 de noviembre, para las entidades de nueva creación.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5659-26"
+    },
+    {
+      "id": "V5660-26",
+      "hechos": "La persona física consultante es odontólogo de profesión. Tiene 67 años y dos hijos, ambos mayores de edad. En diciembre de 2023 ha accedido a la jubilación activa, teniendo previsto acceder a la jubilación ordinaria en diciembre de 2026 o febrero de 2027. Actualmente, la persona física consultante ",
+      "cuestion": "1. Si se considera que la actividad de arrendamiento de inmuebles que actualmente desarrolla cumple los requisitos previstos en el artículo 27.2 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, para su consideración como actividad económica. 2. Si el hecho ",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5660-26"
+    },
+    {
+      "id": "V5690-26",
+      "hechos": "Trabajador desplazado al extranjero para participar en reuniones técnicas de coordinación y de seguimiento del proyecto. Dichas actuaciones forman parte de su prestación laboral habitual inherente a sus funciones y responsabilidades.",
+      "cuestion": "En relación con “la asistencia presencial, en el extranjero, a reuniones relacionadas con el inicio, coordinación y seguimiento de proyectos europeos desarrollados en consorcio”, conocer si tales actividades pueden calificarse como “trabajos efectivamente realizados en el extranjero” a efectos de la",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5690-26"
+    },
+    {
+      "id": "V5703-26",
+      "hechos": "El consultante pretende realizar obras de rehabilitación energética en su vivienda unifamiliar pareada, obteniendo una reducción en el consumo de energía primaria no renovable superior al 30 por ciento. Señala que esta reducción resultará acreditable mediante los certificados que exige la normativa.",
+      "cuestion": "Posibilidad de aplicarse la deducción por obras de rehabilitación energética en viviendas prevista en el apartado 3 de la disposición adicional 50ª de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5703-26"
+    },
+    {
+      "id": "V5717-26",
+      "hechos": "Se describe en la cuestión planteada.",
+      "cuestion": "Efectos para un contribuyente del IRPF que ha aplicado la deducción por inversión en empresas de nueva o reciente creación, pero que no transmite las acciones o participaciones antes del transcurso del plazo de doce años desde su adquisición.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5717-26"
+    },
+    {
+      "id": "V6007-26",
+      "hechos": "La sociedad consultante presta servicios de limpieza y restauración de siniestros que consisten principalmente en las siguientes actividades: a. Reparación completa de viviendas tras siniestros como incendios e inundaciones, incluyendo sus servicios la retirada de escombros y la restauración con tra",
+      "cuestion": "Tipo impositivo del Impuesto sobre el Valor Añadido aplicable a los servicios consultados.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V6007-26"
+    },
+    {
+      "id": "V5990-26",
+      "hechos": "El consultante es un Ayuntamiento que en 2008 suscribió un convenio urbanístico de adelanto de un derecho de superficie con dos propietarias personas físicas de una finca. En virtud de dicho convenio, las propietarias constituyeron un derecho de superficie sobre la finca de su propiedad a favor del ",
+      "cuestion": "Sujeción al Impuesto sobre el Valor Añadido de los pagos que siga realizando el consultante como contraprestación por dicho derecho de superficie. Obligación, en su caso, de emitir factura por parte del superficiante.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5990-26"
+    },
+    {
+      "id": "V5999-26",
+      "hechos": "El consultante prevé iniciar una actividad económica de compraventa de bienes usados a particulares a través de una plataforma digital. Las adquisiciones se realizan íntegramente mediante la interfaz electrónica, emitiendo la plataforma un recibo de compra con los datos de la transacción, pero sin f",
+      "cuestion": "- Validez del recibo electrónico emitido por la plataforma digital como documento acreditativo de la adquisición de bienes a particulares a efectos del Régimen Especial de Bienes Usados del Impuesto sobre el Valor Añadido, en sustitución del documento firmado manuscritamente por el transmitente exig",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5999-26"
+    },
+    {
+      "id": "V5863-26",
+      "hechos": "El consultante, quien manifiesta que no tiene la consideración de residente fiscal en España para el ejercicio 2025 (ostentando la residencia fiscal en el Reino Unido, según indica, “acreditable mediante el pertinente Certificado de Residencia emitido por la HM Reveneu &Customs”), ha sido beneficiar",
+      "cuestion": "Desea conocer si la dotación económica del Proyecto ICEX Vives se encuentra exenta en virtud del artículo 7.j) de la Ley de IRPF y del artículo 14.1.a) del TRIRNR.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5863-26"
+    },
+    {
+      "id": "V5862-26",
+      "hechos": "El consultante manifiesta que, durante el ejercicio 2025, ha sido beneficiario de una beca no laboral ICEX gestionada por ICEX España Exportaciones e Inversiones, con la cual ha estado desarrollando su actividad formativa en República Dominicana, durante un periodo superior a 183 días. El consultant",
+      "cuestion": "Pregunta si tiene la condición de residente fiscal o de no residente fiscal en España en el ejercicio 2025 con el fin de saber si tiene obligación de presentar declaración de la renta en España, así como si puede recuperar las retenciones a cuenta del IRPF realizadas durante 2025.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5862-26"
+    },
+    {
+      "id": "V5968-26",
+      "hechos": "El consultante es titular de una vivienda unifamiliar que constituye su vivienda habitual. En 2025 llevó a cabo una actuación de mejora de la eficiencia energética consistente en una instalación fotovoltaica de autoconsumo aislada que incluía la instalación de nuevos paneles solares y de un sistema ",
+      "cuestion": "-Posibilidad de aplicarse la deducción prevista en el apartado 3 de la disposición adicional quincuagésima de la LIRPF. -Si el coste del sistema de almacenamiento mediante baterías instalado puede formar parte de la base de dicha deducción, cuando se incluye en el mismo presupuesto, instalación y fa",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5968-26"
+    },
+    {
+      "id": "V5805-26",
+      "hechos": "La entidad consultante satisface rendimientos a un representante de comercio, cuya relación laboral tiene carácter especial de conformidad con lo dispuesto en el Real Decreto 1438/1985, de 1 de agosto.",
+      "cuestion": "Tipo de retención a aplicar por la consultante sobre los rendimientos satisfechos al representante de comercio.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5805-26"
+    },
+    {
+      "id": "V5849-26",
+      "hechos": "Transmisión en 2026 de la propiedad de una parcela de terreno urbana. El inmueble pertenece en proindiviso a 4 personas con distintos porcentajes de propiedad adquiridos por distintos títulos y en distintas fechas.",
+      "cuestion": "A los efectos de liquidar el IIVTNU, se plantean cuál es el valor de adquisición de la participación en la propiedad para cada uno de los copropietarios. Y, respecto de las proporciones adquiridas inicialmente de la finca rústica, si se tienen en cuenta los costes urbanísticos y las cargas urbanizad",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5849-26"
+    },
+    {
+      "id": "V5992-26",
+      "hechos": "La consultante es una persona física que va adquirir una vivienda para rehabilitarla y hacer una división horizontal para dividirla en dos viviendas independientes y transmitir una de ellas a su cónyuge una vez finalizadas las obras.",
+      "cuestion": "Si dicha transmisión se encontrará sujeta al Impuesto sobre el Valor Añadido. Sujeto pasivo del Impuesto en las obras de rehabilitación. Deducibilidad de las cuotas del Impuesto soportadas en las obras de rehabilitación.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5992-26"
+    },
+    {
+      "id": "V5994-26",
+      "hechos": "El consultante es un Ayuntamiento que va a transmitir varias parcelas urbanas que le fueron adjudicadas como consecuencia de una cesión urbanística obligatoria derivada de una Unidad de Ejecución.",
+      "cuestion": "Si la transmisión de dichas parcelas por el consultante se encuentra sujeta al Impuesto sobre el Valor Añadido.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5994-26"
+    },
+    {
+      "id": "V5988-26",
+      "hechos": "La consultante es una persona física que ha adquirido un inmueble cuyo uso era de oficina y ha tramitado la correspondiente licencia de obras con cambio de uso a residencial para rehabilitarlo y transmitirlo como vivienda una vez finalizadas las obras.",
+      "cuestion": "Si dicha transmisión se encontrará sujeta al Impuesto sobre el Valor Añadido y, en su caso, tipo impositivo aplicable.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5988-26"
+    },
+    {
+      "id": "V5920-26",
+      "hechos": "La consultante es viuda y tiene dos hijos.",
+      "cuestion": "Si puede aplicar la deducción por ser un ascendiente separado legalmente, o sin vínculo matrimonial, con dos hijos sin derecho a percibir anualidades por alimentos y por los que tenga derecho a la totalidad del mínimo, que está prevista en la letra c) del apartado 1 del artículo 81 bis de la LIRPF.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5920-26"
+    },
+    {
+      "id": "V5834-26",
+      "hechos": "En el año 2026, el consultante realizó obras en una vivienda unifamiliar de su propiedad para la instalación de placas fotovoltaicas, acreditando mediante los correspondientes certificados de eficiencia energética una reducción del consumo de energía primaria no renovable superior al 30 por ciento.",
+      "cuestion": "Si las obras descritas dan derecho a la deducción del 60 por ciento prevista en el apartado 3 de la disposición adicional quincuagésima de la LIRPF.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5834-26"
+    },
+    {
+      "id": "V5854-26",
+      "hechos": "La entidad consultante se constituyó en abril de 2025 y está dada de alta en el epígrafe del IAE 845.1 Explotación electrónica por terceros. Sus socios son cuatro personas físicas (PF1, PF2, PF3 y PF4) con las siguientes participaciones, respectivamente: 34%, 34%, 25% y 7%. Previamente a la constitu",
+      "cuestion": "Si la entidad consultante puede aplicar el tipo de gravamen reducido del 15% previsto en el artículo 29.1 de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades en los períodos impositivos 2025 (primer período con base imponible positiva) y 2026.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5854-26"
+    },
+    {
+      "id": "V5884-26",
+      "hechos": "El consultante es una persona física de nacionalidad española que ha sido residente fiscal en España de forma ininterrumpida. Con fecha 1 de junio de 2025, traslada su residencia a Estados Unidos, donde permanecerá de forma continuada durante los ejercicios 2026 y 2027. Antes de su traslado a Estado",
+      "cuestion": "1) Residencia: si será considerado residente fiscal en España en los ejercicios 2025, 2026 y 2027 y, en caso de ser considerado residente fiscal tanto en España como en Estados Unidos, cuál sería el resultado de aplicar las reglas de desempate del artículo 4 del Convenio hispano-estadounidense para ",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5884-26"
+    },
+    {
+      "id": "V5844-26",
+      "hechos": "En 2025, la consultante resultó beneficiaria de un premio (1.100 euros) a la excelencia académica, convocado por la Consejería de Educación, Ciencia, Universidades y Formación Profesional de la Xunta de Galicia.",
+      "cuestion": "Si al importe recibido por dicho premio le resulta aplicable la exención regulada en el artículo 7 j) de la Ley del Impuesto sobre la Renta de las Personas Físicas.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5844-26"
+    },
+    {
+      "id": "V5783-26",
+      "hechos": "La entidad SA se constituyó en octubre de 2019 con el siguiente objeto social: a) La promoción de obras nuevas urbanas; b) La construcción de edificaciones de todo tipo, tales como los de carácter residencial, industrial, comercial y de servicios; c) La promoción y construcción inmobiliaria; d) La a",
+      "cuestion": "Si es de aplicación el tipo de gravamen reducido previsto para las entidades de nueva creación en el artículo 29.1 de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5783-26"
+    },
+    {
+      "id": "V5899-26",
+      "hechos": "La consultante tiene un piso en propiedad que no es su vivienda habitual y sobre el que va a realizar unas obras de mejora de la eficiencia energética a lo largo de 2026, obteniendo los correspondientes certificados de eficiencia tanto anterior como posterior. Señala que pese a que actualmente no es",
+      "cuestion": "Posibilidad de aplicarse la deducción por obras para la mejora de la eficiencia energética en viviendas prevista en el apartado 2 de la disposición adicional quincuagésima de la LIRPF.",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5899-26"
+    },
+    {
+      "id": "V5942-26",
+      "hechos": "La entidad consultante es una sociedad holding, cabecera de un grupo mercantil dedicado, fundamentalmente, al desarrollo, promoción y explotación de plantas de energía solar fotovoltaica, actividad instrumentalizada a través de SPV. La entidad consultante, bien directamente o a través de una socieda",
+      "cuestion": "1. Si es posible aplicar el régimen fiscal especial previsto en el Capítulo II del Título VII de la LIS a la AIE que al efecto constituya la entidad consultante o su participada, dando entrada en su capital a inversores privados, cuyo objeto exclusivo sea la construcción y operación de una planta so",
+      "keyword": "inicio de actividad",
+      "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5942-26"
+    }
+  ],
+  "errors": [],
+  "days_scanned": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-10",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-17",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-24",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31"
+  ],
+  "days_no_boe": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25"
+  ]
+}

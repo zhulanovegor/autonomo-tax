@@ -1,0 +1,502 @@
+{
+  "generated": "2026-12-02",
+  "since": "2026-11-25",
+  "until": "2026-12-02",
+  "exit_code": 0,
+  "amendments": [],
+  "norm_updates": [],
+  "journal_hits": [],
+  "rdl_events": [],
+  "rdl_status": [
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-11-17",
+      "id": "BOE-A-2026-20823",
+      "key": "29/2026",
+      "norms": [
+        "LIRPF",
+        "RIRPF",
+        "LIVA"
+      ],
+      "promulgacion": "2026-10-06",
+      "publicacion": "2026-10-07",
+      "resolution_id": "BOE-A-2026-23755",
+      "resolved_on": "2026-11-13",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 29/2026, de 6 de octubre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20823"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-01",
+      "id": "BOE-A-2026-21872",
+      "key": "31/2026",
+      "norms": [
+        "LGSS"
+      ],
+      "promulgacion": "2026-10-20",
+      "publicacion": "2026-10-21",
+      "resolution_id": "BOE-A-2026-24292",
+      "resolved_on": "2026-11-20",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21872"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-22",
+      "id": "BOE-A-2026-23602",
+      "key": "33/2026",
+      "norms": [
+        "LIRPF"
+      ],
+      "promulgacion": "2026-11-10",
+      "publicacion": "2026-11-11",
+      "resolution_id": "BOE-A-2026-24294",
+      "resolved_on": "2026-11-20",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23602"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-22",
+      "id": "BOE-A-2026-23604",
+      "key": "35/2026",
+      "norms": [
+        "LGSS"
+      ],
+      "promulgacion": "2026-11-10",
+      "publicacion": "2026-11-11",
+      "resolution_id": "BOE-A-2026-24296",
+      "resolved_on": "2026-11-20",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23604"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2026-12-29",
+      "id": "BOE-A-2026-24120",
+      "key": "38/2026",
+      "norms": [
+        "LIRPF",
+        "RIRPF"
+      ],
+      "promulgacion": "2026-11-17",
+      "publicacion": "2026-11-18",
+      "resolution_id": "BOE-A-2026-25021",
+      "resolved_on": "2026-11-28",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2027-01-01",
+      "id": "BOE-A-2026-24438",
+      "key": "41/2026",
+      "norms": [
+        "LGT"
+      ],
+      "promulgacion": "2026-11-20",
+      "publicacion": "2026-11-21",
+      "resolution_id": "BOE-A-2026-25024",
+      "resolved_on": "2026-11-28",
+      "status": "convalidated",
+      "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2027-01-05",
+      "id": "BOE-A-2026-24700",
+      "key": "42/2026",
+      "norms": [
+        "LGSS"
+      ],
+      "promulgacion": "2026-11-24",
+      "publicacion": "2026-11-25",
+      "resolution_id": null,
+      "resolved_on": null,
+      "status": "pending",
+      "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700"
+    },
+    {
+      "boe_derogacion": "N",
+      "deadline": "2027-01-05",
+      "id": "BOE-A-2026-24701",
+      "key": "43/2026",
+      "norms": [
+        "LIRPF",
+        "RIRPF",
+        "LIVA",
+        "RIVA",
+        "LGT"
+      ],
+      "promulgacion": "2026-11-24",
+      "publicacion": "2026-11-25",
+      "resolution_id": null,
+      "resolved_on": null,
+      "status": "pending",
+      "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+    }
+  ],
+  "review_params": [],
+  "dgt_new": [],
+  "errors": [],
+  "days_scanned": [
+    "2026-12-02"
+  ],
+  "days_no_boe": [],
+  "dogv_hits_raw": [],
+  "days_dogv": [
+    "2026-12-02"
+  ],
+  "days_no_dogv": [],
+  "schema_version": 2,
+  "changed_norms": [],
+  "boe_hits": [],
+  "dogv_hits": [],
+  "rdl_status_changes": [],
+  "new_dgt": [],
+  "affected_params": [],
+  "regions": [
+    {
+      "region": "an",
+      "name": "Andalucía",
+      "norms": [
+        {
+          "norm": "REG_AN",
+          "boe_id": "BOE-A-2021-17915"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260116T092945Z",
+      "amendments": [],
+      "params": [
+        "irpf.an.deductions",
+        "irpf.an.general_scale",
+        "irpf.an.min_ascendants",
+        "irpf.an.min_descendants",
+        "irpf.an.min_disability",
+        "irpf.an.min_taxpayer",
+        "irpf.an.savings_scale"
+      ]
+    },
+    {
+      "region": "ar",
+      "name": "Aragón",
+      "norms": [
+        {
+          "norm": "REG_AR",
+          "boe_id": "BOA-d-2005-90006"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20250717T104001Z",
+      "amendments": [],
+      "params": [
+        "irpf.ar.deductions",
+        "irpf.ar.general_scale",
+        "irpf.ar.min_ascendants",
+        "irpf.ar.min_descendants",
+        "irpf.ar.min_disability",
+        "irpf.ar.min_taxpayer",
+        "irpf.ar.savings_scale"
+      ]
+    },
+    {
+      "region": "as",
+      "name": "Principado de Asturias",
+      "norms": [
+        {
+          "norm": "REG_AS",
+          "boe_id": "BOE-A-2015-945"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260209T125135Z",
+      "amendments": [],
+      "params": [
+        "irpf.as.deductions",
+        "irpf.as.general_scale",
+        "irpf.as.min_ascendants",
+        "irpf.as.min_descendants",
+        "irpf.as.min_disability",
+        "irpf.as.min_taxpayer",
+        "irpf.as.savings_scale"
+      ]
+    },
+    {
+      "region": "ib",
+      "name": "Illes Balears",
+      "norms": [
+        {
+          "norm": "REG_IB",
+          "boe_id": "BOE-A-2014-6925"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260724T105701Z",
+      "amendments": [],
+      "params": [
+        "irpf.ib.deductions",
+        "irpf.ib.general_scale",
+        "irpf.ib.min_ascendants",
+        "irpf.ib.min_descendants",
+        "irpf.ib.min_disability",
+        "irpf.ib.min_taxpayer",
+        "irpf.ib.savings_scale"
+      ]
+    },
+    {
+      "region": "cn",
+      "name": "Canarias",
+      "norms": [
+        {
+          "norm": "REG_CN",
+          "boe_id": "BOC-j-2009-90008"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260814T071314Z",
+      "amendments": [],
+      "params": [
+        "irpf.cn.deductions",
+        "irpf.cn.general_scale",
+        "irpf.cn.min_ascendants",
+        "irpf.cn.min_descendants",
+        "irpf.cn.min_disability",
+        "irpf.cn.min_taxpayer",
+        "irpf.cn.savings_scale"
+      ]
+    },
+    {
+      "region": "cb",
+      "name": "Cantabria",
+      "norms": [
+        {
+          "norm": "REG_CB",
+          "boe_id": "BOCT-c-2008-90028"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260514T112722Z",
+      "amendments": [],
+      "params": [
+        "irpf.cb.deductions",
+        "irpf.cb.general_scale",
+        "irpf.cb.min_ascendants",
+        "irpf.cb.min_descendants",
+        "irpf.cb.min_disability",
+        "irpf.cb.min_taxpayer",
+        "irpf.cb.savings_scale"
+      ]
+    },
+    {
+      "region": "cl",
+      "name": "Castilla y León",
+      "norms": [
+        {
+          "norm": "REG_CL",
+          "boe_id": "BOCL-h-2013-90254"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20240717T105630Z",
+      "amendments": [],
+      "params": [
+        "irpf.cl.deductions",
+        "irpf.cl.general_scale",
+        "irpf.cl.min_ascendants",
+        "irpf.cl.min_descendants",
+        "irpf.cl.min_disability",
+        "irpf.cl.min_taxpayer",
+        "irpf.cl.savings_scale"
+      ]
+    },
+    {
+      "region": "cm",
+      "name": "Castilla-La Mancha",
+      "norms": [
+        {
+          "norm": "REG_CM",
+          "boe_id": "BOE-A-2014-1368"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20261110T133710Z",
+      "amendments": [],
+      "params": [
+        "irpf.cm.deductions",
+        "irpf.cm.general_scale",
+        "irpf.cm.min_ascendants",
+        "irpf.cm.min_descendants",
+        "irpf.cm.min_disability",
+        "irpf.cm.min_taxpayer",
+        "irpf.cm.savings_scale"
+      ]
+    },
+    {
+      "region": "ct",
+      "name": "Cataluña",
+      "norms": [
+        {
+          "norm": "REG_CT",
+          "boe_id": "BOE-A-2024-6951"
+        },
+        {
+          "norm": "REG_CT_2",
+          "boe_id": "BOE-A-2025-16833"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20261119T143404Z",
+      "amendments": [],
+      "params": [
+        "irpf.ct.deductions",
+        "irpf.ct.general_scale",
+        "irpf.ct.min_ascendants",
+        "irpf.ct.min_descendants",
+        "irpf.ct.min_disability",
+        "irpf.ct.min_taxpayer",
+        "irpf.ct.savings_scale"
+      ]
+    },
+    {
+      "region": "ex",
+      "name": "Extremadura",
+      "norms": [
+        {
+          "norm": "REG_EX",
+          "boe_id": "BOE-A-2018-8159"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20261112T122226Z",
+      "amendments": [],
+      "params": [
+        "irpf.ex.deductions",
+        "irpf.ex.general_scale",
+        "irpf.ex.min_ascendants",
+        "irpf.ex.min_descendants",
+        "irpf.ex.min_disability",
+        "irpf.ex.min_taxpayer",
+        "irpf.ex.savings_scale"
+      ]
+    },
+    {
+      "region": "ga",
+      "name": "Galicia",
+      "norms": [
+        {
+          "norm": "REG_GA",
+          "boe_id": "BOE-A-2011-18161"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260504T094052Z",
+      "amendments": [],
+      "params": [
+        "irpf.ga.deductions",
+        "irpf.ga.general_scale",
+        "irpf.ga.min_ascendants",
+        "irpf.ga.min_descendants",
+        "irpf.ga.min_disability",
+        "irpf.ga.min_taxpayer",
+        "irpf.ga.savings_scale"
+      ]
+    },
+    {
+      "region": "md",
+      "name": "Comunidad de Madrid",
+      "norms": [
+        {
+          "norm": "REG_MD",
+          "boe_id": "BOCM-m-2010-90068"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260831T104533Z",
+      "amendments": [],
+      "params": [
+        "irpf.md.deductions",
+        "irpf.md.general_scale",
+        "irpf.md.min_ascendants",
+        "irpf.md.min_descendants",
+        "irpf.md.min_disability",
+        "irpf.md.min_taxpayer",
+        "irpf.md.savings_scale"
+      ]
+    },
+    {
+      "region": "mc",
+      "name": "Región de Murcia",
+      "norms": [
+        {
+          "norm": "REG_MC",
+          "boe_id": "BOE-A-2011-10542"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260317T103941Z",
+      "amendments": [],
+      "params": [
+        "irpf.mc.deductions",
+        "irpf.mc.general_scale",
+        "irpf.mc.min_ascendants",
+        "irpf.mc.min_descendants",
+        "irpf.mc.min_disability",
+        "irpf.mc.min_taxpayer",
+        "irpf.mc.savings_scale"
+      ]
+    },
+    {
+      "region": "ri",
+      "name": "La Rioja",
+      "norms": [
+        {
+          "norm": "REG_RI",
+          "boe_id": "BOE-A-2017-13750"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20261029T133743Z",
+      "amendments": [],
+      "params": [
+        "irpf.ri.deductions",
+        "irpf.ri.general_scale",
+        "irpf.ri.min_ascendants",
+        "irpf.ri.min_descendants",
+        "irpf.ri.min_disability",
+        "irpf.ri.min_taxpayer",
+        "irpf.ri.savings_scale"
+      ]
+    },
+    {
+      "region": "vc",
+      "name": "Comunitat Valenciana",
+      "norms": [
+        {
+          "norm": "VC_L13_1997",
+          "boe_id": "BOE-A-1998-8202"
+        }
+      ],
+      "status": "unchanged",
+      "fecha_actualizacion": "20260918T105311Z",
+      "amendments": [],
+      "params": [
+        "irpf.vc.deductions",
+        "irpf.vc.general_scale",
+        "irpf.vc.min_ascendants",
+        "irpf.vc.min_descendants",
+        "irpf.vc.min_disability",
+        "irpf.vc.min_taxpayer",
+        "irpf.vc.savings_scale"
+      ]
+    }
+  ]
+}

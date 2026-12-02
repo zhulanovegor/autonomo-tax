@@ -1,0 +1,22 @@
+id: aeat-manual-2025-minimo-ej1-cantabria-individual
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 1 (Cantabria): tributación individual", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-1.html", locator: "Solución 1"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "cantabria"
+  tributacion: "individual"
+  contribuyente: 
+    edad: 57
+  hijos_convivientes_sin_rentas: 
+    - edad: 27
+      discapacidad_pct: 33
+    - edad: 22
+    - edad: 19
+  reparto_descendientes: "50%_cada_progenitor"
+expected:
+  minimo_personal_familiar_estatal: 11600
+  minimo_personal_familiar_autonomico: 11600
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 11.600 (estatal y autonómico) [don A.T.C. y doña M.P.S., cada uno]"
+notes: "Cantabria no ha legislado: autonómico = estatal. Descendientes 50% de 2.400+2.700+4.000 = 4.550; discapacidad hijo 1 50% s/3.000 = 1.500."
+skip_reason: null

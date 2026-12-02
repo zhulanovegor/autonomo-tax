@@ -1,0 +1,22 @@
+id: aeat-manual-2025-minimo-ej2-vc-conjunta-padre-con-hijos-menores
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 2 (Comunitat Valenciana): conjunta padre/madre con hijos menores", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-2.html", locator: "Solución 2"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "vc"
+  tributacion: "conjunta_monoparental_padre_con_hijos_menores"
+  hijos: 
+    - edad: 18
+      mayor_edad_fuera_unidad: true
+    - edad: 12
+    - edad: 6
+      rentas_capital_mobiliario: 4050
+  reparto_descendientes_hijos_sin_rentas_altas: "50%_cada_progenitor"
+  hijo_3_rentas_gt_1800: "100%_al_progenitor_de_la_unidad"
+expected:
+  minimo_personal_familiar_estatal: 12100
+  minimo_personal_familiar_autonomico: 13310
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 12.100 (estatal) | 13.310 (autonómico). ... no resulta aplicable la reducción de la base imponible de 2.150 euros anuales a que se refiere el artículo 84"
+notes: "Hijo 3 (6 años): 4.000 estatal / 4.400 autonómico íntegro. Hijos 1 y 2 al 50%. El otro progenitor tributa individualmente con 8.100 / 8.910 (apartado 3). Reducción 2.150 NO aplicable (conviven ambos padres)."
+skip_reason: null

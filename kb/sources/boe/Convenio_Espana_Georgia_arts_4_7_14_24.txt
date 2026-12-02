@@ -1,0 +1,40 @@
+source: BOE consolidated BOE-A-2011-9527, fetched 2026-12-02 via BOE open-data API
+
+## a4 (vigencia 20110701)
+Artículo 4. Residente.
+1. A los efectos de este Convenio, la expresión «residente de un Estado contratante» significa toda persona que, en virtud de la legislación de ese Estado, esté sujeta a imposición en el mismo por razón de su domicilio, residencia, sede de dirección o cualquier otro criterio de naturaleza análoga, incluyendo también a ese Estado y a sus subdivisiones políticas o entidades locales. Esta expresión no incluye, sin embargo, a las personas que estén sujetas a imposición en ese Estado exclusivamente por la renta que obtengan de fuentes situadas en el citado Estado, o por el patrimonio situado en el mismo.
+2. Cuando en virtud de las disposiciones del apartado 1 de este artículo una persona física sea residente de ambos Estados contratantes, su situación se resolverá de la siguiente manera:
+a) se la considerará residente exclusivamente del Estado donde tenga una vivienda permanente a su disposición; si tuviera una vivienda permanente a su disposición en ambos Estados, se la considerará residente exclusivamente del Estado con el que mantenga relaciones personales y económicas más estrechas (centro de intereses vitales);
+b) si no pudiera determinarse el Estado en el que dicha persona tiene el centro de sus intereses vitales, o si no tuviera una vivienda permanente a su disposición en ninguno de los Estados, se la considerará residente exclusivamente del Estado donde viva habitualmente;
+c) si viviera habitualmente en ambos Estados, o no lo hiciera en ninguno de ellos, se la considerará residente exclusivamente del Estado del que sea nacional;
+d) si fuera nacional de ambos Estados, o no lo fuera de ninguno de ellos, las autoridades competentes de los Estados contratantes resolverán el caso de común acuerdo.
+3. Cuando en virtud de las disposiciones del apartado 1 de este artículo una persona que no sea una persona física sea residente de ambos Estados contratantes, se considerará residente exclusivamente del Estado contratante en que se encuentre su sede de dirección efectiva.
+
+## a7 (vigencia 20110701)
+Artículo 7. Beneficios empresariales.
+1. Los beneficios de una empresa de un Estado contratante solamente pueden someterse a imposición en ese Estado, a no ser que la empresa realice su actividad en el otro Estado contratante por medio de un establecimiento permanente situado en él. Si la empresa realiza su actividad de dicha manera, los beneficios de la empresa pueden someterse a imposición en el otro Estado, pero sólo en la medida en que sean imputables a ese establecimiento permanente.
+2. Sin perjuicio de las disposiciones del apartado 3 de este artículo, cuando una empresa de un Estado contratante realice su actividad en el otro Estado contratante por medio de un establecimiento permanente situado en él, en cada Estado contratante se atribuirán a dicho establecimiento permanente los beneficios que el mismo hubiera podido obtener de ser una empresa distinta y separada que realizase las mismas o similares actividades, en las mismas o similares condiciones y tratase con total independencia con la empresa de la que es establecimiento permanente.
+3. Para la determinación del beneficio del establecimiento permanente se permitirá la deducción de los gastos realizados para los fines del establecimiento permanente, comprendidos los gastos de dirección y generales de administración para los mismos fines, tanto si se efectúan en el Estado contratante en que se encuentra el establecimiento permanente como en otra parte.
+4. No se atribuirán beneficios a un establecimiento permanente por razón de la simple compra de bienes o mercancías por ese establecimiento permanente para la empresa.
+5. A los efectos de los apartados anteriores, los beneficios imputables al establecimiento permanente se determinarán cada año por el mismo método, a no ser que existan motivos válidos y suficientes para proceder de otra forma.
+6. Cuando los beneficios comprendan rentas reguladas separadamente en otros artículos de este Convenio, las disposiciones de aquéllos no quedarán afectadas por las del presente artículo.
+
+## a1-6 (vigencia 20110701)
+Artículo 14. Servicios personales independientes.
+1. Las rentas obtenidas por una persona física que sea residente de un Estado contratante de la prestación de servicios profesionales u otras actividades de carácter independiente sólo pueden someterse a imposición en ese Estado, a no ser que esa persona disponga de manera habitual de una base fija en el otro Estado contratante para realizar sus actividades. Si dispone de dicha base fija, las rentas pueden someterse a imposición en el otro Estado, pero sólo en la medida en que sean imputables a dicha base fija.
+2. La expresión «servicios profesionales» comprende especialmente las actividades independientes de carácter científico, literario, artístico, educativo o pedagógico, así como las actividades independientes de médicos, abogados, ingenieros, arquitectos, odontólogos y contables.
+
+## a2-6 (vigencia 20110701)
+Artículo 24. Eliminación de la doble imposición.
+1.a) Cuando un residente de Georgia obtenga rentas o posea elementos patrimoniales que, con arreglo a las disposiciones del presente Convenio, puedan someterse a imposición en España, Georgia permitirá:
+i) la deducción del impuesto sobre la renta de ese residente por un importe igual al impuesto sobre la renta pagado en España;
+ii) la deducción del impuesto sobre el patrimonio de ese residente por un importe igual al impuesto sobre el patrimonio pagado en España;
+Sin embargo, en ambos casos, dicha deducción no podrá exceder de la parte del impuesto sobre la renta o del impuesto sobre el patrimonio, calculados antes de la deducción, correspondiente a la renta o al patrimonio que puedan someterse a imposición en España.
+b) Cuando con arreglo a cualquier disposición del presente Convenio las rentas obtenidas por un residente de Georgia, o el patrimonio que posea, estén exentos de impuestos en Georgia, Georgia podrá, no obstante, tomar en consideración las rentas o el patrimonio exentos para calcular el impuesto sobre el resto de las rentas o del patrimonio de ese residente.
+2. En España, la doble imposición se evitará bien de conformidad con las disposiciones de su legislación interna o conforme a las siguientes disposiciones, sujetas a la legislación interna española:
+a) Cuando un residente de España obtenga rentas o posea elementos patrimoniales que, con arreglo a las disposiciones del presente Convenio, puedan someterse a imposición en Georgia, España permitirá:
+i) la deducción del impuesto sobre la renta de ese residente por un importe igual al impuesto sobre la renta pagado en Georgia;
+ii) la deducción del impuesto sobre el patrimonio de ese residente por un importe igual al impuesto pagado en Georgia sobre esos elementos patrimoniales;
+iii) la deducción del impuesto sobre sociedades efectivamente pagado por la sociedad que reparte los dividendos, correspondiente a los beneficios con cargo a los cuales dichos dividendos se pagan, se concederá de acuerdo con la legislación interna de España.
+Sin embargo, dicha deducción no podrá exceder de la parte del impuesto sobre la renta o del impuesto sobre el patrimonio, calculados antes de la deducción, correspondiente a la renta o a los elementos patrimoniales que puedan someterse a imposición en Georgia.
+b) Cuando con arreglo a cualquier disposición del presente Convenio las rentas obtenidas por un residente de España, o el patrimonio que posea, estén exentos de impuestos en España, España podrá, no obstante, tomar en consideración las rentas o el patrimonio exentos para calcular el impuesto sobre el resto de las rentas o del patrimonio de ese residente.

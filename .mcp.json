@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "autonomo-tax": {
+      "command": "/bin/sh",
+      "args": ["-c", "PATH=\"/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$HOME/.cargo/bin:$PATH\"; exec uvx --from \"${CLAUDE_PLUGIN_ROOT}\" autonomo-tax-mcp"],
+      "env": {
+        "AUTONOMO_TAX_RULES_DIR": "${CLAUDE_PLUGIN_ROOT}/data/rules",
+        "AUTONOMO_TAX_KB_DIR": "${CLAUDE_PLUGIN_ROOT}/kb"
+      }
+    }
+  }
+}

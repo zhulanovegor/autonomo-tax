@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+profile.yaml
+*.local.*
+updater/state/*.json
+!updater/state/.gitkeep
+dist/

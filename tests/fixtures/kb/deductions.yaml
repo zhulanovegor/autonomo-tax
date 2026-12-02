@@ -1,0 +1,37 @@
+# FAKE TEST FIXTURE KB (not real advice)
+deductions:
+  - id: vehicle
+    item_ru: Автомобиль (машина, бензин)
+    item_es: Vehículo / coche y combustible
+    verdict: depends
+    share: 0.0
+    conditions: ["FAKE: afecto exclusivamente a la actividad"]
+    documents: ["factura"]
+    pitfalls: ["uso mixto no deducible"]
+    law: [{boe_id: BOE-FAKE-1, article: "art. 30 (fake)", url: "https://example.invalid/law", quote: "fake quote"}]
+    dgt: [{id: "V0000-00", date: "2020-01-01", summary_ru: "fake summary", url: "https://example.invalid/dgt"}]
+    updated: 2026-12-02
+  - id: gym
+    item_ru: Спортзал, фитнес
+    item_es: Gimnasio
+    verdict: "no"
+    share: 0.0
+    conditions: []
+    law: [{boe_id: BOE-FAKE-1, article: "art. 28 (fake)"}]
+    updated: 2026-12-02
+  - id: software
+    item_ru: Подписки на программы и ПО
+    item_es: Software y suscripciones
+    verdict: "yes"
+    share: 1.0
+    conditions: ["uso profesional"]
+    law: [{boe_id: BOE-FAKE-1, article: "art. 30 (fake)"}]
+    updated: 2026-12-02
+  - id: health_insurance
+    item_ru: Медицинская страховка
+    item_es: Seguro de salud
+    verdict: partial
+    share: 1.0
+    conditions: ["tope por persona"]
+    law: [{boe_id: BOE-FAKE-1, article: "art. 30.2.5a (fake)"}]
+    updated: 2026-12-02

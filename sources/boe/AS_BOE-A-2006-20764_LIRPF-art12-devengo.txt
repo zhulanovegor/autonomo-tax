@@ -1,0 +1,7 @@
+# Text extract of BOE-A-2006-20764 (Ley 35/2006 LIRPF), art. 12 (periodo impositivo y devengo). Source: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/texto/bloque/a12
+# Plain text, tags stripped, verbatim. Fetched 2026-12-02 (single version, in force since 2007-01-01).
+=== BLOCK a12 :: Artículo 12 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2006-20764/texto/bloque/a12
+--- VERSION fecha_vigencia=2007-01-01 publicada_en=BOE-A-2006-20764 (2006-11-29)
+Artículo 12. Regla general.
+1. El período impositivo será el año natural.
+2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.

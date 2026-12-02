@@ -1,0 +1,141 @@
+# Tracked norms, keyword lists and the norm-article -> data/rules param map.
+# The monitor only READS this file. Humans edit it when a new param id appears in
+# docs/CONTRACT.md or a new norm must be watched.
+
+norms:
+  LIRPF:
+    id: BOE-A-2006-20764
+    name: "Ley 35/2006 del IRPF"
+  RIRPF:
+    id: BOE-A-2007-6820
+    name: "Real Decreto 439/2007, Reglamento del IRPF"
+  LIVA:
+    id: BOE-A-1992-28740
+    name: "Ley 37/1992 del IVA"
+  RIVA:
+    id: BOE-A-1992-28925
+    name: "Real Decreto 1624/1992, Reglamento del IVA"
+  ETA:
+    id: BOE-A-2007-13409
+    name: "Ley 20/2007 del Estatuto del trabajo autonomo"
+  LGSS:
+    id: BOE-A-2015-11724
+    name: "RDL 8/2015, Ley General de la Seguridad Social"
+  LGT:
+    id: BOE-A-2003-23186
+    name: "Ley 58/2003 General Tributaria"
+  VC_L13_1997:
+    id: BOE-A-1998-8202
+    name: "Ley 13/1997 Comunitat Valenciana, tramo autonomico del IRPF"
+  RD1619_2012:
+    id: BOE-A-2012-14696
+    name: "Real Decreto 1619/2012, obligaciones de facturacion"
+
+# Regional tax laws of the 15 common-regime regions (docs/CONTRACT.md section 8). All ids resolve in the BOE consolidated-legislation
+# API (metadatos + analisis, verified 2026-12-02), also the ones with a regional prefix (BOA, BOC, BOCT, BOCL, BOCM).
+# The monitor watches each exactly like `norms` (state key REG_<CODE>) and maps changes to irpf.<region>.<suffix> params
+# (`regional_param_suffixes`; real data/rules ids irpf.<region>.* are added at run time). vc = VC_L13_1997 in `norms` (not watched twice).
+# A region without a state entry is baselined silently on its first run (no historic amendments are reported).
+# Not tracked on purpose: BOE-A-2025-16833 is Ley 8/2025 Cataluna "Estatuto de los municipios rurales" (not a tax law).
+regional_param_suffixes: [general_scale, savings_scale, min_taxpayer, min_descendants, min_ascendants, min_disability, deductions]
+regional_norms:
+  - {region: an, id: BOE-A-2021-17915, name: "Ley 5/2021 de Tributos Cedidos de la Comunidad Autonoma de Andalucia", region_name: "Andalucía"}
+  - {region: ar, id: BOA-d-2005-90006, name: "DLeg 1/2005 Aragon, texto refundido de tributos cedidos", region_name: "Aragón"}
+  - {region: as, id: BOE-A-2015-945, name: "DLeg 2/2014 Asturias, texto refundido en materia de tributos cedidos", region_name: "Principado de Asturias"}
+  - {region: ib, id: BOE-A-2014-6925, name: "DLeg 1/2014 Illes Balears, texto refundido en materia de tributos cedidos", region_name: "Illes Balears"}
+  - {region: cn, id: BOC-j-2009-90008, name: "DLeg 1/2009 Canarias, texto refundido de tributos cedidos", region_name: "Canarias"}
+  - {region: cb, id: BOCT-c-2008-90028, name: "DLeg 62/2008 Cantabria, texto refundido de tributos cedidos", region_name: "Cantabria"}
+  - {region: cl, id: BOCL-h-2013-90254, name: "DLeg 1/2013 Castilla y Leon, texto refundido de tributos cedidos", region_name: "Castilla y León"}
+  - {region: cm, id: BOE-A-2014-1368, name: "Ley 8/2013 Castilla-La Mancha, medidas tributarias", region_name: "Castilla-La Mancha"}
+  - {region: ct, id: BOE-A-2024-6951, name: "DLeg 1/2024 Cataluna, Codigo tributario de Cataluna (libro sexto)", region_name: "Cataluña"}
+  - {region: ct, id: BOE-A-2025-16833, name: "Ley 8/2025 Cataluna, Estatuto de los municipios rurales (art. 61: deduccion IRPF alquiler vivienda en municipio rural)", region_name: "Cataluña"}
+  - {region: ex, id: BOE-A-2018-8159, name: "DLeg 1/2018 Extremadura, texto refundido de tributos cedidos", region_name: "Extremadura"}
+  - {region: ga, id: BOE-A-2011-18161, name: "DLeg 1/2011 Galicia, texto refundido de tributos cedidos", region_name: "Galicia"}
+  - {region: md, id: BOCM-m-2010-90068, name: "DLeg 1/2010 Comunidad de Madrid, texto refundido de tributos cedidos", region_name: "Comunidad de Madrid"}
+  - {region: mc, id: BOE-A-2011-10542, name: "DLeg 1/2010 Region de Murcia, texto refundido de tributos cedidos", region_name: "Región de Murcia"}
+  - {region: ri, id: BOE-A-2017-13750, name: "Ley 10/2017 La Rioja, tributos cedidos", region_name: "La Rioja"}
+  - {region: vc, id: BOE-A-1998-8202, name: "Ley 13/1997 Comunitat Valenciana (tracked above as VC_L13_1997)", region_name: "Comunitat Valenciana"}
+
+# What a human should look at in kb/ when a norm without params changes.
+norm_notes:
+  RD1619_2012: "kb/topics (facturacion, VeriFactu) - no param ids, review KB text"
+  LGT: "kb/topics (plazos, sanciones, regularizacion) - review KB text"
+
+# BOE daily-journal keyword patterns (case/accent-insensitive regex on the item title).
+# strong=true: a hit counts towards exit code 10 in any section; strong=false: only in section I.
+journal_keywords:
+  - {label: "IRPF", pattern: "impuesto sobre la renta de las personas fisicas|\\birpf\\b", strong: true}
+  - {label: "autonomos", pattern: "trabajadores aut[oó]nomos|trabajo aut[oó]nomo|regimen especial de trabajadores", strong: true}
+  - {label: "IVA", pattern: "impuesto sobre el valor a[ñn]adido", strong: true}
+  - {label: "modelo 130/303/100/390", pattern: "\\bmodelos?\\s+(130|303|100|390)\\b", strong: true}
+  - {label: "estimacion objetiva", pattern: "estimaci[oó]n objetiva", strong: true}
+  - {label: "facturacion", pattern: "facturaci[oó]n", strong: true}
+  - {label: "cotizacion", pattern: "cotizaci[oó]n", strong: false}
+  - {label: "Real Decreto-ley", pattern: "real decreto-ley", strong: false}
+  - {label: "Ley General Tributaria", pattern: "ley general tributaria", strong: true}
+  - {label: "Seguridad Social (LGSS)", pattern: "ley general de la seguridad social", strong: true}
+
+journal_sections: ["1", "3", "T"]   # I, III, Tribunal Constitucional
+
+# DOGV (Comunitat Valenciana) title keywords, Spanish AND Valencian (accent-insensitive regex on the title).
+# "ley de presupuestos" only matches titles that ARE a budget law/decree-law (not "en virtud de la Ley de Presupuestos").
+# params: irpf.vc.* ids a human should re-check when the title matches.
+dogv_keywords:
+  - {label: "IRPF", pattern: "impuesto sobre la renta|impost sobre la renda|\\birpf\\b",
+     params: [irpf.vc.general_scale, irpf.vc.savings_scale, irpf.vc.min_taxpayer, irpf.vc.min_descendants, irpf.vc.min_ascendants, irpf.vc.min_disability, irpf.vc.deductions]}
+  - {label: "tramo autonomico", pattern: "tramo autonomico|tram autonomic|escala autonomica|escala autonomic|tarifa autonomica|tarifa autonomic",
+     params: [irpf.vc.general_scale, irpf.vc.savings_scale]}
+  - {label: "medidas fiscales", pattern: "medidas fiscales|mesures fiscals|medidas tributarias|mesures tributaries",
+     params: [irpf.vc.general_scale, irpf.vc.savings_scale, irpf.vc.min_taxpayer, irpf.vc.min_descendants, irpf.vc.min_ascendants, irpf.vc.min_disability, irpf.vc.deductions]}
+  - {label: "ley de presupuestos", pattern: "^(ley|llei|decreto[ -]ley|decret[ -]llei)\\b[^.]{0,80}\\b(presupuestos|pressupostos)\\b",
+     params: [irpf.vc.general_scale, irpf.vc.deductions]}
+  - {label: "tributos cedidos", pattern: "tributos cedidos|tributs cedits",
+     params: [irpf.vc.general_scale, irpf.vc.savings_scale, irpf.vc.deductions]}
+  - {label: "deduccion", pattern: "deduccion(es)?\\b|deduccio(ns)?\\b",
+     params: [irpf.vc.deductions]}
+
+dgt_keywords:
+  - "autónomo"
+  - "estimación directa"
+  - "gastos deducibles"
+  - "suministros vivienda"
+  - "inicio de actividad"
+
+# param_map: refs are "<NORM> art. N" | "<NORM> DA N" | "<NORM> DT N" | "<NORM>" (any change).
+# Article suffixes are written as in the BOE ("art. 38 ter", "art. 163 novovicies").
+param_map:
+  - {param: irpf.state.general_scale, refs: ["LIRPF art. 63"]}
+  - {param: irpf.state.savings_scale, refs: ["LIRPF art. 66"]}
+  - {param: irpf.state.min_taxpayer, refs: ["LIRPF art. 57"]}
+  - {param: irpf.state.min_descendants, refs: ["LIRPF art. 58"]}
+  - {param: irpf.state.min_ascendants, refs: ["LIRPF art. 59"]}
+  - {param: irpf.state.min_disability, refs: ["LIRPF art. 60"]}
+  - {param: irpf.state.joint_reduction_marriage, refs: ["LIRPF art. 84"]}
+  - {param: irpf.state.joint_reduction_single_parent, refs: ["LIRPF art. 84"]}
+  - {param: irpf.vc.general_scale, refs: ["VC_L13_1997", "LIRPF art. 74", "LIRPF art. 75"]}
+  - {param: irpf.vc.savings_scale, refs: ["LIRPF art. 76", "LIRPF art. 66"]}
+  - {param: irpf.vc.min_taxpayer, refs: ["VC_L13_1997", "LIRPF art. 56", "LIRPF art. 57"]}
+  - {param: irpf.vc.min_descendants, refs: ["VC_L13_1997", "LIRPF art. 56", "LIRPF art. 58"]}
+  - {param: irpf.vc.min_ascendants, refs: ["VC_L13_1997", "LIRPF art. 56", "LIRPF art. 59"]}
+  - {param: irpf.vc.min_disability, refs: ["VC_L13_1997", "LIRPF art. 56", "LIRPF art. 60"]}
+  - {param: irpf.vc.deductions, refs: ["VC_L13_1997"]}
+  - {param: activity.eds.difficult_expenses_pct, refs: ["RIRPF art. 30", "LIRPF art. 30", "LIRPF DA 67"]}
+  - {param: activity.eds.difficult_expenses_cap, refs: ["RIRPF art. 30", "LIRPF art. 30", "LIRPF DA 67"]}
+  - {param: activity.start_reduction_pct, refs: ["LIRPF art. 32"]}
+  - {param: activity.reduction_32_2, refs: ["LIRPF art. 32"]}
+  - {param: activity.supplies_home_office_pct, refs: ["LIRPF art. 30"]}
+  - {param: activity.health_insurance_cap, refs: ["LIRPF art. 30"]}
+  - {param: activity.dietas, refs: ["LIRPF art. 30", "RIRPF art. 9"]}
+  - {param: activity.m130.rate, refs: ["RIRPF art. 110", "LIRPF art. 101", "LIRPF DT 32"]}
+  - {param: activity.m130.deduction_110_3c, refs: ["RIRPF art. 110"]}
+  - {param: activity.m130.exemption_70pct_withholding, refs: ["RIRPF art. 109"]}
+  - {param: activity.withholding_professional, refs: ["LIRPF art. 101", "RIRPF art. 95"]}
+  - {param: reta.brackets, refs: ["LGSS art. 308", "LGSS art. 309"]}
+  - {param: reta.contribution_rate, refs: ["LGSS art. 308", "LGSS art. 309", "LGSS art. 313"]}
+  - {param: reta.generic_expense_deduction_pct, refs: ["LGSS art. 308"]}
+  - {param: reta.tarifa_plana, refs: ["ETA art. 38 ter", "LGSS art. 308"]}
+  - {param: iva.rates, refs: ["LIVA art. 90", "LIVA art. 91"]}
+  - {param: iva.place_of_supply_b2b_services, refs: ["LIVA art. 69"]}
+  - {param: iva.deduction_right_non_subject_exports, refs: ["LIVA art. 94"]}
+  - {param: iva.annual_regime_2027, refs: ["LIVA art. 163 novovicies", "LIVA art. 120", "RIVA art. 71"]}
+  - {param: calendar.deadlines, refs: ["RIVA art. 71", "RIRPF art. 112", "LGT art. 62"]}

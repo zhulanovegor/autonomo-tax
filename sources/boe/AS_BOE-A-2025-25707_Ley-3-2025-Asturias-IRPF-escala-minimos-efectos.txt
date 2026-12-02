@@ -1,0 +1,6 @@
+# Text extract of BOE-A-2025-25707 (Ley del Principado de Asturias 3/2025, de 19 de noviembre: preambulo 8 y disposicion final unica (entrada en vigor / aplicacion al ejercicio 2025)). Source: https://www.boe.es/buscar/act.php?id=BOE-A-2025-25707
+# Plain text of the daily-journal XML (https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-25707), tags stripped; only the passages relevant to IRPF and their effects/entry-into-force are kept, verbatim (BOE typography, incl. NBSP / em space).
+
+8. La ley consta de un único artículo, dividido en cuatro apartados, una disposición derogatoria, que afectaría a cuantas normas se opongan a lo establecido en la presente ley, y, por último, una disposición final, relativa a la entrada en vigor. Se plantea la entrada en vigor de la norma al día siguiente de su publicación en el «Boletín Oficial del Principado de Asturias» con el fin de que resulte de aplicación al presente ejercicio fiscal, lo que garantizará que los contribuyentes puedan beneficiarse de la rebaja de la tarifa y del incremento de los mínimos personales y familiares en su autoliquidación del ejercicio 2025.
+Disposición final única. Entrada en vigor.
+La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Principado de Asturias».

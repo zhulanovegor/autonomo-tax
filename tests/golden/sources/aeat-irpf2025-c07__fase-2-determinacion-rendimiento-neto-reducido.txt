@@ -1,0 +1,36 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-2-determinacion-rendimiento-neto-reducido.html
+
+ Fase 2ª. Determinación del rendimiento neto reducido
+Para determinar rendimiento neto reducido se aplicará sobre el rendimiento neto calculado de acuerdo con lo indicado en la Fase 1ª anterior las siguientes reducciones:
+A) Reducción por rendimientos con período de generación superior a dos años u obtenidos de forma notoriamente irregular
+Normativa: Arts. 32.1 Ley IRPF y 25 Reglamento IRPF 
+Sobre el rendimiento neto calculado podrá aplicarse cuando proceda esta reducción cuyos aspectos más destacados son los siguientes:
+1. Rendimientos a los que se aplica y porcentaje de reducción
+Se reducirán en un 30 por 100 los siguientes rendimientos:
+Rendimientos netos cuyo período de generación sea superior a dos años, siempre que se imputen a un único periodo impositivo.
+Rendimientos netos obtenidos de forma notoriamente irregular en el tiempo.
+Se consideran rendimientos de actividades económicas obtenidos de forma notoriamente irregular en el tiempo, exclusivamente, los siguientes, cuando se imputen en un único período impositivo:
+Subvenciones de capital para la adquisición de elementos del inmovilizado no amortizables.
+Indemnizaciones y ayudas por cese de actividades económicas.
+Premios literarios, artísticos o científicos que no gocen de exención en este impuesto. No se consideran premios, a estos efectos, las contraprestaciones económicas derivadas de la cesión de derechos de propiedad intelectual o industrial o que sustituyan a estas.
+Indemnizaciones percibidas en sustitución de derechos económicos de duración indefinida.
+2. Importe máximo del rendimiento al que se aplica la reducción
+La cuantía del rendimiento neto sobre la que se aplicará la reducción del 30 por 100 no podrá superar el importe de 300.000 euros anuales.
+En el caso de que se obtengan varios rendimientos irregulares de la misma naturaleza, y que su importe supere el límite de 300.000 euros de cuantía máxima sobre la que aplicar la reducción del 30 por 100, la reducción máxima se distribuirá proporcionalmente entre todos los rendimientos de esa naturaleza.
+Importante: no resultará de aplicación esta reducción a aquellos rendimientos que, aun cuando individualmente pudieran derivar de actuaciones desarrolladas a lo largo de un período que cumpliera los requisitos anteriormente indicados, procedan del ejercicio de una actividad económica que de forma regular o habitual obtenga este tipo de rendimientos.
+3. Rendimientos percibidos de forma fraccionada antes de 1 de enero de 2015: Régimen transitorio
+Normativa: Disposición transitoria vigésima quinta.3 Ley IRPF 
+Los rendimientos que se vinieran percibiendo de forma fraccionada con anterioridad a 1 de enero de 2015 con derecho a la aplicación de la reducción del artículo 32.1 de la Ley del IRPF en su redacción en vigor a 31 de diciembre de 2014, podrán aplicar la reducción actual del 30 por 100 con el límite de la base máxima de reducción de 300.000 euros, a cada una de las fracciones que se imputen a partir de 1 de enero de 2015, siempre que el cociente resultante de dividir el número de años de generación, computados de fecha a fecha, entre el número de períodos impositivos de fraccionamiento, sea superior a dos.
+No obstante, cuando se trate de rendimientos derivados de compromisos adquiridos con anterioridad a 1 de enero de 2015 que tuvieran previsto el inicio de su percepción de forma fraccionada en períodos impositivos que se inicien a partir de dicha fecha, la sustitución de la forma de percepción inicialmente acordada por su percepción en un único período impositivo no alterará el inicio del período de generación del rendimiento.
+B) Reducción por rendimientos acogidos al régimen especial “XXXVII Copa América Barcelona”
+Las personas físicas que adquieran la condición de contribuyentes por el IRPF como consecuencia de su desplazamiento a territorio español con motivo del acontecimiento “XXXVII Copa América Barcelona”, podrán aplicar una reducción del 65 por 100 sobre la cuantía neta de los rendimientos obtenidos de la entidad organizadora o de los equipos participantes en la “XXXVII Copa América Barcelona”, en la medida en que estén directamente relacionados con su participación en dicho acontecimiento.
+Importante: la reducción por rendimientos acogidos al régimen especial “XXXVII Copa América Barcelona” será de aplicación sobre el rendimiento neto previo de la actividad económica en método de estimación directa, una vez aplicada, en su caso, la reducción por rendimientos con período de generación superior a dos años u obtenidos de forma notoriamente irregular en el tiempo, comentada en la letra A) anterior.
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar

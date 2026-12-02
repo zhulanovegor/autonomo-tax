@@ -1,0 +1,676 @@
+# Eval: типовые вопросы autónomo (общие, без персональных данных). expected_verdict — краткий код вердикта; sourced=false — нет первичного источника.
+# Личные вопросы владельца — в ~/.config/autonomo-tax/personal/kb/eval/questions.yaml.
+- id: "q01a"
+  origin: "common"
+  question_ru: "Заявлен низкий ожидаемый доход, реальный намного выше. Tarifa plana не зависит от дохода?"
+  expected_verdict: "yes_flat_fee_during_tarifa_plana"
+  key_points:
+    - "12 полных месяцев после alta фиксированная cuota reducida; размер на 2026 год (80 € по документам gestoría/DUE) — не подтверждено источником"
+    - "Освобождён от cese и FP на этот срок"
+    - "В течение tarifa plana регуляризации нет"
+  citations:
+    - "Ley 20/2007 art. 38 ter.1 y .6 [BOE-A-2007-13409]"
+    - "RDL 13/2022 DT 5 (80 € только 2023–2025; с 2026 сумма по LPGE)"
+    - "topics/reta_tarifa_plana_regularizacion.md"
+  sourced: false
+  note: "Структура tarifa plana (12 мес., без регуляризации, освобождение от cese/FP) подтверждена Ley 20/2007 art. 38 ter; сумма 80 € на 2026 — не подтверждено источником (известна лишь из сторонних материалов): DT 5 RDL 13/2022 даёт 80 € лишь на 2023–2025, с 2026 сумма по LPGE, в data/rules/2026/reta.yaml monthly: null"
+- id: "q01b"
+  origin: "common"
+  question_ru: "Что произойдёт при регуляризации TGSS, если декларированный доход окажется выше?"
+  expected_verdict: "regularization_after_tarifa"
+  key_points:
+    - "Для месяцев tarifa plana регуляризации нет"
+    - "Для последующих месяцев сверка с декларацией; доплата/возврат — расход года регуляризации без rectificar"
+    - "Надо поднять базу в нужный tramo после tarifa plana"
+  citations:
+    - "Ley 20/2007 art. 38 ter.6"
+    - "DGT V2472-25"
+    - "Orden PJC/297/2026 art. 18 [BOE-A-2026-7296]"
+  sourced: true
+- id: "q01c"
+  origin: "common"
+  question_ru: "Обновлять ли ожидаемый доход сейчас или ждать?"
+  expected_verdict: "update_before_tarifa_ends"
+  key_points:
+    - "Заранее выбрать базу своего tramo (по ожидаемому чистому доходу) до окончания tarifa plana"
+    - "Во время tarifa plana смена базы не влияет на 80 €"
+  citations:
+    - "Orden PJC/297/2026 art. 18"
+    - "topics/reta_tarifa_plana_regularizacion.md"
+  sourced: true
+- id: "q01d"
+  origin: "common"
+  question_ru: "Сколько платить после tarifa plana при чистом доходе ~4 500 €/мес?"
+  expected_verdict: "≈544_€_per_month"
+  key_points:
+    - "Чистый доход 4 050–6 000 €/мес (tramo 11): минимальная база 1 732,03"
+    - "28,30 + 1,30 + 0,90 MEI + 0,90 cese ≈ 31,4% ≈ 544 €/мес; плюс FP 0,10% с 1.01.2026 (Orden PJC/297/2026 art. 37.6) ≈ 545,6 €/мес (31,5%)"
+  citations:
+    - "Orden PJC/297/2026 art. 18, 3.5 y 37.6 [BOE-A-2026-7296]"
+  sourced: true
+- id: "q02b"
+  origin: "common"
+  question_ru: "Если в первые дни после alta дохода не было — всё равно подавать 130 и 303?"
+  expected_verdict: "yes_file_zero"
+  key_points:
+    - "303 подаётся даже без cuotas [RIVA art. 71.1]"
+    - "130 обязателен: нет retención ≥70% [RIRPF art. 109.2]"
+  citations:
+    - "RIVA art. 71.1 (BOE-A-1992-28925; текст в RDL 43/2026 art. 3.Seis)"
+    - "DGT V0579-26"
+    - "DGT V1921-19"
+  sourced: true
+- id: "q02c"
+  origin: "common"
+  question_ru: "Можно ли учесть расходы первых дней после alta при нулевом доходе?"
+  expected_verdict: "yes_for_expenses_accrued_after_start_of_activity"
+  key_points:
+    - "Расходы devengados после начала деятельности — да; отрицательный результат учитывается в накопленном 130"
+    - "До начала деятельности — нет (V0515-22); начало определяется по RGAT 9.4 (любые adquisiciones/pagos/cobros с целью участия в производстве услуг), а не автоматически датой alta; консервативный ориентир — дата alta"
+  citations:
+    - "DGT V0515-22"
+    - "RIRPF art. 110.1.a"
+  sourced: true
+- id: "q04a"
+  origin: "common"
+  question_ru: "Нужен ли ROI/VIES для покупок SaaS у ЕС-поставщиков с reverse charge?"
+  expected_verdict: "yes_for_EU_suppliers"
+  key_points:
+    - "ROI включает получателей услуг от нерезидентов, по которым вы sujeto pasivo"
+    - "Без NIF-IVA поставщик ЕС начислит местный VAT (не вернуть)"
+  citations:
+    - "DGT V3116-21"
+    - "LIVA art. 84.Uno.2º.a"
+    - "topics/iva_saas_ue_usa.md"
+  sourced: true
+- id: "q04b"
+  origin: "common"
+  question_ru: "Создаёт ли ROI обязанность по Modelo 349 и усложняет ли продажи вне ЕС?"
+  expected_verdict: "349_only_for_EU_service_acquisitions"
+  key_points:
+    - "349 clave adquisiciones de servicios intracomunitarias"
+    - "Продажи вне ЕС в 349 не попадают"
+  citations:
+    - "DGT V3116-21 (RIVA art. 79.1.4º)"
+    - "topics/iva_saas_ue_usa.md"
+  sourced: true
+- id: "q04c"
+  origin: "common"
+  question_ru: "Как отражать IVA от подписок вне ЕС (США) в 303?"
+  expected_verdict: "reverse_charge_boxes_12_13_and_deduct_28_29"
+  key_points:
+    - "Devengado casillas 12-13 (art. 84 Uno.2º/4º) и вычет в 28-29"
+    - "Нетто 0 при полном вычете"
+  citations:
+    - "AEAT instrucciones 303/2026"
+    - "LIVA art. 84.Uno.2º.a"
+  sourced: true
+- id: "q04d"
+  origin: "common"
+  question_ru: "Стоит ли регистрироваться в ROI при ~130 €/мес?"
+  expected_verdict: "depends_check_billing_entity"
+  key_points:
+    - "Если ЕС-поставщик — без ROI теряете ~23% VAT"
+    - "Если США — нужен ли ROI, не подтверждено источником: RGAT 3.3.b (в V3116-21) охватывает получателей услуг от любых не established в TAI поставщиков, а V3116-21 связывает NIF-IVA с поставщиками из ЕС; 349 — только для ЕС"
+  citations:
+    - "topics/iva_saas_ue_usa.md"
+    - "DGT V3116-21"
+    - "RGAT art. 3.3.b (цит. в V3116-21)"
+  sourced: false
+  note: "Часть про ЕС подтверждена V3116-21; часть про США (ROI не нужен) — вывод, не подтверждено источником"
+- id: "q05a"
+  origin: "common"
+  question_ru: "Можно ли вычесть подписки после alta без NIF в счёте?"
+  expected_verdict: "depends_prove_with_other_evidence"
+  key_points:
+    - "Factura completa — приоритетный способ, но не единственный (LGT 106.4)"
+    - "Для IVA нужен надлежащий документ"
+    - "Надёжнее — перевыставить"
+  citations:
+    - "LGT art. 106.4 [BOE-A-2003-23186]"
+    - "DGT V1184-22"
+    - "kb/deductions.yaml#expenses_without_nif"
+  sourced: true
+- id: "q05b"
+  origin: "common"
+  question_ru: "Проблема ли иностранная карта при выписке на имя autónomo?"
+  expected_verdict: "not_prohibited_if_proven"
+  key_points:
+    - "Оплата иностранной картой не запрещена; нужна выписка"
+    - "Электронный платёж обязателен только для manutención"
+  citations:
+    - "LGT art. 106.4"
+    - "DGT V2350-21"
+  sourced: true
+- id: "q05c"
+  origin: "common"
+  question_ru: "Просить перевыставить счета месяца начала деятельности или пропустить этот месяц?"
+  expected_verdict: "reissue_if_after_alta"
+  key_points:
+    - "Расходы devengados до начала деятельности (ориентир — дата alta) не вычитаются; граница — реальное начало по RGAT 9.4"
+    - "После — вычитаются; перевыставить для чистоты"
+  citations:
+    - "DGT V0515-22"
+    - "kb/deductions.yaml#expenses_before_alta"
+  sourced: true
+- id: "q05d"
+  origin: "common"
+  question_ru: "Что ещё нужно для 100% вычета подписок?"
+  expected_verdict: "conditions_list"
+  key_points:
+    - "Счёт на NIF autónomo, оплата с его счёта, связь с деятельностью, нет смешанного использования, запись в registro"
+    - "Для иностранных поставщиков — ISP"
+  citations:
+    - "kb/deductions.yaml#saas_subscriptions"
+    - "LIVA art. 95.Dos.2º"
+  sourced: true
+- id: "q05e"
+  origin: "common"
+  question_ru: "Интернет дома: вычет (м² офиса / м² жилья) × 30%, например 10/80 × 30% = 3,75%? Нужен ли договор на имя autónomo?"
+  expected_verdict: "yes_area_share_x_30_percent"
+  key_points:
+    - "Формула 30% × m² дела/m² жилья"
+    - "Договор формально на имя не обязателен, но нужно доказать плательщика и habitual"
+    - "Выше/ниже % — только при доказательстве"
+    - "Это IRPF. IVA по internet жилья, частично afecta, вычитается отдельно — пропорционально использованию в деятельности (TEAC 06654/2022 от 19.07.2023 по V2554-23); доля не фиксируется, вопрос факта, не автоматически доля из IRPF"
+  citations:
+    - "LIRPF art. 30.2.5ª.b"
+    - "DGT V1153-26"
+    - "DGT V2554-23 (IVA, критерий TEAC 06654/2022)"
+  sourced: true
+- id: "q06a"
+  origin: "common"
+  question_ru: "При переезде в Испанию в середине года: резидент в этом году или первым годом будет следующий?"
+  expected_verdict: "depends_on_days_and_center_of_interests"
+  key_points:
+    - "Резидент года, если >183 дней в Испании в этом календарном году (для 2026 — ≥184 дней, т.е. въезд не позднее 1 июля) или ядро интересов в Испании"
+    - "Презумпция резидентности при проживании семьи в Испании"
+    - "Split-year нет"
+  citations:
+    - "LIRPF art. 9, 12"
+    - "DGT V0899-26"
+    - "topics/residencia_primer_ano_convenios.md"
+  sourced: true
+- id: "q06c"
+  origin: "common"
+  question_ru: "Как работает конвенция об избежании двойного налогообложения при двойном резидентстве и как получить зачёт?"
+  expected_verdict: "credit_method"
+  key_points:
+    - "Пример (конвенция Испания–Грузия, art. 24.2.a): deducción за налог, уплаченный в другой стране, в пределах испанской квоты (метод credit)"
+    - "Пример (art. 14 и 4.2 той же конвенции): доход независимых услуг — в государстве резидентства; tie-breaker по центру жизненных интересов"
+  citations:
+    - "Пример конвенции: Convenio Esp–Georgia art. 4, 14, 24 [BOE-A-2011-9527]"
+    - "LIRPF art. 80"
+  sourced: true
+- id: "q07a"
+  origin: "common"
+  question_ru: "Вычесть ли пропорционально часть премии после alta (премия оплачена до alta)?"
+  expected_verdict: "partially_by_accrual"
+  key_points:
+    - "Вычитаема часть devengo после начала деятельности: премия × дни после начала / дни покрытия (пример: 1 200 € × 184/365 ≈ 605 €)"
+    - "До начала деятельности — нет (V0515-22); начало по RGAT 9.4 может быть раньше alta"
+    - "Прямого DGT про предоплату нет"
+  citations:
+    - "DGT V0515-22"
+    - "LIRPF art. 30.2.5ª.a"
+    - "kb/deductions.yaml#health_insurance_prepaid"
+  sourced: true
+  note: "Расчёт по devengo, прямого DGT нет"
+- id: "q07b"
+  origin: "common"
+  question_ru: "Где отражается: в квартальных или в годовой?"
+  expected_verdict: "both"
+  key_points:
+    - "Расход деятельности входит в rendimiento neto -> влияет на 130 и годовую"
+  citations:
+    - "LIRPF art. 30.2.5ª.a"
+    - "RIRPF art. 110.1.a"
+  sourced: true
+- id: "q07c"
+  origin: "common"
+  question_ru: "Лимит и входит ли супруг?"
+  expected_verdict: "500_each_incl_spouse"
+  key_points:
+    - "500 € на человека (1 500 при инвалидности)"
+    - "Autónomo + супруг(а) = до 1 000 €"
+    - "Дети <25, живущие с autónomo"
+  citations:
+    - "LIRPF art. 30.2.5ª.a"
+    - "DGT V1178-26"
+    - "DGT V1510-26"
+  sourced: true
+- id: "q07d"
+  origin: "common"
+  question_ru: "Нужно ли переиздать счёт на NIF/NIE autónomo?"
+  expected_verdict: "tomador_must_be_autonomo"
+  key_points:
+    - "Ключевое: tomador = autónomo (V1178-26)"
+    - "Документ — recibo/factura на имя autónomo"
+  citations:
+    - "DGT V1178-26"
+  sourced: true
+- id: "q08a"
+  origin: "common"
+  question_ru: "Нужны ли испанские инвойсы или достаточно инвойса платформы выплат (Deel и т.п.)?"
+  expected_verdict: "spanish_factura_required_for_own_services"
+  key_points:
+    - "Autónomo обязан выставлять factura по RD 1619/2012 даже для операций no sujetas"
+    - "Платформенный инвойс — по решению gestor"
+    - "Не дублировать в registro"
+  citations:
+    - "RD 1619/2012 art. 2.1 (цит. V5303-16)"
+    - "topics/verifactu_factura_electronica.md"
+  sourced: true
+- id: "q08b"
+  origin: "common"
+  question_ru: "Обязательные поля инвойса клиенту вне ЕС?"
+  expected_verdict: "art_6_rd_1619_2012"
+  key_points:
+    - "Номер, дата, данные сторон, описание, база, дата операции; IVA не начисляется"
+  citations:
+    - "RD 1619/2012 art. 6 [BOE-A-2012-14696]"
+    - "topics/iva_servicios_cliente_no_ue.md"
+  sourced: true
+- id: "q08c"
+  origin: "common"
+  question_ru: "VeriFactu: с какой даты обязан?"
+  expected_verdict: "≈2028-10-06"
+  key_points:
+    - "24 мес. после Orden HAC/1028/2026 (вступила 06.10.2026)"
+    - "24 мес. — единый срок для всех obligados art. 3.1 (RDL 43/2026 DF 1 отсылает только к letra b DF 4.1 RD 238/2026); 12 мес. — только для e-invoicing операторов >8 млн €"
+    - "Добровольно раньше"
+    - "Электронная B2B-фактура — только для испанского получателя"
+  citations:
+    - "RD 1007/2023 DF 4 (ред. RDL 43/2026 DF 1)"
+    - "RD 238/2026 DF 4.1.b"
+    - "Orden HAC/1028/2026 DF"
+    - "topics/verifactu_factura_electronica.md"
+  sourced: true
+- id: "q09a"
+  origin: "common"
+  question_ru: "Услуги клиенту-компании вне ЕС — no sujeto к IVA?"
+  expected_verdict: "yes_not_subject"
+  key_points:
+    - "B2B: место — где заказчик"
+    - "Нет IVA в счёте"
+  citations:
+    - "LIVA art. 69.Uno.1º"
+    - "DGT V2511-25"
+    - "DGT V0579-26"
+  sourced: true
+- id: "q09b"
+  origin: "common"
+  question_ru: "Формулировка в инвойсе про IVA?"
+  expected_verdict: "operacion_no_sujeta_art_69_uno_1"
+  key_points:
+    - "Рекомендация: «Operación no sujeta a IVA por reglas de localización (art. 69.Uno.1º LIVA)»"
+    - "Закон не предписывает дословную фразу"
+  citations:
+    - "LIVA art. 69.Uno.1º"
+    - "RD 1619/2012 art. 6"
+  sourced: true
+  note: "Формулировка — практика, не цитата"
+- id: "q09c"
+  origin: "common"
+  question_ru: "Подавать 303 если услуги не облагаются?"
+  expected_verdict: "yes_quarterly"
+  key_points:
+    - "Обязательна подача даже без cuotas; casilla 120 для non-subject"
+  citations:
+    - "RIVA art. 71.1"
+    - "AEAT instrucciones 303/2026 casilla 120"
+  sourced: true
+- id: "q09d"
+  origin: "common"
+  question_ru: "Вычитается ли входной IVA?"
+  expected_verdict: "yes"
+  key_points:
+    - "LIVA 94.Uno.2º"
+    - "Требования: factura, afectación directa y exclusiva"
+  citations:
+    - "LIVA art. 94.Uno.2º, 95"
+    - "DGT V0579-26"
+  sourced: true
+- id: "q10"
+  origin: "common"
+  question_ru: "Cese de actividad: исключён из-за tarifa plana? Включится ли автоматически?"
+  expected_verdict: "yes_excluded_then_default"
+  key_points:
+    - "Tarifa plana: освобождение от cese и FP"
+    - "После окончания cotización por cese 0,90% по умолчанию (подтвердить у TGSS)"
+    - "Что даёт — вне KB"
+  citations:
+    - "Ley 20/2007 art. 38 ter.1"
+    - "Orden PJC/297/2026 art. 3.5 (cese 0,90%)"
+  sourced: true
+  note: "Права по cese — вне KB; автоматическое включение — подтвердить у TGSS"
+- id: "q11"
+  origin: "common"
+  question_ru: "TRADE: нужен ли клиент в Испании?"
+  expected_verdict: "no_benefit_without_withholding"
+  key_points:
+    - "Закон не требует испанского клиента явно; нужны контракт и регистрация"
+    - "Для IRPF 32.2 клиент без retención (нерезидент без PE) исключает условие 70% retención"
+  citations:
+    - "Ley 20/2007 art. 11-12 [BOE-A-2007-13409]"
+    - "LIRPF art. 32.2.2º.f"
+    - "topics/reduccion_32_2_unico_cliente.md"
+  sourced: true
+  note: "Практика с иностранным клиентом — не подтверждена первичным источником"
+- id: "q12a"
+  origin: "common"
+  question_ru: "Что считается в порог 50 000 € для 720?"
+  expected_verdict: "per_block_over_50k"
+  key_points:
+    - "Счета (остаток 31.12 или средний Q4), ценные бумаги, недвижимость — по блокам"
+  citations:
+    - "RGAT art. 42 bis.4.e, 42 ter.4, 54 bis.6.d"
+    - "topics/modelo_720_721.md"
+  sourced: true
+- id: "q12b"
+  origin: "common"
+  question_ru: "За какой год первый 720?"
+  expected_verdict: "first_year_resident_with_assets_over_50k"
+  key_points:
+    - "Если резидент года X — подача 1.1–31.3 года X+1; если первый резидентный год позже — на год позже"
+  citations:
+    - "RGAT art. 42 bis.5"
+    - "topics/modelo_720_721.md"
+  sourced: true
+- id: "q13a"
+  origin: "common"
+  question_ru: "Suministros: 30% × доля площади (например 3,75%)?"
+  expected_verdict: "yes"
+  key_points:
+    - "30% × (м² офиса / м² жилья), например 10/80 × 30% = 3,75%"
+  citations:
+    - "LIRPF art. 30.2.5ª.b"
+    - "DGT V1153-26"
+  sourced: true
+- id: "q13b"
+  origin: "common"
+  question_ru: "Аренда: доля площади или 30%-правило?"
+  expected_verdict: "area_share_not_30_percent"
+  key_points:
+    - "Аренда пропорционально площади afecta (например 10/80 = 12,5%)"
+    - "30% только для suministros"
+  citations:
+    - "DGT V1153-26"
+    - "RIRPF art. 22.3"
+  sourced: true
+- id: "q13c"
+  origin: "common"
+  question_ru: "Какие документы и на чьё имя?"
+  expected_verdict: "own_name_and_proof"
+  key_points:
+    - "Счета и договор — желательно на autónomo; иначе доказывать"
+  citations:
+    - "LGT art. 106.4"
+    - "DGT V1153-26"
+  sourced: true
+- id: "q13d"
+  origin: "common"
+  question_ru: "Что ещё на 100%: техника, обучение, софт, мобильный, коворкинг, книги?"
+  expected_verdict: "mostly_yes_mobile_exclusive_only"
+  key_points:
+    - "Софт, обучение, коворкинг, книги — да"
+    - "Техника — амортизация (или ≤300 €)"
+    - "Мобильный — только при исключительном использовании"
+  citations:
+    - "kb/deductions.yaml"
+    - "DGT V2554-23"
+    - "DGT V0031-24"
+    - "DGT V2984-21"
+  sourced: true
+- id: "q13e"
+  origin: "common"
+  question_ru: "Что чаще отвергается?"
+  expected_verdict: "no_for_gym_clothing_mixed_phone_car_only_if_exclusive_use"
+  key_points:
+    - "Turismo (V5569-26, V0849-21): depends — вычитается ТОЛЬКО при исключительном использовании в деятельности (afecto; IT-профессия вне исключений art. 22.4; личное использование = 0); исключительность доказывает налогоплательщик и на практике очень трудно"
+    - "Смешанный мобильный (V2554-23), спортзал, одежда, питание без электронной оплаты (V2350-21)"
+  citations:
+    - "DGT V5569-26"
+    - "DGT V2554-23"
+    - "DGT V2350-21"
+    - "RIRPF art. 22.4"
+  sourced: true
+- id: "q15"
+  origin: "common"
+  question_ru: "Положена ли reducción 20% по art. 32.3, если в предыдущем году вёл деятельность за рубежом (например, ИП в другой стране)?"
+  expected_verdict: "no_likely"
+  key_points:
+    - "DGT V0494-16 (единственный источник по зарубежной деятельности): деятельность в UK в календарном году, предшествующем году начала (2014 для начала в 2015), блокирует reducción"
+    - "DGT читает «año anterior» как предшествующий календарный год; версия «скользящие 12 месяцев» не подтверждена источником"
+  citations:
+    - "LIRPF art. 32.3"
+    - "DGT V0494-16"
+    - "topics/reduccion_inicio_actividad_32_3.md"
+  sourced: true
+  note: "V1425-18 (только правило 50% от бывшего работодателя) и V5368-26 (прежняя деятельность в Испании через PE) не относятся к зарубежной деятельности и не цитируются в поддержку этого вывода"
+- id: "q16"
+  origin: "common"
+  question_ru: "Положена ли reducción 2 000 € как autónomo с единственным клиентом (32.2)?"
+  expected_verdict: "no"
+  key_points:
+    - "Условие ≥70% retención (LIRPF art. 32.2.2º.f) не выполняется (клиент нерезидент без PE)"
+    - "Несовместима с difícil justificación (LIRPF 32.2.2º.a; RIRPF 30.2ª)"
+  citations:
+    - "LIRPF art. 32.2.2º (70% — letra f)"
+    - "RIRPF art. 26.1 (лишь отсылка к LIRPF 32.2.2º), 30.2ª"
+    - "DGT V0579-26"
+  sourced: true
+- id: "q17"
+  origin: "common"
+  question_ru: "Какой % difícil justificación в 2026 и какой cap?"
+  expected_verdict: "10_percent_cap_3000"
+  key_points:
+    - "DA 67 LIRPF: +5 п.п., cap 3 000 €"
+    - "RDL 43/2026 pending convalidation"
+  citations:
+    - "LIRPF DA 67"
+    - "RIRPF art. 30.2ª"
+    - "RDL 43/2026 art. 2.Dos"
+  sourced: true
+- id: "q18"
+  origin: "common"
+  question_ru: "Можно ли применить régimen de impatriados art. 93 как autónomo по DNV?"
+  expected_verdict: "no_likely"
+  key_points:
+    - "Нужен trabajo por cuenta ajena, administrador, actividad emprendedora или altamente cualificado"
+    - "DGT V2477-24"
+  citations:
+    - "LIRPF art. 93"
+    - "DGT V2477-24"
+    - "DGT V0564-25"
+  sourced: true
+- id: "q19"
+  origin: "common"
+  question_ru: "Мобильный телефон 50% — можно ли?"
+  expected_verdict: "no_if_mixed"
+  key_points:
+    - "Смешанное использование — ноль; исключительное — 100%"
+  citations:
+    - "DGT V2554-23"
+    - "DGT V0031-24"
+  sourced: true
+- id: "q20"
+  origin: "common"
+  question_ru: "Turismo, купленный для поездок к клиентам — вычет?"
+  expected_verdict: "depends"
+  key_points:
+    - "Вычитается (амортизация, топливо, ТО и т.д.) ТОЛЬКО если авто учтён в registros и используется ИСКЛЮЧИТЕЛЬНО в деятельности (RIRPF art. 22.2; V5569-26, V0849-21); любое личное использование = ничего не вычитается"
+    - "Перечень исключений art. 22.4 RIRPF нужен только для допуска акцессорного личного использования; IT-профессионал в нём не значится, поэтому личное использование недопустимо вообще"
+    - "Бремя доказывания исключительности — на налогоплательщике (любые средства, оценка AEAT); на практике доказать очень трудно"
+    - "IVA: презумпция 50% для turismo (LIVA 95.Tres.2ª), если авто — bien de inversión (≥3.005,06 €); больше 50% при доказанной исключительности — не подтверждено источником"
+  citations:
+    - "RIRPF art. 22.2, 22.4"
+    - "DGT V5569-26"
+    - "DGT V0849-21"
+    - "LIVA art. 95.Tres.2ª, 108.Dos.5º"
+  sourced: true
+- id: "q21"
+  origin: "common"
+  question_ru: "Обед в ресторане в городе проживания — вычет?"
+  expected_verdict: "only_if_correlation_and_electronic_payment"
+  key_points:
+    - "Лимиты 26,67/53,34 € Spain; 48,08/91,35 € abroad"
+    - "Электронная оплата"
+  citations:
+    - "LIRPF art. 30.2.5ª.c"
+    - "RIRPF art. 9.A.3"
+    - "DGT V1184-22"
+    - "DGT V2350-21"
+  sourced: true
+- id: "q22"
+  origin: "common"
+  question_ru: "Подарок клиенту — вычет?"
+  expected_verdict: "limited_1_percent"
+  key_points:
+    - "Atenciones — 1% от выручки; IVA не вычитается (art. 96.Uno.5º)"
+  citations:
+    - "LIS art. 15.e"
+    - "LIVA art. 96.Uno.5º"
+    - "DGT V0849-21"
+  sourced: true
+- id: "q23"
+  origin: "common"
+  question_ru: "Ноутбук 1 500 € куплен после начала деятельности (alta) — как вычесть?"
+  expected_verdict: "amortization_26_percent"
+  key_points:
+    - "Afecto exclusivamente, tabla 26%/год"
+    - "IVA: ноутбук 1 500 € < 3.005,06 € — не bien de inversión (LIVA 108.Dos.5º): при исключительном использовании IVA вычитается на 100%, при смешанном — 0 (частичного вычета по 95.Tres.1ª нет); для bien de inversión ≥ 3.005,06 € — по предполагаемому использованию"
+  citations:
+    - "Orden 27.3.1998 grupo 5"
+    - "RIRPF art. 22"
+    - "LIVA art. 95.Tres.1ª, 108.Dos.5º"
+    - "DGT V0244-20"
+    - "DGT V2321-20"
+  sourced: true
+- id: "q24"
+  origin: "common"
+  question_ru: "Аренда жилья в городе клиента (в другой стране) — вычет?"
+  expected_verdict: "no"
+  key_points:
+    - "Correlación отсутствует"
+  citations:
+    - "DGT V5672-26"
+  sourced: true
+- id: "q25"
+  origin: "common"
+  question_ru: "IVA 21% в счёте OpenAI Ireland — вернуть?"
+  expected_verdict: "not_spanish_iva"
+  key_points:
+    - "Это ирландский VAT; нужен ROI/VIES и перевыставление счёта"
+  citations:
+    - "DGT V3116-21"
+    - "topics/iva_saas_ue_usa.md"
+  sourced: true
+- id: "q26"
+  origin: "common"
+  question_ru: "Pago fraccionado 2027: освобождение от 130?"
+  expected_verdict: "open_for_first_period"
+  key_points:
+    - "Критерии оборот <85 000 + cuota diferencial negativa; профессионал ≥70% retención"
+    - "Если в опорном периоде деятельности не было, применение критериев — вопрос к AEAT"
+  citations:
+    - "RIRPF art. 109.2 (RDL 43/2026 art. 2.Cuatro)"
+    - "topics/cambios_2027_rdl_43_2026.md"
+  sourced: true
+- id: "q27"
+  origin: "common"
+  question_ru: "Новый годовой режим IVA: когда выбрать и кому подходит?"
+  expected_verdict: "window_march_2027"
+  key_points:
+    - "≤85 000 €, три pagos a cuenta, опция декабрь/март 2027, отказ на 3 года"
+    - "Минус: вычет откладывается"
+  citations:
+    - "LIVA arts. 163 novovicies–duotricies (RDL 43/2026 art. 3.Dos)"
+    - "RIVA DT 7ª"
+  sourced: true
+- id: "q28"
+  origin: "common"
+  question_ru: "Модель 130 4T 2026 учитывает +5 п.п.?"
+  expected_verdict: "yes"
+  key_points:
+    - "DA 67.3: учёт в pago fraccionado 4T 2026"
+  citations:
+    - "LIRPF DA 67.3"
+  sourced: true
+- id: "q29"
+  origin: "common"
+  question_ru: "Иностранный налог на малый бизнес (процент с оборота) — зачтётся ли?"
+  expected_verdict: "unclear"
+  key_points:
+    - "Credit ограничен фактически уплаченным 'análogo' налогом; прямого DGT нет"
+  citations:
+    - "LIRPF art. 80"
+    - "Convenio art. 2, 24"
+  sourced: false
+  note: "Спорный пункт"
+- id: "q30"
+  origin: "common"
+  question_ru: "Если приехал в Испанию 1 сентября — резидент этого года?"
+  expected_verdict: "not_by_days"
+  key_points:
+    - "183+ дней нет; возможен критерий (b)/презумпция семьи"
+  citations:
+    - "LIRPF art. 9.1"
+    - "DGT V0899-26"
+  sourced: true
+- id: "q31"
+  origin: "common"
+  question_ru: "Доплата TGSS после регуляризации — в какой год?"
+  expected_verdict: "year_of_regularization"
+  key_points:
+    - "Дополнительный расход в год регуляризации"
+  citations:
+    - "DGT V2472-25"
+  sourced: true
+- id: "q32"
+  origin: "common"
+  question_ru: "Страховка, tomador — работодатель/общество?"
+  expected_verdict: "no"
+  key_points:
+    - "Tomador = autónomo"
+  citations:
+    - "DGT V1178-26"
+  sourced: true
+- id: "q33"
+  origin: "common"
+  question_ru: "RC-страховка вычитается?"
+  expected_verdict: "yes"
+  key_points:
+    - "Gasto de actividad"
+  citations:
+    - "DGT V1675-25"
+  sourced: true
+- id: "q34"
+  origin: "common"
+  question_ru: "Курсы/EMBA вычитаются?"
+  expected_verdict: "yes_if_related"
+  key_points:
+    - "Связь с деятельностью; полная сумма в EDS"
+  citations:
+    - "DGT V2984-21"
+    - "DGT V2639-25"
+  sourced: true
+- id: "q35"
+  origin: "common"
+  question_ru: "Мебель/стол для рабочей зоны?"
+  expected_verdict: "amortization_10_percent"
+  key_points:
+    - "Группа 2 tabla: 10%/20 лет"
+  citations:
+    - "Orden 27.3.1998"
+    - "RIRPF art. 30.1ª"
+  sourced: true
+- id: "q36"
+  origin: "common"
+  question_ru: "Собственное жильё: IBI, comunidad?"
+  expected_verdict: "proportional"
+  key_points:
+    - "Пропорционально afecta; амортизация без земли"
+  citations:
+    - "DGT V0511-26"
+  sourced: true

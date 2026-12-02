@@ -1,0 +1,1195 @@
+# Каталог расходов IT-autónomo (EDS, общий режим IRPF). Генерируется вручную; DGT-id проверены по PETETE, выдержки в kb/sources/dgt/.
+# verdict: yes|partial|no|depends
+- id: "saas_subscriptions"
+  item_ru: "Подписки на софт/SaaS для работы (IDE, Todoist, Notion и т.п.)"
+  item_es: "Suscripciones de software/SaaS profesional"
+  verdict: "yes"
+  share: "100% если используется только для деятельности"
+  conditions:
+    - "Сервис нужен для деятельности (принцип correlación ingresos-gastos, art. 28 LIRPF -> art. 10.3 y 15 LIS)"
+    - "Счёт выписан на имя/NIF autónomo, оплата с его карты/счёта"
+    - "Смешанное личное использование (личный ChatGPT, личный Todoist) -> делите или не берите: смешанное использование не даёт IVA-вычета (LIVA art. 95.Dos.2º)"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+    - "Если проверка: контракт/ToS с названием юрлица-поставщика (ЕС/не ЕС)"
+  pitfalls:
+    - "Счета без NIF и на иностранную карту до/после начала деятельности: см. items 'expenses_without_nif', 'expenses_before_alta'"
+    - "IVA: см. Si el proveedor está en la UE o fuera: servicio recibido de empresario no establecido -> inversión del sujeto pasivo (LIVA art. 84.Uno.2º.a); ver topics/iva_saas_ue_usa.md"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 10.3"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 84.Uno.2º.a"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95.Dos"
+    - boe_id: "BOE-A-2012-14696"
+      article: "art. 6"
+  dgt:
+    - id: "V3116-21"
+      date: "2021-12-14"
+      summary_ru: "Онлайн-ПО с обслуживанием = prestación de servicios; localiza в España (69.Uno.1º), inversión del sujeto pasivo 84.Uno.2º; ROI и 349 для получателя"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V3116-21"
+  updated: "2026-12-02"
+- id: "ai_tools"
+  item_ru: "AI-инструменты (ChatGPT, Claude, Copilot, Cursor)"
+  item_es: "Herramientas de IA"
+  verdict: "yes"
+  share: "100% если для работы; личный аккаунт = доказать разделение"
+  conditions:
+    - "Аккаунт Pro/Team используется для разработки"
+    - "Желательно отдельный бизнес-аккаунт с биллингом на NIF"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Один аккаунт для семьи/личных вещей -> риск отказа по смешанному использованию"
+    - "Уточнить юрлицо-эмитент счёта: «OpenAI Ireland = ЕС; Anthropic/OpenAI US = не ЕС» — эмпирическое наблюдение, не подтверждено источником; решает юрлицо, указанное в самом счёте"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 84.Uno.2º.a"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95.Dos.2º"
+  dgt:
+    - id: "V3116-21"
+      date: "2021-12-14"
+      summary_ru: "Онлайн-ПО = услуга, reverse charge у получателя"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V3116-21"
+  updated: "2026-12-02"
+- id: "software_iva_reverse_charge"
+  item_ru: "НДС (IVA) по софту от иностранных поставщиков (reverse charge)"
+  item_es: "IVA en suscripciones de proveedores UE / no UE"
+  verdict: "yes"
+  share: "IVA: 100% вычитается если расход вычитаем и привязан к деятельности"
+  conditions:
+    - "Поставщик не из Испании -> счёт без IVA; вы сами начисляете IVA 21% и тут же вычитаете (303: casillas 10-11 для ЕС / 12-13 не ЕС и вычет 28-29 / 36-37)"
+    - "Для ЕС-поставщиков нужен ROI (иначе они начислят местный VAT) и Modelo 349 clave I (получатель услуг)"
+    - "Для поставщиков вне ЕС (США и др.): самоначисление IVA (ISP, LIVA 84.Uno.2º.a) обязательно. Нужен ли для этого ROI — спорно: RGAT art. 3.3.b (цитата в V3116-21) включает в ROI получателей услуг от ЛЮБЫХ поставщиков, не established в TAI, по которым получатель — sujeto pasivo, без ограничения ЕС; но сама V3116-21 связывает NIF-IVA с поставщиками из Comunidad. Утверждение «для не-ЕС ROI не нужен» — не подтверждено источником; консервативно считать ROI нужным, 349 — только для ЕС-поставщиков (RIVA 79.1.4º)"
+  documents:
+    - "Счета поставщиков с указанием юрлица и страны"
+    - "Записи в libros registro IVA (recibidas)"
+  pitfalls:
+    - "Если местный VAT всё же начислен (ирландский 23%) — это не испанский IVA, вычесть нельзя, только вернуть через 360 или просить перевыставить с VAT-ID"
+    - "В 2027 при опции annual regime IVA (RDL 43/2026) сальдо 303 откладывается до годовой декларации"
+  law:
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 69.Uno.1º"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 84.Uno.2º.a"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 94.Uno"
+    - boe_id: "BOE-A-2012-14696"
+      article: "art. 6.1.m"
+  dgt:
+    - id: "V3116-21"
+      date: "2021-12-14"
+      summary_ru: "ROI для получателей услуг от нерезидентов с ISP; declaración recapitulativa (349) для adquisiciones intracomunitarias de servicios"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V3116-21"
+    - id: "V5303-16"
+      date: "2016-12-14"
+      summary_ru: "Для услуг от поставщика, установленного в другом государстве-члене ЕС (в консультации: Польша, Италия, Великобритания на 2016), формат счёта определяется нормами его государства (Directiva 2006/112), не RD 1619/2012; для поставщиков из США (не ЕС) — не подтверждено источником. Там же: factura обязательна и для операций no sujetas (RD 1619/2012 art. 2.1)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5303-16"
+  updated: "2026-12-02"
+- id: "laptop"
+  item_ru: "Ноутбук/компьютер"
+  item_es: "Ordenador portátil"
+  verdict: "partial"
+  share: "Амортизация 26%/год (макс. 10 лет); при цене ≤300 € — свободная амортизация (LIS 12.3.e) — применимость в EDS не подтверждена источником"
+  conditions:
+    - "Должен быть afecto: использоваться только для деятельности или личное использование accesorio y notoriamente irrelevante (RIRPF art. 22.2-22.4: только в нерабочие часы)"
+    - "Внесён в libro de bienes de inversión"
+    - "Амортизация по Tabla simplificada: группа 5 'Equipos para tratamiento de la información' 26% макс. (Orden 27.3.1998)"
+    - "IVA, смешанное использование: не вычитается ни в какой мере (LIVA 95.Dos.2º), КРОМЕ bien de inversión — тогда пропорционально предполагаемому использованию (LIVA 95.Tres.1ª; V0244-20)"
+    - "Порог bien de inversión: LIVA art. 108.Dos.5º — любой bien со стоимостью приобретения < 3.005,06 € НЕ является bien de inversión. Следствие: ноутбук дешевле 3.005,06 € при смешанном использовании = 0 IVA (нет частичного вычета по 95.Tres.1ª; V0244-20, V1606-26 для телефона); при исключительном использовании в деятельности — 100% IVA; ≥ 3.005,06 € и смешанное использование — частичный вычет по предполагаемому использованию с последующей регуляризацией (95.Tres.3ª)"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+    - "Registro de bienes de inversión"
+  pitfalls:
+    - "Если ноутбук семейный/личный — DGT: смешанное использование = не afecto"
+    - "Покупка до начала деятельности не даёт расхода в IRPF (V0515-22); можно афицировать с valor de afectación (RIRPF art. 23.1). Граница — реальное начало деятельности (RGAT 9.4), а не обязательно дата alta: см. expenses_before_alta"
+    - "Свободная амортизация ≤300 € (LIS 12.3.e) в EDS: применимость не подтверждена источником (RIRPF 30.1ª: таблица + нормы ERD; прямого DGT не найдено)"
+  law:
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 23.1"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 30.1ª"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 12.3.e"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95.Tres.1ª"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 108.Dos.5º"
+  dgt:
+    - id: "V0244-20"
+      date: "2020-02-04"
+      summary_ru: "Компьютер: вычет через амортизацию, в EDS по упрощённой таблице; для IVA без вычета при смешанном использовании, кроме случая bien de inversión (LIVA 108: порог 3.005,06 €) — тогда по предполагаемому использованию"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0244-20"
+    - id: "V2321-20"
+      date: "2020-07-07"
+      summary_ru: "База амортизации = цена + расходы до ввода в эксплуатацию за вычетом остаточной стоимости"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2321-20"
+  updated: "2026-12-02"
+- id: "monitor_peripherals"
+  item_ru: "Монитор, клавиатура, мышь, веб-камера"
+  item_es: "Monitor y periféricos"
+  verdict: "partial"
+  share: "Амортизация 26% (группа 5) или 10% (мебель, группа 2); ≤300 € за единицу — свободная амортизация (LIS 12.3.e) — применимость в EDS не подтверждена источником"
+  conditions:
+    - "Те же условия afectación, что у ноутбука"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Каждую единицу считать отдельно для порога 300 €"
+  law:
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 30.1ª"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 12.3.e"
+  dgt: []
+  updated: "2026-12-02"
+- id: "small_equipment_lt300"
+  item_ru: "Мелкая техника/расходники ≤300 € за единицу"
+  item_es: "Elementos de escaso valor"
+  verdict: "depends"
+  share: "100% в год покупки (libertad de amortización) — до 25 000 €/год"
+  conditions:
+    - "LIS art. 12.3.e: новые элементы ≤300 € списываются свободно, лимит 25 000 €/год"
+    - "Применимость в modalidad simplificada — не подтверждено источником: RIRPF 30.1ª отсылает к tabla + normas ERD (LIS), DGT прямого ответа не найдено -> консервативно амортизировать по таблице или подтвердить у gestor"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Не дробить один актив на части чтобы уложиться в 300 €"
+  law:
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 12.3.e"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 30.1ª"
+  dgt: []
+  updated: "2026-12-02"
+- id: "mobile_phone_line"
+  item_ru: "Мобильный телефон и тариф"
+  item_es: "Teléfono móvil y línea"
+  verdict: "partial"
+  share: "100% только при исключительном использовании в деятельности; смешанное = 0%"
+  conditions:
+    - "DGT: линия вычитается только если используется исключительно в деятельности"
+    - "Аппарат — через амортизацию (valor de afectación, если был куплен раньше)"
+    - "Наличие личного телефона/линии само по себе не доказывает исключительность"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+    - "Отдельный контракт на 2-ю линию/eSIM только для работы"
+  pitfalls:
+    - "Распространённый совет '50% на мобильный' противоречит DGT: смешанное использование = ничего"
+    - "Для связи дома через 30%-правило идёт telefonía del hogar (fijo), см. home_internet"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.b"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22.2"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95.Dos.2º"
+  dgt:
+    - id: "V2554-23"
+      date: "2023-09-25"
+      summary_ru: "Линия мобильного, используемая и лично и профессионально: вычитать нельзя вообще"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2554-23"
+    - id: "V0031-24"
+      date: "2024-02-13"
+      summary_ru: "Линия и аппарат вычитаемы, если используются исключительно в деятельности; аппарат через амортизацию"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0031-24"
+    - id: "V1606-26"
+      date: "2026-06-17"
+      summary_ru: "Телефон, афицированный позже, амортизируется по valor de afectación; наличие личного телефона не доказывает исключительность"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1606-26"
+  updated: "2026-12-02"
+- id: "home_internet"
+  item_ru: "Интернет и стационарный телефон дома"
+  item_es: "Internet de la vivienda habitual"
+  verdict: "partial"
+  share: "IRPF: (м² офиса / м² жилья) × 30%; пример: 10 из 80 м² → 10/80 × 30% = 3,75%. IVA: пропорционально фактическому использованию в деятельности (отдельное правило, НЕ 30%; см. условия)"
+  conditions:
+    - "Vivienda habitual частично afecta к деятельности (пример: 10 из 80 м² = 12,5% afectación)"
+    - "Правило art. 30.2.5ª.b (IRPF): 30% × пропорция площади, либо доказанный другой % (выше или ниже)"
+    - "IVA (вычет входного НДС) — отдельная от IRPF проверка. По критерию TEAC (resolución 06654/2022 от 19.07.2023, recurso en unificación de criterio, LIVA 95.Cuatro в свете арт. 168 и 168 bis Directiva 2006/112), принятому DGT в V2554-23: cuotas IVA по suministros жилья, частично afecta к деятельности, вычитаются пропорционально использованию жилья в деятельности (V2554-23 прямо называет «gasto de internet vinculado a su vivienda»). Это изменение прежнего критерия DGT (раньше — 0 по LIVA 95.Dos.2º)"
+    - "Какая именно пропорция: ни TEAC, ни DGT её не фиксируют — «de forma proporcional a su utilización» (вопрос факта, доказывается налогоплательщиком; Gestión/Inspección AEAT оценивают доказательства). Доля площади (в примере 12,5%) — разумный ориентир, но как обязательная формула источником не подтверждена; 30% из LIRPF к IVA не применяется"
+    - "Исключение: мобильная линия — по IVA 0 в любой доле (V2554-23), т.к. это не suministro недвижимости"
+    - "Договор не обязан быть на имя autónomo в тексте закона, но доказывать нужно, что он плательщик и жильё — его habitual (договор на супруга/в совместной аренде — риск)"
+  documents:
+    - "Счета оператора"
+    - "Документ о площадях (nota simple/escritura/договор аренды с m²)"
+    - "Платёж со счёта autónomo"
+  pitfalls:
+    - "Не 15%! Для suministros в IRPF закон даёт 30% × долю, а не долю; IVA по ним — отдельный расчёт пропорционально использованию (не автоматически 3,75% из примера)"
+    - "Вычет IVA по internet/suministros требует тех же условий, что и любой вычет: factura completa, запись в libro registro, afectación parcial жилья доказана (вопрос факта)"
+    - "Доказательство повышенного % требует объективных данных (счётчики/использование)"
+    - "Если договор на супруга(у) — спросить gestor; по праву вычет принадлежит тому, кто несёт расход и ведёт деятельность"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.b"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22.3"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95 (Uno, Dos.2º, Cuatro; критерий TEAC 06654/2022)"
+  dgt:
+    - id: "V1153-26"
+      date: "2026-05-20"
+      summary_ru: "Suministros (agua, gas, electricidad, telefonía, Internet) = 30% × m² afectos/m² totales, salvo prueba de otro %"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1153-26"
+    - id: "V2554-23"
+      date: "2023-09-25"
+      summary_ru: "IRPF: internet жилья — 30% × м² (LIRPF 30.2.5ª.b) + imputación temporal, registro y justificación. IVA: по критерию TEAC 06654/2022 (19.07.2023) cuotas по suministros (в т.ч. internet) жилья, частично afecta, вычитаются пропорционально использованию в деятельности; мобильная линия при смешанном использовании — 0"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2554-23"
+  updated: "2026-12-02"
+- id: "home_utilities"
+  item_ru: "Электричество, вода, газ дома"
+  item_es: "Suministros de la vivienda"
+  verdict: "partial"
+  share: "IRPF: (м² офиса / м² жилья) × 30% (пример: 10/80 × 30% = 3,75%). IVA: пропорционально использованию в деятельности (см. home_internet)"
+  conditions:
+    - "Те же условия, что для internet"
+    - "IVA по agua/luz/gas жилья, частично afecta: вычитается пропорционально использованию в деятельности — TEAC resolución 06654/2022 (19.07.2023), на который опирается V2554-23; доля не фиксируется (вопрос факта, бремя доказывания на налогоплательщике); 30% из IRPF к IVA не применяется"
+    - "Начисление по devengo в периоде деятельности: счета, покрывающие период до начала деятельности (ориентир — дата alta; см. expenses_before_alta), делить по дням"
+  documents:
+    - "Счета (luz, agua, gas) желательно с NIF autónomo"
+    - "Оплата со своего счёта"
+  pitfalls:
+    - "Счёт за период, частично до начала деятельности: брать только дни после начала (ориентир — дата alta, см. expenses_before_alta)"
+    - "Condominium/comunidad — отдельно, как расходы жилья (см. home_ibi_community)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.b"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95 (критерий TEAC 06654/2022)"
+  dgt:
+    - id: "V1153-26"
+      date: "2026-05-20"
+      summary_ru: "Suministros 30% × доля площади; требования imputación temporal, registro y justificación"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1153-26"
+    - id: "V2554-23"
+      date: "2023-09-25"
+      summary_ru: "IVA по suministros жилья (agua, luz, gas, internet), частично afecta к деятельности: вычет пропорционально использованию (критерий TEAC 06654/2022 от 19.07.2023)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2554-23"
+  updated: "2026-12-02"
+- id: "home_rent"
+  item_ru: "Аренда жилья, где есть рабочая зона"
+  item_es: "Alquiler de la vivienda habitual parcialmente afecta"
+  verdict: "partial"
+  share: "Доля площади afecta: м² офиса / м² жилья (пример: 10/80 = 12,5%; НЕ 30%)"
+  conditions:
+    - "Вычет пропорционален части жилья, afecta a la actividad (art. 22 RIRPF): зона должна быть susceptible de aprovechamiento separado e independiente"
+    - "30%-правило относится только к suministros, не к аренде"
+    - "Аренда на имя autónomo; если арендатор — супруг/оба: вычитать свою долю/долю, которую фактически платит и доказывает autónomo"
+  documents:
+    - "Договор аренды с метражом"
+    - "Рецибо/переводы со своего счёта"
+    - "Фактуры арендодателя если он empresario (IVA/retención 19% модели 115 если арендодатель — юрлицо/профессионал и аренда inmueble afecto)"
+  pitfalls:
+    - "Retención 19% и Modelo 115: если арендодатель, сдающий local/inmueble afecto, юр.лицо или ведёт деятельность — вы обязаны удерживать; для аренды жилья под частичный офис это вопрос для gestor (не найдено DGT)"
+    - "Договор должен позволять использовать часть жилья под деятельность (arrendador consent)"
+    - "Аренда жилья в другом городе у клиента — не вычитается (V5672-26)"
+  law:
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22.3"
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 29.2"
+  dgt:
+    - id: "V1153-26"
+      date: "2026-05-20"
+      summary_ru: "Аренда вычитается пропорционально части жилья, афицированной к деятельности (без 30%)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1153-26"
+    - id: "V5672-26"
+      date: "2026-09-30"
+      summary_ru: "Жильё только для проживания (рядом с клиентом) не вычитается — нет correlación"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5672-26"
+  updated: "2026-12-02"
+- id: "home_ibi_community"
+  item_ru: "IBI, comunidad, tasa de basuras, seguro hogar (если жильё в собственности)"
+  item_es: "Gastos de titularidad de la vivienda afecta"
+  verdict: "partial"
+  share: "Пропорционально afecta (м² офиса / м² жилья); приобретение: амортизация без стоимости земли"
+  conditions:
+    - "Только если жильё ваше (propiedad); при аренде этих расходов у вас нет"
+    - "DGT: IBI, intereses, tasa de basuras, comunidad, seguro RC de la vivienda — пропорционально"
+  documents:
+    - "Рецибо IBI/comunidad с оплатой"
+    - "Escritura для valor suelo/construcción"
+  pitfalls:
+    - "Афицировать собственную вижу нужно осознанно: при продаже влияет на ganancia (3 года, LIRPF 28.3)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.3"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22"
+  dgt:
+    - id: "V0511-26"
+      date: "2026-03-05"
+      summary_ru: "Пропорционально afecta: амортизация (без земли), IBI, intereses, tasa de basuras, comunidad, seguro RC"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0511-26"
+  updated: "2026-12-02"
+- id: "home_furniture_desk"
+  item_ru: "Рабочий стол, кресло, мебель для офиса"
+  item_es: "Mobiliario de oficina"
+  verdict: "partial"
+  share: "Амортизация 10%/год (группа 2, макс. 20 лет); ≤300 € — LIS 12.3.e (применимость в EDS не подтверждена источником)"
+  conditions:
+    - "Должна стоять в рабочей зоне (12 м²) и использоваться для деятельности"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Мебель для всей квартиры не вычитается"
+  law:
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 30.1ª"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 12.3.e"
+  dgt: []
+  updated: "2026-12-02"
+- id: "coworking"
+  item_ru: "Коворкинг/аренда рабочего места"
+  item_es: "Coworking"
+  verdict: "yes"
+  share: "100% если фактическое использование для деятельности"
+  conditions:
+    - "Услуга аренды рабочего места = расход деятельности"
+    - "IVA 21% вычитается"
+    - "Если использую и домашний офис — разумно не дублировать с 12 м²"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Виртуальный офис (адрес) — расход, но не доказывает рабочее место"
+    - "Коворкинг при домашнем офисе: объяснить (смешанный подход допустим)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 94.Uno"
+  dgt: []
+  updated: "2026-12-02"
+- id: "training_courses"
+  item_ru: "Курсы, воркшопы, онлайн-обучение по профессии"
+  item_es: "Formación"
+  verdict: "yes"
+  share: "100% если связано с деятельностью"
+  conditions:
+    - "Курс должен быть связан с получаемым доходом (вопрос факта; DGT не оценивает)"
+    - "В EDS вычитается полная сумма, подтверждённая оригиналом factura"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Master/общее образование, не связанное с ИТ-услугами — риск; ещё сильнее — язык/хобби"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt:
+    - id: "V2984-21"
+      date: "2021-11-24"
+      summary_ru: "Расходы на курс вычитаемы полностью в EDS, если он связан с деятельностью; доказывание — вопрос факта"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2984-21"
+    - id: "V2639-25"
+      date: "2025-12-23"
+      summary_ru: "То же для EMBA/master; нужна factura и запись в libro registro"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2639-25"
+  updated: "2026-12-02"
+- id: "conferences_travel"
+  item_ru: "Конференции и поездки на них (билеты, отель, участие)"
+  item_es: "Congresos y viajes profesionales"
+  verdict: "yes"
+  share: "100% билет+отель; питание — по правилам manutención"
+  conditions:
+    - "Связь с деятельностью"
+    - "Питание: только establecimientos de restauración y hostelería, электронная оплата, лимиты art. 9 RIRPF"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+    - "Программа/регистрация конференции"
+  pitfalls:
+    - "Личные дни в поездке — не вычитаются"
+    - "Поездка к клиенту за рубеж: билеты и отель вычитаемы, питание по лимитам за рубежом"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.c"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 9"
+  dgt: []
+  updated: "2026-12-02"
+- id: "books_professional"
+  item_ru: "Профессиональные книги, подписки (O'Reilly, журналы)"
+  item_es: "Libros y publicaciones profesionales"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Профессиональная тематика"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Книги общего интереса — риск"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "gestoria_fee"
+  item_ru: "Услуги gestoría (онлайн-gestoría, бухгалтер)"
+  item_es: "Gestoría/asesoría fiscal"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Услуга по деятельности (подписка на онлайн-gestoría)"
+    - "Если пакет включает личную Renta — выделять часть, относящуюся к IRPF personal не к деятельности"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Если клиент возмещает подписку, расход вычитаем только в части, которую autónomo реально несёт (иначе возмещение — доход)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 94.Uno.1º"
+  dgt: []
+  updated: "2026-12-02"
+- id: "bank_fees"
+  item_ru: "Комиссии банка, Wise/платёжных платформ, платёжные комиссии"
+  item_es: "Comisiones bancarias"
+  verdict: "yes"
+  share: "100% по счёту деятельности"
+  conditions:
+    - "Комиссия по счёту, используемому для деятельности"
+  documents:
+    - "Выписка банка"
+    - "Расчёт комиссий платформы (Wise и т.п.)"
+  pitfalls:
+    - "Банковские услуги обычно освобождены от IVA (нет вычета)"
+    - "Счёт смешанный (личный) — выделять"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 20.Uno.18º"
+  dgt: []
+  updated: "2026-12-02"
+- id: "fx_differences"
+  item_ru: "Курсовые разницы, FX-комиссии при оплате в валюте"
+  item_es: "Diferencias de cambio y comisiones FX"
+  verdict: "depends"
+  share: "Вычитаются/облагаются как расход/доход деятельности (LIS art. 15/ plan contable)"
+  conditions:
+    - "Валютный доход (AED/USD): ingresos и gastos переводить по курсу devengo"
+    - "Курсовые разницы между devengo и cobro — доход/расход деятельности (ПГК), но для EDS практический подход: считать по cash"
+  documents:
+    - "Выписки, курс ECB на дату операции"
+  pitfalls:
+    - "Не путать с ganancias patrimoniales на валютном счёте"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 11"
+  dgt: []
+  updated: "2026-12-02"
+- id: "reta_cuota"
+  item_ru: "Взносы RETA (cuota de autónomos)"
+  item_es: "Cotizaciones a la Seguridad Social (RETA)"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Cotizaciones del propio autónomo — gasto deducible en EDS"
+    - "Регуляризация TGSS (дополнительный платёж/возврат) учитывается в году регуляризации, без rectificar предыдущую декларацию"
+  documents:
+    - "Recibos TGSS (adeudo)"
+  pitfalls:
+    - "Tarifa plana: вычитаемая сумма = та, что фактически платите. Сумма «80 €/мес» на 2026 год не закреплена ни одним найденным актом (80 € — только 2023–2025 по DT 5 RDL 13/2022; с 2026 сумму определяет LPGE): не подтверждено источником"
+    - "Дополнительная cuota после регуляризации — в год регуляризации"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-2007-13409"
+      article: "art. 38 ter"
+  dgt:
+    - id: "V2472-25"
+      date: "2025-12-11"
+      summary_ru: "Доплата/возврат по регуляризации RETA относится к году регуляризации; gasto deducible/минус расхода, без rectificación"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2472-25"
+  updated: "2026-12-02"
+- id: "health_insurance"
+  item_ru: "Частная медицинская страховка (сам autónomo, супруг(а), дети <25 вместе с ним)"
+  item_es: "Seguro de enfermedad"
+  verdict: "partial"
+  share: "До 500 €/год на человека (1 500 € при инвалидности): autónomo + супруг(а) = до 1 000 €"
+  conditions:
+    - "Cónyuge e hijos <25 que convivan — включены (art. 30.2.5ª.a)"
+    - "Tomador de la póliza должен быть сам autónomo (DGT V1178-26: в казусе tomador — sociedad, вычет отказан). Что tomador = супруг тоже не даёт вычета — вывод по аналогии, не подтверждено источником"
+    - "Дети ≥25 или не живущие с autónomo — не включаются (V1510-26)"
+  documents:
+    - "Póliza con tomador = autónomo, recibos/justificante de pago"
+    - "Factura/recibo на ваше имя"
+  pitfalls:
+    - "Страховка, оплаченная до начала деятельности: только devengo после начала (ориентир — дата alta; см. health_insurance_prepaid, expenses_before_alta)"
+    - "Лимит применяется за каждый год отдельно"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.a"
+  dgt:
+    - id: "V1178-26"
+      date: "2026-05-20"
+      summary_ru: "Вычитаются премии за себя, супруга и детей <25 до 500 €/чел; tomador должен быть autónomo"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1178-26"
+    - id: "V1510-26"
+      date: "2026-06-12"
+      summary_ru: "Дети — только <25 и совместно живущие"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1510-26"
+  updated: "2026-12-02"
+- id: "health_insurance_prepaid"
+  item_ru: "Страховка, оплаченная до начала деятельности, покрытие после начала"
+  item_es: "Seguro pagado antes del alta"
+  verdict: "depends"
+  share: "Пропорционально дням покрытия после начала деятельности: премия × дни после начала / дни покрытия. Пример: годовая премия 1 200 € (покрытие 1.01–31.12), начало 1.07 → 1 200 × 184/365 ≈ 605 € за год начала"
+  conditions:
+    - "IRPF: расходы по devengo (art. 11 LIS): гасится по периоду покрытия; часть до начала деятельности — не вычитаема (V0515-22: gastos devengados до inicio no deducibles). Граница = реальное начало по RGAT 9.4 (может быть раньше даты alta) — расчёт берётся от alta как консервативного ориентира"
+    - "Вычитаемая часть проверяется на лимит 500 €/чел (1 000 € для двух человек); остаток покрытия относится к следующему году"
+    - "Прямого DGT по предоплате annual premium нет — расчёт по devengo, стоит спросить gestor"
+  documents:
+    - "Recibo/póliza (tomador = вы), подтверждение оплаты"
+    - "Расчёт по дням"
+  pitfalls:
+    - "Нельзя вычесть всю годовую премию в год начала, если часть покрытия приходится на период до начала деятельности"
+    - "Включать в периодизацию: статья 30.2.5ª.a только про лимит, не про момент"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.a"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 11.1"
+  dgt:
+    - id: "V0515-22"
+      date: "2022-03-14"
+      summary_ru: "Расходы, devengados до начала деятельности, не вычитаемы в IRPF"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0515-22"
+  updated: "2026-12-02"
+- id: "rc_insurance"
+  item_ru: "Страхование профессиональной ответственности (RC)"
+  item_es: "Seguro de responsabilidad civil profesional"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Связь с деятельностью"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "IVA: страхование освобождено (нет вычета)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt:
+    - id: "V1675-25"
+      date: "2025-09-16"
+      summary_ru: "Премии по seguro RC — gasto de actividad económica, даже после прекращения (казус: архитектор после cese; подтверждает общий принцип, не особенности нового autónomo)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1675-25"
+  updated: "2026-12-02"
+- id: "meals_dietas"
+  item_ru: "Питание в ресторанах (manutención del propio autónomo)"
+  item_es: "Gastos de manutención"
+  verdict: "partial"
+  share: "В пределах: Испания 26,67 €/день без ночёвки, 53,34 € с ночёвкой; за рубежом 48,08 / 91,35 €"
+  conditions:
+    - "Establecimiento de restauración y hostelería"
+    - "Оплата электронными средствами (карта/Bizum/и т.п.)"
+    - "Расход incurrido en el desarrollo de la actividad (correlación); обычный рабочий день дома — не доказательство"
+    - "Лимиты art. 9.A.3 RIRPF"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+    - "Чек/factura ресторана с NIF"
+  pitfalls:
+    - "Еда в городе проживания в обычный день не принимается автоматически (V1184-22)"
+    - "Платёж наличными — не вычитается (V2350-21)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.5ª.c"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 9.A.3"
+  dgt:
+    - id: "V1184-22"
+      date: "2022-05-26"
+      summary_ru: "Manutención вычитается только при correlación con ingresos, restauración/hostelería и electronic payment"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1184-22"
+    - id: "V2350-21"
+      date: "2021-08-18"
+      summary_ru: "Обязательна электронная оплата; наличные не проходят"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2350-21"
+  updated: "2026-12-02"
+- id: "client_meals_entertainment"
+  item_ru: "Обеды/встречи с клиентами (atenciones)"
+  item_es: "Atenciones a clientes"
+  verdict: "partial"
+  share: "В пределах 1% importe neto cifra de negocios (LIS 15.e)"
+  conditions:
+    - "Должны быть exigidos por la actividad"
+    - "Лимит 1% от чистой выручки года"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "IVA на bienes o servicios destinados a atenciones a clientes НЕ вычитается (LIVA art. 96.Uno.5º), даже если расход IRPF принят"
+  law:
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 15.e"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 96.Uno.5º"
+  dgt:
+    - id: "V0849-21"
+      date: "2021-04-12"
+      summary_ru: "Обеды с клиентами вычитаемы при correlación и в пределах 1% от выручки (LIS 15)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0849-21"
+  updated: "2026-12-02"
+- id: "travel_transport"
+  item_ru: "Транспорт/отели/такси в рабочих поездках"
+  item_es: "Gastos de viaje"
+  verdict: "yes"
+  share: "100% за поездки к клиентам/мероприятиям"
+  conditions:
+    - "Доказать рабочую цель"
+    - "Билеты на имя autónomo"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Дорога от дома до обычного места работы дома не относится"
+    - "Жильё рядом с клиентом для проживания — нет (V5672-26)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt:
+    - id: "V5672-26"
+      date: "2026-09-30"
+      summary_ru: "Аренда жилья в другом городе у клиента не вычитается: нет correlación"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5672-26"
+  updated: "2026-12-02"
+- id: "car_turismo"
+  item_ru: "Автомобиль (покупка, лизинг, бензин, страховка)"
+  item_es: "Vehículo turismo"
+  verdict: "depends"
+  share: "IRPF: 100% расходов на авто (амортизация, топливо/электричество, ТО, страховка, паркинг и т.д.) ТОЛЬКО если turismo afecto исключительно к деятельности; при любом личном использовании — 0% (частичного вычета нет)"
+  conditions:
+    - "Вычет любого расхода по turismo требует, чтобы он был elemento afecto (RIRPF art. 22; LIRPF art. 29): учтён в libro de bienes de inversión/registros деятельности И используется исключительно в деятельности (V5569-26, V0849-21)"
+    - "Если turismo используется и для личных нужд — он НЕ afecto и вычесть нельзя НИЧЕГО (V5569-26: «no se podrá deducir gasto alguno»); афицирование части авто невозможно — индивидуально неделимый элемент (RIRPF 22.3)"
+    - "Исключение art. 22.4 RIRPF (допустим «акцессорный и notoriamente irrelevante» личный use в нерабочие часы) для turismo НЕ действует, кроме перечня: mixtos para mercancías, transporte de viajeros, enseñanza de conductores, representantes/agentes comerciales, cesión de uso habitual y onerosa. IT-профессионал в перечень НЕ входит — поэтому личное использование не допускается вообще"
+    - "Бремя доказывания исключительности — на налогоплательщике; допустимы любые средства доказывания (LGT 105-106), заранее какие именно — DGT не определяет; оценивают Gestión/Inspección AEAT (V5569-26). Наличие другого авто для личных нужд само по себе исключительность не доказывает (V0849-21)"
+    - "IVA: LIVA 95.Tres.2ª — для turismo (bien de inversión) презюмируется afectación в 50% (исключения 100% — mixtos para mercancías, transporte de viajeros, autoescuelas, fabricantes, representantes comerciales, vigilancia — IT не входит); регуляризация при ином реальном использовании (95.Tres.3ª). Применяется только если авто — bien de inversión (стоимость ≥ 3.005,06 €, LIVA 108.Dos.5º). Можно ли вычесть больше 50% при доказанном исключительном использовании — не подтверждено источником (в KB нет ни DGT, ни TEAC)"
+  documents:
+    - "Запись авто в libro de bienes de inversión/registros деятельности; ficha técnica и permiso de circulación на имя autónomo"
+    - "Доказательства исключительного использования (journal поездок к клиентам, отсутствие иного использования) — их набор определяет не DGT, а инспекция"
+  pitfalls:
+    - "Практически: доказать ИСКЛЮЧИТЕЛЬНОЕ использование turismo для IT-деятельности очень трудно (нет «рабочих/нерабочих» часов, tolerancia 22.4 не действует); при споре инспекция исходит из личного использования, поэтому реалистичный сценарий — вычета нет"
+    - "Блоги 'делите 50%' — для IRPF не работает: для turismo либо 100% (исключительное использование), либо 0%; 50% — только презумпция IVA (95.Tres.2ª)"
+    - "Мото/скутер/ciclomotores — те же правила art. 22.4"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 29.2"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22.2"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 22.4"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95.Tres.2ª"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 108.Dos.5º"
+  dgt:
+    - id: "V5569-26"
+      date: "2026-09-16"
+      summary_ru: "Turismo, зарегистрированный в libros и используемый ИСКЛЮЧИТЕЛЬНО в деятельности (фисиотерапевт, авто с логотипом), — elemento afecto: расходы (амортизация, топливо, peajes, ТО) вычитаемы; если авто используется и для личных целей — не afecto, ничего не вычитается; профессия вне исключений art. 22.4; доказательство — любые средства, оценка за AEAT"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5569-26"
+    - id: "V0849-21"
+      date: "2021-04-12"
+      summary_ru: "Агент по страхованию: авто, используемое исключительно в деятельности и учтённое в registros, афицировано (вне исключений 22.4 нужна исключительность); наличие другого авто для личных нужд исключительность не доказывает"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0849-21"
+  updated: "2026-12-02"
+- id: "clothing"
+  item_ru: "Одежда (в т.ч. 'рабочая')"
+  item_es: "Ropa"
+  verdict: "no"
+  share: "0%"
+  conditions:
+    - "Только специальная защитная форма/униформа с логотипом"
+  documents: []
+  pitfalls:
+    - "Обычная одежда личная"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "gym"
+  item_ru: "Спортзал, фитнес"
+  item_es: "Gimnasio"
+  verdict: "no"
+  share: "0%"
+  conditions:
+    - "Личный расход"
+  documents: []
+  pitfalls:
+    - "Корпоративные программы wellness — только если работодатель/сотрудники (не для autónomo)"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "gifts_clients"
+  item_ru: "Подарки клиентам"
+  item_es: "Obsequios a clientes"
+  verdict: "partial"
+  share: "В пределах 1% чистой выручки (atenciones)"
+  conditions:
+    - "Должны быть связаны с деятельностью и документально подтверждены"
+    - "Донативы — не вычитаются (LIS 15.e)"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Подарок клиенту за рубежом: проверить local rules; IVA на подарки"
+  law:
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 15.e"
+  dgt:
+    - id: "V0849-21"
+      date: "2021-04-12"
+      summary_ru: "Atenciones con clientes: 1% de la cifra de negocios"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0849-21"
+  updated: "2026-12-02"
+- id: "marketing_ads"
+  item_ru: "Реклама, сайт, SEO, визитки"
+  item_es: "Publicidad y marketing"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Связь с деятельностью"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Google/Meta Ads — поставщик Ireland (ЕС): reverse charge + ROI"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 84.Uno.2º.a"
+  dgt: []
+  updated: "2026-12-02"
+- id: "domain_hosting_cloud"
+  item_ru: "Домен, хостинг, облако (AWS, Vercel, GitHub)"
+  item_es: "Dominio, hosting y cloud"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Нужны для деятельности"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Поставщики из ЕС/США: reverse charge; ROI для ЕС"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 84.Uno.2º.a"
+  dgt:
+    - id: "V3116-21"
+      date: "2021-12-14"
+      summary_ru: "Онлайн-услуги и ПО = услуги; reverse charge"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V3116-21"
+  updated: "2026-12-02"
+- id: "office_supplies"
+  item_ru: "Канцелярия, принтер, картриджи"
+  item_es: "Material de oficina"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Для деятельности"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Принтер — как bien de inversión: амортизация или ≤300 €"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt:
+    - id: "V0849-21"
+      date: "2021-04-12"
+      summary_ru: "Renting сканера/принтера: если арендное расходование финансовое — амортизация по таблице; иначе gasto"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0849-21"
+  updated: "2026-12-02"
+- id: "expenses_before_alta"
+  item_ru: "Расходы с датой devengo ДО начала деятельности (ориентир: дата alta)"
+  item_es: "Gastos anteriores al inicio de actividad"
+  verdict: "no"
+  share: "0% в IRPF по расходам, devengados ДО начала деятельности; IVA возможен вычет cuotas soportadas до начала при доказанном намерении"
+  conditions:
+    - "IRPF: gastos devengados до начала деятельности не вычитаются (V0515-22)"
+    - "Граница — РЕАЛЬНОЕ начало деятельности, а не дата alta в 036: по RGAT art. 9.4 (цитируется в V0515-22) начало считается с момента, когда осуществляются любые entregas, prestaciones или adquisiciones de bienes o servicios, cobros o pagos либо наём персонала с целью участия в производстве или распределении товаров/услуг. Alta должна быть подана ДО начала (RGAT 9.4, 1-й абзац), поэтому начало может предшествовать alta (подготовительные акты: покупки для деятельности, первые платежи/cobros)"
+    - "Что это значит для расходов до даты alta: (1) расходы, devengados до реального начала, не вычитаются; (2) если подготовительные акты сами образуют начало по RGAT 9.4, расходы после этого момента могут быть расходами деятельности даже до даты alta — но тогда деятельность фактически началась раньше alta (риск: alta подана с опозданием, надо согласовать дату у gestor и документировать). KB как консервативный ориентир использует дату alta и первые инвойс/платёж; перенос начала назад — только по решению gestor и с доказательствами, источником не подтверждено, что DGT/AEAT примут конкретную дату"
+    - "IVA: cuotas soportadas до начала можно вычесть (LIVA 111-113) при подтверждении намерения объективными элементами; подача 036 — индикатор намерения"
+  documents:
+    - "Фактуры на имя autónomo с NIF для IVA"
+  pitfalls:
+    - "Расходы по зарубежной деятельности до переезда относятся к ней (если autónomo — резидент Испании за этот год, они часть мировой renta)"
+  law:
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 94.Uno"
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 11.1"
+  dgt:
+    - id: "V0515-22"
+      date: "2022-03-14"
+      summary_ru: "Gastos devengados до inicio de actividad no deducibles (в казусе — расходы до declaración censal de alta и до начала); начало определяется по RGAT 9.4 (любые adquisiciones/pagos/cobros с целью участия в производстве услуг), не обязательно датой alta; IVA soportado до начала deducible conforme arts. 111-113 LIVA"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0515-22"
+  updated: "2026-12-02"
+- id: "expenses_without_nif"
+  item_ru: "Счета без NIF/на иностранный адрес/оплата иностранной картой"
+  item_es: "Facturas sin NIF; pago con tarjeta extranjera"
+  verdict: "depends"
+  share: "Вычитаемо если расход реален и доказан; IVA — только по правильной factura"
+  conditions:
+    - "Закон: расход подтверждается factura completa; но factura не privileged evidence — можно доказывать иначе (LGT 106.4)"
+    - "Оплата иностранной картой сама по себе не запрещена; нужна выписка на имя autónomo"
+    - "Для IVA (ISP) всё равно нужен записанный документ"
+  documents:
+    - "Выписка карты на имя autónomo"
+    - "Просьба к поставщику перевыставить счёт с данными autónomo"
+  pitfalls:
+    - "Безопасно: перевыставить; не нужно ждать — но пропускать месяц начала не обязательно, если расходы devengados после начала деятельности (ориентир — дата alta; см. expenses_before_alta)"
+  law:
+    - boe_id: "BOE-A-2003-23186"
+      article: "art. 106.4"
+    - boe_id: "BOE-A-2012-14696"
+      article: "art. 6"
+  dgt:
+    - id: "V1184-22"
+      date: "2022-05-26"
+      summary_ru: "Factura — приоритетный, но не privileged способ доказывания; расходы должны быть justificados"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1184-22"
+  updated: "2026-12-02"
+- id: "expenses_spouse_name"
+  item_ru: "Расходы, оплаченные/оформленные на супруга"
+  item_es: "Gastos a nombre del cónyuge"
+  verdict: "depends"
+  share: "Вычитает тот, кто несёт расход и ведёт деятельность"
+  conditions:
+    - "Общий счёт/gananciales: можно доказать; документы лучше на autónomo"
+    - "Исключение: art. 30.2.3ª (cesión de bienes cónyuge) — не для общих"
+  documents:
+    - "Договоры/счета на autónomo"
+    - "Доказательство платежа со своего счёта"
+  pitfalls:
+    - "Страховка с tomador=супруг: вычет не подтверждён — V1178-26 решала случай tomador = sociedad; для супруга вывод по аналогии, не подтверждено источником"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.3ª"
+  dgt:
+    - id: "V1178-26"
+      date: "2026-05-20"
+      summary_ru: "Tomador должен быть autónomo (в случае со страховкой)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1178-26"
+  updated: "2026-12-02"
+- id: "difficult_justification"
+  item_ru: "Provisiones y gastos de difícil justificación (5%→10% в 2026)"
+  item_es: "Gastos de difícil justificación (EDS)"
+  verdict: "yes"
+  share: "2026: 10% от rendimiento neto (до этого пункта), макс. 3 000 €; 2025: 5%, макс. 2 000 €"
+  conditions:
+    - "Автоматически в EDS"
+    - "DA 67 LIRPF (RDL 43/2026): +5 п.п. и cap 3 000 € для 2026; учитывается в 130 4T 2026"
+    - "Несовместимо с reducción art. 32.2.1º (RIRPF 30.2ª)"
+  documents:
+    - "—"
+  pitfalls:
+    - "RDL 43/2026 (в силе с 26.11.2026) на 02.12.2026 не convalidado: в BOE-сканировании до 02.12.2026 нет resolución Congreso о convalidación (sources/boe/BOE-scan_convalidacion-RDL-2026_2026-12-02.txt от корня проекта); Cortes распущены (RD 806/2026, выборы 29.11.2026, новые палаты 23.12.2026 — по преамбуле RDL), порядок и срок convalidación — не подтверждено источником"
+    - "Уже учтено в консолидированном BOE LIRPF"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "DA 67"
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 30.2ª"
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.4ª"
+  dgt: []
+  updated: "2026-12-02"
+- id: "fines_penalties"
+  item_ru: "Штрафы, налоги на личное, sanciones"
+  item_es: "Multas y sanciones"
+  verdict: "no"
+  share: "0%"
+  conditions:
+    - "LIS 15.c: multas y sanciones penales y administrativas, recargos del período ejecutivo y recargo por declaración extemporánea sin requerimiento previo — не вычитаются (LIRPF 28.1 отсылает к LIS)"
+    - "IRPF/IVA (cuota pagada) — не gasto"
+  documents: []
+  pitfalls:
+    - "Recargos del período ejecutivo и recargo por declaración extemporánea sin requerimiento — LIS 15.c; recargos TGSS при просрочке — по аналогии, отдельным источником не подтверждено"
+    - "LIS 15.f — другое: gastos de actuaciones contrarias al ordenamiento jurídico (не путать с штрафами)"
+  law:
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 15.c"
+  dgt: []
+  updated: "2026-12-02"
+- id: "personal_taxes_visa"
+  item_ru: "NIE/виза/релокация/перевод документов"
+  item_es: "Gastos de extranjería y traslado"
+  verdict: "depends"
+  share: "Обычно личный расход; вычитается только если прямо связан с деятельностью"
+  conditions:
+    - "Релокация и виза (DNV) — личные"
+    - "Сертификаты и переводы по деятельности — вычитаемы"
+  documents:
+    - "Чек/factura"
+  pitfalls:
+    - "Не заносить расходы на визу как activity"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "spouse_salary"
+  item_ru: "Зарплата супруга по трудовому договору"
+  item_es: "Retribuciones al cónyuge"
+  verdict: "partial"
+  share: "Если работает регулярно, есть договор и SS: рыночная оплата вычитаема"
+  conditions:
+    - "Art. 30.2.2ª LIRPF"
+  documents:
+    - "Contrato, alta SS, nóminas"
+  pitfalls:
+    - "Не фиктивно"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.2ª"
+  dgt: []
+  updated: "2026-12-02"
+- id: "mutualidad"
+  item_ru: "Взносы в mutualidad previsión social / plan de pensiones"
+  item_es: "Mutualidad / plan de pensiones"
+  verdict: "depends"
+  share: "Не расход EDS (кроме mutualidad alternativa), но уменьшает base imponible"
+  conditions:
+    - "Art. 30.2.1ª: aportaciones a mutualidades del propio empresario — no deducible como gasto, salvo alternativa al RETA (не применимо при обычном RETA)"
+    - "Планы пенсий: reducción art. 51 LIRPF — вне KB, лимиты не верифицированы"
+  documents: []
+  pitfalls:
+    - "Не путать расход и reducción"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 30.2.1ª"
+  dgt: []
+  updated: "2026-12-02"
+- id: "irpf_iva_payments"
+  item_ru: "Платежи 130/303 и cuota IVA"
+  item_es: "Pagos de IRPF e IVA"
+  verdict: "no"
+  share: "0%"
+  conditions:
+    - "Pagos a cuenta IRPF — не расход"
+    - "IVA soportado вычитается в 303, а не как расход, если дедуцируемо"
+  documents: []
+  pitfalls:
+    - "Если IVA не вычитается (например, личное), может быть частью расхода при расходе"
+  law:
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 92"
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "amortization_notebook"
+  item_ru: "Амортизация оборудования, купленного до начала деятельности и афицированного"
+  item_es: "Afectación de bienes del patrimonio personal"
+  verdict: "depends"
+  share: "Амортизация от valor de afectación (valor de adquisición по LIRPF 35.1/36)"
+  conditions:
+    - "Афицированный Mac и др. — по RIRPF 23.1"
+    - "Обязательно внести в libro de inversión"
+  documents:
+    - "Фактуры покупки, registro"
+  pitfalls:
+    - "Эффект отказа: не afecto → нет амортизации/IVA"
+  law:
+    - boe_id: "BOE-A-2007-6820"
+      article: "art. 23.1"
+  dgt:
+    - id: "V1606-26"
+      date: "2026-06-17"
+      summary_ru: "Afectación posterior — amortización по valor de afectación (RIRPF 23.1)"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1606-26"
+  updated: "2026-12-02"
+- id: "iva_deduction_general"
+  item_ru: "Вычет входящего IVA вообще (общее правило для деятельности autónomo)"
+  item_es: "Deducción de IVA soportado"
+  verdict: "yes"
+  share: "100% IVA по расходам, afectos directa y exclusivamente"
+  conditions:
+    - "Услуги клиенту-компании вне ЕС — операции вне TAI с правом вычета (LIVA 94.Uno.2º): вычет полностью"
+    - "Расходы смешанные: мобильная линия/телефон — IVA не вычитается ни в какой мере (V2554-23, V1606-26); suministros и internet жилья, частично afecta к деятельности, — вычитаются пропорционально использованию (TEAC 06654/2022 от 19.07.2023, V2554-23; см. home_internet); прочие смешанные товары/услуги — 0 (LIVA 95.Dos.2º), кроме bienes de inversión ≥ 3.005,06 € (95.Tres.1ª, 108.Dos.5º)"
+    - "303 каждый квартал подаётся с нулём/отрицательным"
+  documents:
+    - "Factura completa con NIF"
+  pitfalls:
+    - "Возврат только в 4T или заявкой (REDEME при ROI), иначе compensación"
+  law:
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 94.Uno.2º"
+    - boe_id: "BOE-A-1992-28740"
+      article: "art. 95"
+  dgt:
+    - id: "V0579-26"
+      date: "2026-03-11"
+      summary_ru: "Консультант с одним клиентом в UK: услуги не облагаются IVA, вычет cuotas soportadas сохраняется (94.Uno.2º); pagos fraccionados 130 обязательны"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0579-26"
+  updated: "2026-12-02"
+- id: "domicilio_fiscal_coworking"
+  item_ru: "Виртуальный офис/адрес для регистрации"
+  item_es: "Oficina virtual como domicilio"
+  verdict: "partial"
+  share: "Расход деятельности, но не домашний офис"
+  conditions:
+    - "Если фактически работаете дома, адрес-только-почта не даёт расход рабочего места"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Не сочетать с rent домашний офис без обоснования"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "payment_platform_fees"
+  item_ru: "Комиссии платформы выплат (Deel/Wise и т.п.)"
+  item_es: "Comisiones de plataformas de pago"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Относятся к получению дохода"
+  documents:
+    - "Выписки/инвойсы платформы"
+  pitfalls:
+    - "Если платформа берёт FX-спред — это стоимость, а не расход IVA"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "donations"
+  item_ru: "Пожертвования"
+  item_es: "Donativos"
+  verdict: "no"
+  share: "Не расход EDS"
+  conditions:
+    - "LIS 15.e; deducción en cuota art. 68.3 LIRPF — отдельно"
+  documents: []
+  pitfalls:
+    - "Не путать"
+  law:
+    - boe_id: "BOE-A-2014-12328"
+      article: "art. 15.e"
+  dgt: []
+  updated: "2026-12-02"
+- id: "language_courses_personal"
+  item_ru: "Языковые курсы (испанский для жизни)"
+  item_es: "Cursos de idioma"
+  verdict: "depends"
+  share: "Личный расход, если не нужен для обслуживания клиентов"
+  conditions:
+    - "Если клиент — испаноязычный и язык нужен для заказов — теоретически да; иначе нет"
+  documents: []
+  pitfalls:
+    - "Часто отвергается"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt:
+    - id: "V2984-21"
+      date: "2021-11-24"
+      summary_ru: "Курсы вычитаемы при связи с деятельностью, но это вопрос факта"
+      url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2984-21"
+  updated: "2026-12-02"
+- id: "subscription_streaming"
+  item_ru: "Netflix/Spotify и другие личные подписки"
+  item_es: "Suscripciones personales"
+  verdict: "no"
+  share: "0%"
+  conditions:
+    - "Личный расход"
+  documents: []
+  pitfalls:
+    - "Опасно смешивать на одной карте с бизнес-подписками"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "accounting_software"
+  item_ru: "Подписка на онлайн-gestoría / учётное ПО (Quipu, Holded и т.п.)"
+  item_es: "Software contable / gestor online"
+  verdict: "yes"
+  share: "100%"
+  conditions:
+    - "Относится к ведению деятельности"
+  documents:
+    - "Factura completa (art. 6 RD 1619/2012) a nombre del autónomo con NIF/NIE y domicilio"
+    - "Justificante de pago a nombre del autónomo (tarjeta/transferencia desde su cuenta)"
+    - "Anotación en el libro registro de gastos"
+  pitfalls:
+    - "Если клиент возмещает часть подписки — расход нетто"
+  law:
+    - boe_id: "BOE-A-2006-20764"
+      article: "art. 28.1"
+  dgt: []
+  updated: "2026-12-02"
+- id: "generic_7pct"
+  item_ru: "7% 'gastos de difícil justificación' для RETA"
+  item_es: "Deducción 7% rendimiento SS"
+  verdict: "depends"
+  share: "Не налоговый расход: к rendimientos computables для SS применяется deducción por gastos genéricos 7% (LGSS art. 308.1.c, regla 2ª; 3% для socios/administradores по 305.2.b, e). Rendimiento computable в EDS = rendimiento neto + cuotas SS (regla 1ª)"
+  conditions:
+    - "Применяется для base de cotización, не IRPF"
+  documents: []
+  pitfalls:
+    - "Путать с 5%/10% в IRPF"
+  law:
+    - boe_id: "BOE-A-2015-11724"
+      article: "art. 308.1.c (regla 2ª)"
+  dgt: []
+  updated: "2026-12-02"

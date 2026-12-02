@@ -1,0 +1,358 @@
+# Generated 2026-12-02 by rules-agent from the saved BOE snapshots in sources/boe/.
+# Every quote was machine-checked as an exact substring of source.file (whitespace-trimmed lines) when this file was generated.
+# Region: Comunitat Valenciana (vc). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2027
+area: activity
+params:
+  activity.eds.difficult_expenses_pct:
+    value: 0.05
+    unit: fraction of net income (before this item)
+    source:
+      boe_id: BOE-A-2007-6820
+      article: art. 30, regla 2.ª RIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a30
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a30
+      version: '2015-07-12'
+      quote: 2.ª El conjunto de las provisiones deducibles y los gastos de difícil justificación se cuantificará aplicando el porcentaje del 5 por ciento sobre el rendimiento neto, excluido este concepto, sin que la cuantía resultante pueda superar 2.000 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 30.2.4ª LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a30
+      version: '2018-01-01'
+      quote: La cuantía que con arreglo a dichas reglas especiales se determine para el conjunto de provisiones deducibles y gastos de difícil justificación no podrá ser superior a 2.000 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "DA 67 applies only to 2026; 2027 reverts to 5 % (RIRPF art.30 v2015-07-12 unchanged in fresh text)"}
+    note: 'Art. 30 regla 2ª RIRPF (note: the contract cites 30.2.4ª LIRPF, which is the legal cap; the 5% is in RIRPF art. 30). DA 67 LIRPF (+5pp) applies ONLY to 2026; 2027 reverts to 5% unless re-enacted.'
+  activity.eds.difficult_expenses_cap:
+    value: 2000
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 30.2.4ª LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a30
+      version: '2018-01-01'
+      quote: La cuantía que con arreglo a dichas reglas especiales se determine para el conjunto de provisiones deducibles y gastos de difícil justificación no podrá ser superior a 2.000 euros anuales.
+    also_sources:
+    - boe_id: BOE-A-2007-6820
+      article: art. 30, regla 2.ª RIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a30
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a30
+      version: '2015-07-12'
+      quote: 2.ª El conjunto de las provisiones deducibles y los gastos de difícil justificación se cuantificará aplicando el porcentaje del 5 por ciento sobre el rendimiento neto, excluido este concepto, sin que la cuantía resultante pueda superar 2.000 euros anuales.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "2.000 EUR (DA 67 is 2026-only)"}
+  activity.start_reduction_pct:
+    value:
+      pct: 0.2
+      net_income_cap: 100000
+      periods: first tax period with positive net income and the following one
+      conditions:
+      - Starts an economic activity (no economic activity in the previous year; activities ceased without positive net income are disregarded)
+      - Net income determined by estimación directa (any modality)
+      - Not applicable if >50% of income of the period comes from a person/entity that paid the taxpayer employment income in the year before the start
+    unit: fraction
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 32.3
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a32
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a32
+      version: '2023-01-01'
+      quote: podrán reducir en un 20 por ciento el rendimiento neto positivo declarado con arreglo a dicho método, minorado en su caso por las reducciones previstas en los apartados 1 y 2 anteriores, en el primer período impositivo en que el mismo sea positivo y en el período impositivo siguiente.
+      quote_more:
+      - A efectos de lo dispuesto en el párrafo anterior se entenderá que se inicia una actividad económica cuando no se hubiera ejercido actividad económica alguna en el año anterior a la fecha de inicio de la misma, sin tener en consideración aquellas actividades en cuyo ejercicio se hubiera cesado sin haber llegado a obtener rendimientos netos positivos desde su inicio.
+      - La cuantía de los rendimientos netos a que se refiere este apartado sobre la que se aplicará la citada reducción no podrá superar el importe de 100.000 euros anuales.
+      - No resultará de aplicación la reducción prevista en este apartado en el período impositivo en el que más del 50 por ciento de los ingresos del mismo procedan de una persona o entidad de la que el contribuyente hubiera obtenido rendimientos del trabajo en el año anterior a la fecha de inicio de la actividad.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIRPF art.32.3 v2023-01-01 fresh: 20 %, tope 100.000, 50 % rule; value matches"}
+    note: 'Version of art. 32 in force since 2023-01-01 (Ley 31/2022). Interpretation of "no activity in the previous year" with prior foreign activity: see kb/topics (not decided here).'
+  activity.reduction_32_2:
+    value:
+      art_32_2_1:
+        applies_if: requirements of art. 32.2.2º met (see requirements)
+        base_reduction: 2000
+        additional_tiers:
+        - net_up_to: 14047.5
+          amount: 6498
+        - net_above: 14047.5
+          net_below: 19747.5
+          amount: 6498 - 1.14 * (net_income - 14047.5)
+        additional_only_if_other_income_not_above: 6500
+        disability:
+          d33: 3500
+          d65_or_assistance: 7750
+      requirements_art_32_2_2:
+      - 'net income by estimación directa (if modalidad simplificada: incompatible with art. 30.2.4ª difficult-to-justify expenses)'
+      - all supplies/services to a single person/entity not linked (art. 18 LIS) OR taxpayer is TRADE (autónomo económicamente dependiente) with non-linked client
+      - deductible expenses of all activities <= 30% of declared gross income
+      - formal obligations met during the period
+      - no employment income in the period (unemployment benefits up to 4,000 EUR tolerated)
+      - at least 70% of income subject to withholding
+      - no economic activity through entidades en atribución de rentas
+      art_32_2_3:
+        applies_if: art. 32.2.2º requirements NOT met and non-exempt income < 12,000 EUR (including the activity income)
+        tiers:
+        - income_up_to: 8000
+          amount: 1620
+        - income_above: 8000
+          income_up_to: 12000
+          amount: 1620 - 0.405 * (income - 8000)
+        combined_cap_with_art_20: 3700
+      floor: net result cannot be negative (art. 32.2.4º)
+    unit: EUR
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 32.2.1º, 32.2.2º, 32.2.3º
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a32
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a32
+      version: '2023-01-01'
+      quote: |-
+        a) Contribuyentes con rendimientos netos de actividades económicas iguales o inferiores a 14.047,5 euros: 6.498 euros anuales.
+        b) Contribuyentes con rendimientos netos de actividades económicas comprendidos entre 14.047,5 y 19.747,5 euros: 6.498 euros menos el resultado de multiplicar por 1,14 la diferencia entre el rendimiento de actividades económicas y 14.047,5 euros anuales.
+      quote_more:
+      - 2. 1.º Cuando se cumplan los requisitos previstos en el número 2.º de este apartado, los contribuyentes podrán reducir el rendimiento neto de las actividades económicas en 2.000 euros.
+      - |-
+        b) Cuando se trate de personas con discapacidad que obtengan rendimientos netos derivados del ejercicio efectivo de estas actividades económicas, 3.500 euros anuales.
+        Dicha reducción será de 7.750 euros anuales, para las personas con discapacidad que ejerzan de forma efectiva estas actividades económicas y acrediten necesitar ayuda de terceras personas o movilidad reducida, o un grado de
+      - 'a) Cuando los rendimientos netos de actividades económicas sean inferiores a 19.747,5 euros, siempre que no tengan rentas, excluidas las exentas, distintas de las de actividades económicas superiores a 6.500 euros:'
+      - |-
+        a) Cuando la suma de las citadas rentas sea igual o inferior a 8.000 euros anuales: 1.620 euros anuales.
+        b) Cuando la suma de las citadas rentas esté comprendida entre 8.000,01 y 12.000 euros anuales: 1.620 euros menos el resultado de multiplicar por 0,405 la diferencia entre las citadas rentas y 8.000 euros anuales.
+      - La reducción prevista en este número 3.º conjuntamente con la reducción prevista en el artículo 20 de esta Ley no podrá exceder de 3.700 euros.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIRPF art.32.2 v2023-01-01 fresh: 2.000 base; 6.498/14.047,5/19.747,5/1,14; 6.500 other-income cap; 3.500/7.750; 32.2.3º 1.620/8.000/12.000/0,405; 3.700; requirements a-g incl. 30 %, 70 %, 4.000 unemployment match"}
+    note: 'Contract wording "32.2.1º (dependent / single client) and 32.2.2º (other)" is mapped to the actual legal structure: 32.2.1º amounts (conditional on 32.2.2º requirements) and 32.2.3º (fallback for low income). Typical foreign-clients autónomo does NOT meet 32.2.2º.b (single client).'
+  activity.supplies_home_office_pct:
+    value:
+      pct: 0.3
+      applied_to: proporción m2 de la vivienda afecta / superficie total de la vivienda
+      rule: 30% x (m2 afectos / m2 totales), salvo prueba de porcentaje superior o inferior
+    unit: fraction
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 30.2.5ª.b
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a30
+      version: '2018-01-01'
+      quote: los gastos de suministros de dicha vivienda, tales como agua, gas, electricidad, telefonía e Internet, en el porcentaje resultante de aplicar el 30 por ciento a la proporción existente entre los metros cuadrados de la vivienda destinados a la actividad respecto a su superficie total
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIRPF art.30.2.5ª.b v2018-01-01: 30 % x m2 afectos/m2 totales"}
+  activity.health_insurance_cap:
+    value:
+      per_person: 500
+      per_person_disabled: 1500
+    unit: EUR/year per insured person
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 30.2.5ª.a
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a30
+      version: '2018-01-01'
+      quote: El límite máximo de deducción será de 500 euros por cada una de las personas señaladas anteriormente o de 1.500 euros por cada una de ellas con discapacidad.
+      quote_more:
+      - Las primas de seguro de enfermedad satisfechas por el contribuyente en la parte correspondiente a su propia cobertura y a la de su cónyuge e hijos menores de veinticinco años que convivan con él.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIRPF art.30.2.5ª.a v2018-01-01: 500 / 1.500 EUR"}
+  activity.dietas:
+    value:
+      spain_overnight: 53.34
+      spain_no_overnight: 26.67
+      abroad_overnight: 91.35
+      abroad_no_overnight: 48.08
+    unit: EUR/day (manutención)
+    source:
+      boe_id: BOE-A-2007-6820
+      article: art. 9.A.3.a) RIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a9
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a9
+      version: '2023-07-17'
+      quote: Por gastos de manutención, 53,34 euros diarios, si corresponden a desplazamiento dentro del territorio español, o 91,35 euros diarios, si corresponden a desplazamientos a territorio extranjero.
+      quote_more:
+      - las asignaciones para gastos de manutención que no excedan de 26,67 ó 48,08 euros diarios, según se trate de desplazamiento dentro del territorio español o al extranjero, respectivamente.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 30.2.5ª.c
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a30
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a30
+      version: '2018-01-01'
+      quote: Los gastos de manutención del propio contribuyente incurridos en el desarrollo de la actividad económica, siempre que se produzcan en establecimientos de restauración y hostelería y se abonen utilizando cualquier medio electrónico de pago, con los límites cuantitativos establecidos reglamentariamente para las dietas y asignaciones para gastos normales de manutención de los trabajadores.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "RIRPF art.9.A.3.a v2023-07-17 fresh: 53,34/91,35 pernocta; 26,67/48,08 sin pernocta"}
+    note: 'Manutención only (own meals of the autónomo): must be paid in hostelería/restauración establishments by electronic means (art. 30.2.5ª.c LIRPF); limits are those of art. 9 RIRPF. Estancia: justified amount. Version of art. 9 in force since 2023-07-17.'
+  activity.m130.rate:
+    value:
+      general: 0.2
+      reduced: 0.19
+      turnover_threshold: 250000
+      rule: reduced rate (19%) if the INCN (importe neto de la cifra de negocios) of the estimación-directa activities (excl. agrícolas/ganaderas/forestales/pesqueras) in the last tax period whose filing deadline ended before the first pago fraccionado of the year is < 250,000 EUR; also 19% if no such activity was carried out in that period (if started in it, INCN is annualised)
+      alternative_option: 'art. 110.5 RIRPF: opt (census declaration; for 2027 only in MARCH 2027 per DT 22ª RIRPF, from 2028 in December) for 4 equal quarterly payments of 25% x (average general state+autonomic rate of last year) x last year net income, direct debit; only if INCN < 250,000 and the last cuota diferencial was negative with fractional payments made'
+    unit: fraction of cumulative net income
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 101.11.a) LIRPF (new, RDL 43/2026)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a101
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a101
+      version: '2027-01-01'
+      quote: a) El 20 por ciento, cuando se trate de actividades que determinen el rendimiento neto por el método de estimación directa, en cualquiera de sus modalidades.
+      quote_more:
+      - sea inferior a 250.000 euros anuales, el porcentaje de los pagos fraccionados del ejercicio será el 19 por ciento.
+    also_sources:
+    - boe_id: BOE-A-2007-6820
+      article: art. 110.5 RIRPF (new)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a110
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a110
+      version: '2027-01-01'
+      quote: el importe de cada uno de los pagos fraccionados del ejercicio será el 25 por ciento del resultado de aplicar a la cuantía del rendimiento neto de las actividades a cuyo importe neto de cifra de negocios se refiere la letra a) anterior, el porcentaje resultante de sumar el tipo medio de gravamen general estatal y autonómico
+    effective_from: 2027-01-01
+    effective_to: null
+    status: pending_convalidation
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "LIRPF art.101.11.a v2027-01-01 (RDL 43/2026 art.2.Uno): 19 % if INCN < 250.000 EUR, option 110.5; pending_convalidation correct. Gap (not an error): DT 22ª RIRPF (March 2027 window for the 110.5 option in 2027) is in calendar.yaml but not in this param note, which says December"}
+    note: 'Changed by art. 2.Uno RDL 43/2026 (effects from 2027-01-01). RDL 43/2026: no convalidation resolution found in BOE up to 2026-12-02 -> pending_convalidation. NOTE: art. 110.1.a) RIRPF still says 20% in the 2027 consolidated text (not amended by the RDL); the Law (art. 101.11) prevails. Whether 2027 H1 uses the prior-year INCN = turnover of IRPF 2026 (filed Apr-Jun 2027, i.e. AFTER the first payment window opens in April 2027) is governed by the "último período cuyo plazo de presentación hubiera finalizado" wording: for the 1st-3rd quarters of 2027 the reference is IRPF 2025.'
+  activity.m130.deduction_110_3c:
+    value:
+      applies_if_previous_year_net_income_up_to: 12000
+      tiers:
+      - net_up_to: 9000
+        amount: 100
+      - net_from: 9000.01
+        net_up_to: 10000
+        amount: 75
+      - net_from: 10000.01
+        net_up_to: 11000
+        amount: 50
+      - net_from: 11000.01
+        net_up_to: 12000
+        amount: 25
+      unit_note: amount is deducted from the fractional payment; excess can be deducted in later payments of the same year
+    unit: EUR per quarter
+    source:
+      boe_id: BOE-A-2007-6820
+      article: art. 110.3.c) RIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a110
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a110
+      version: '2027-01-01'
+      quote: |-
+        Igual o inferior a 9.000 | 100
+        Entre 9.000,01 y 10.000 | 75
+        Entre 10.000,01 y 11.000 | 50
+        Entre 11.000,01 y 12.000 | 25
+      quote_more:
+      - 'c) Cuando la cuantía de los rendimientos netos de actividades económicas del ejercicio anterior sea igual o inferior a 12.000 euros, el importe que resulte del siguiente cuadro:'
+    effective_from: 2027-01-01
+    effective_to: null
+    status: pending_convalidation
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "RIRPF art.110.3.c fresh (v2018-12-23, unchanged in v2027-01-01): <=9.000:100; 9.000,01-10.000:75; 10.000,01-11.000:50; 11.000,01-12.000:25; threshold 12.000"}
+    note: Text identical before/after RDL 43/2026; 2027 version quoted from the consolidated text that includes the RDL (status follows the RDL).
+  activity.m130.exemption_70pct_withholding:
+    value:
+      rule: 'Estimación directa (no agrícolas/ganaderas/forestales/pesqueras): no pago fraccionado cuando concurran (a) INCN del último período con plazo de declaración finalizado < 85,000 EUR (annualised if started) Y (b) cuota diferencial negativa e >= en valor absoluto a los pagos fraccionados de ese período. Profesionales: ADEMAS no obligados si en el año natural anterior >= 70% de los ingresos fue objeto de retención.'
+      withholding_share_threshold: 0.7
+      new_2027_alternative_exemption:
+        incn_below: 85000
+        and_cuota_diferencial_negativa_ge_payments_made: true
+    unit: rule
+    source:
+      boe_id: BOE-A-2007-6820
+      article: art. 109.2 RIRPF (new text, RDL 43/2026 art. 2.Cuatro)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a109
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a109
+      version: '2027-01-01'
+      quote: Tratándose de contribuyentes que desarrollen actividades profesionales tampoco estarán obligados a efectuar pago fraccionado en relación con las mismas si, en el año natural anterior, al menos el 70 por ciento de los ingresos de la actividad fueron objeto de retención o ingreso a cuenta.
+      quote_more:
+      - a) Que el importe neto de cifra de negocios correspondiente a tales actividades obtenido en el último período impositivo de este Impuesto cuyo plazo de presentación de declaración hubiera finalizado con anterioridad al inicio del plazo de presentación del primer pago fraccionado, fuera inferior a 85.000 euros anuales.
+      - b) Que la cuota diferencial a que se refiere el artículo 79 de la Ley del Impuesto correspondiente al citado período impositivo, fuera negativa e igual o superior, considerado en valor absoluto, a la cuantía de los pagos fraccionados realizados en dicho período en relación con tales actividades.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: pending_convalidation
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "RIRPF art.109.2 v2027-01-01 (RDL 43/2026 art.2.Cuatro): INCN <85.000 and cuota diferencial negativa >= pagos; 70 % rule kept; pending_convalidation correct"}
+    note: RDL 43/2026 art. 2.Cuatro, effects from 2027-01-01; no convalidation found up to 2026-12-02. The 70% rule for profesionales is unchanged; the new (a)+(b) exemption extends to all estimación-directa activities.
+  activity.withholding_professional:
+    value:
+      general: 0.15
+      start: 0.07
+    unit: fraction of gross income paid
+    source:
+      boe_id: BOE-A-2007-6820
+      article: art. 95.1 RIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a95
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007.txt
+      block: a95
+      version: '2023-01-26'
+      quote: 1. Cuando los rendimientos sean contraprestación de una actividad profesional, se aplicará el tipo de retención del 15 por ciento sobre los ingresos íntegros satisfechos.
+      quote_more:
+      - en el caso de contribuyentes que inicien el ejercicio de actividades profesionales, el tipo de retención será del 7 por ciento en el período impositivo de inicio de actividades y en los dos siguientes, siempre y cuando no hubieran ejercido actividad profesional alguna en el año anterior a la fecha de inicio de las actividades
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 101.5.a) LIRPF
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a101
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a101
+      version: '2027-01-01'
+      quote: a) El 15 por ciento, en el caso de los rendimientos de actividades profesionales establecidos en vía reglamentaria.
+    effective_from: 2027-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "RIRPF art.95.1 v2023-01-26: 15 % / 7 % (start + 2 years); LIRPF 101.5.a 15 %"}
+    note: 'start rate (7%): period of start and the next two, if no professional activity in the previous year; the payer must receive a signed communication. Other 7% cases exist (art. 95.1 letters a-d).'

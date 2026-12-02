@@ -1,0 +1,42 @@
+# FAKE TEST FIXTURE - invented numbers, not real tax rules
+year: 2025
+area: calendar
+params:
+  calendar.deadlines:
+    value:
+    - form: '130'
+      period: 1T
+      from: 2025-04-01
+      to: 2025-04-20
+      note: fake
+    - form: '303'
+      period: 1T
+      from: 2025-04-01
+      to: 2025-04-20
+      note: fake
+    - form: '130'
+      period: 2T
+      from: 2025-07-01
+      to: 2025-07-20
+      note: fake
+    - form: '100'
+      period: '2024'
+      from: 2025-04-08
+      to: 2025-06-30
+      note: fake
+    - form: '130'
+      period: 4T
+      from: 2026-01-01
+      to: 2026-01-30
+      note: fake
+    source:
+      doc: FAKE-TEST-FIXTURE
+      article: calendar (fake)
+      url: https://example.invalid/fake
+      quote: 'FAKE FIXTURE VALUE, not a real rule: calendar'
+    effective_from: 2025-01-01
+    effective_to: null
+    status: in_force
+    verified:
+      by: fixture
+      'on': 2026-12-02

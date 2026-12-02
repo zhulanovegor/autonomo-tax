@@ -1,0 +1,41 @@
+# FIXES — исправления KB по VERIFICATION.md (2026-12-02)
+
+Формат: пункт / файл -> было -> стало -> источник. kb/VERIFICATION.md не менялся. E8 (NIF получателя в счёте, iva_servicios rule 1) не применялся (не входил в задание).
+
+## Ошибки E1-E7
+- **E1** deductions.yaml `car_turismo`; eval q13e, q20. Было: verdict `no`, 0%, «нужна исключительность И исключение 22.4». Стало: verdict `depends`: вычет (амортизация, топливо, ТО…) только при исключительном использовании в деятельности (afecto, RIRPF 22.2; личное использование = 0; IT вне исключений 22.4, для turismo допуск «акцессорного» личного использования не действует; бремя доказывания на налогоплательщике; другое авто не доказывает исключительность). Сохранено практическое предупреждение (доказать очень трудно). IVA: презумпция 50% (LIVA 95.Tres.2ª) для bien de inversión (≥3.005,06 €, 108.Dos.5º); «больше 50% при доказанной исключительности» — помечено «не подтверждено источником». Eval q13e: verdict -> `no_for_gym_clothing_mixed_phone_car_only_if_exclusive_use`; q20: `no` -> `depends`. Источники: DGT V5569-26, V0849-21; LIVA 95.Tres.2ª (kb/sources/boe/LIVA_arts.txt).
+- **E2** topics/verifactu_factura_electronica.md; eval q08c. Было: «>8 млн € — 12 мес. (~6.10.2027)» для VeriFactu. Стало: 24 мес. (~6.10.2028) единый срок для всех obligados art. 3.1; 12 мес. только для e-invoicing >8 млн € (RD 238/2026 DF 4.1.a). Источники: RD 1007/2023 DF 4 (ред. RDL 43/2026 DF 1, отсылка только к letra b), преамбула RDL («último plazo»), RD 238/2026 DF 4.1 (kb/sources/boe/RD1007-2023_DF4.txt, RD238-2026_DF4.txt; sources/boe/BOE-A-2026-24701_RDL-43-2026.txt).
+- **E3** deductions.yaml `fines_penalties`. Было: LIS 15.f. Стало: LIS 15.c (multas y sanciones, recargos del período ejecutivo, recargo por declaración extemporánea); 15.f — другое. Источник: LIS art. 15 (BOE-A-2014-12328), добавлено в kb/sources/boe/LIS_art12_3_e_and_15_e.txt.
+- **E4** deductions.yaml `home_internet`, `home_utilities`, `iva_deduction_general`; eval q05e. Было: «смешанные (личный интернет) — IVA не вычитается», по home_* IVA не упомянут. Стало: IVA по suministros/internet жилья, частично afecta, вычитается пропорционально использованию в деятельности (TEAC 06654/2022 от 19.07.2023, принято в V2554-23); пропорцию ни TEAC, ни DGT не фиксируют, это вопрос факта на налогоплательщике; доля площади — лишь ориентир, 30% к IVA не применяется; мобильная линия — IVA 0. IRPF-сторона без изменений (30% × доля м², LIRPF 30.2.5ª.b). Источник: DGT V2554-23 (цитирует TEAC и Directiva art. 168 bis).
+- **E5** deductions.yaml `laptop`; eval q23. Было: IVA «на bien de inversión — пропорционально» без порога. Стало: LIVA 108.Dos.5º — товар <3.005,06 € не bien de inversión: смешанное использование = 0 IVA, исключительное = 100%; ≥3.005,06 € — частичный вычет по предполагаемому использованию, регуляризация 95.Tres.3ª. Ноутбук 1 500 € из q23 — ниже порога. Источники: V0244-20, V1606-26 (цитируют 108.Dos.5º).
+- **E6** topics/cambios_2027_rdl_43_2026.md. Было: `sources/boe/BOE-A-2026-24701_RDL-43-2026.txt` (читалось как kb/sources). Стало: путь явно «относительно корня проекта (вне kb/)». Источник: файл существует в <корень>/sources/boe/.
+- **E7** deductions.yaml `expenses_before_alta`, `health_insurance_prepaid`, `health_insurance`, `home_utilities`, `laptop`, `expenses_without_nif`, `amortization_notebook`, `saas_subscriptions`; topics iva_servicios_cliente_no_ue (и переходный топик первого квартала, ныне вне публичного KB); eval q02c, q05c, q07a. Было: граница вычета = дата alta. Стало: граница = реальное начало деятельности по RGAT 9.4 (любые adquisiciones/pagos/cobros с целью участия в производстве услуг), alta подаётся ДО начала, поэтому начало может быть раньше даты alta; для расходов до даты alta: devengados до реального начала не вычитаются; после начала — вычитаемы, но это означает, что деятельность началась раньше alta (риск, решает gestor, документировать). дата alta оставлена как консервативный ориентир. Источник: V0515-22.
+
+## «Partial» DGT и claims (a), (b)
+- **V0564-25** (residencia_primer_ano_convenios.md п.7, Коротко): сужено до предпосылки «резидент по art. 9», мировой доход (art. 2 LIRPF), нет PE в Чили -> облагается только Испанией, exención art. 7 неприменима, 130 обязателен кроме случая RIRPF 109.2. «Без split-year/весь год» теперь отнесено к LIRPF art. 12 (в V0564-25 нет).
+- **V0899-26** (residencia п.2, Edge cases): явно помечено «presume» (в 2025 не резидент, в 2026 резидент, деятельность целиком в Испании с 1.10.2025), «ядро интересов» = вопрос факта; IRNR через base fija (резидент CH) / PE (не резидент CH); вывод для других случаев — по аналогии.
+- **V5303-16** (deductions `software_iva_reverse_charge`, iva_saas п.4): формат счёта по праву страны поставщика — только поставщики из другого государства-члена (в казусе PL/IT/UK); для США — «не подтверждено источником». factura для no sujetas (RD 1619/2012 art. 2.1) сохранено.
+- **Claim (a)** reduccion_inicio_actividad_32_3.md, eval q15: V0494-16 — ключевой и единственный источник; V1425-18 (только правило 50% бывшего работодателя) и V5368-26 (прежняя деятельность в Испании через PE) убраны из поддержки «зарубежная деятельность блокирует»; указано, что DGT читает «año anterior» как предшествующий календарный год; «скользящее окно» — не подтверждено источником (результат тот же при прежней деятельности и в календарном, и в скользящем окне).
+- **Claim (b)** reduccion_32_2_unico_cliente.md, eval q16: порог 70% — LIRPF art. 32.2.2º.f; RIRPF 26.1 лишь отсылка.
+
+## UNSOURCED U1-U13
+| # | Результат | Что сделано |
+|---|---|---|
+| U1 | помечено | 32.3: «скользящие 12 мес.» — «не подтверждено источником»; DGT = календарный год |
+| U2 | помечено | tarifa plana 80 € на 2026: «не подтверждено источником»; DT 5 RDL 13/2022 даёт 80 € лишь 2023-2025, с 2026 — LPGE; data/rules/2026/reta.yaml `monthly: null`. reta topic, deductions `reta_cuota`, eval q01a (`sourced: false`) |
+| U3 | помечено | tomador = супруг — вывод по аналогии (V1178-26 = sociedad): deductions `health_insurance`, `expenses_spouse_name` |
+| U4 | помечено + исправлена внутренняя противоречивость | «для не-ЕС ROI не нужен» — не подтверждено; RGAT 3.3.b (в V3116-21) не ограничен ЕС, 349 только для ЕС. deductions `software_iva_reverse_charge`, iva_saas п.3/п.6, eval q04d (`sourced: false`) |
+| U5 | сужено | см. V5303-16 |
+| U6 | помечено | «OpenAI Ireland = ЕС / Anthropic = США» — эмпирика, решает юрлицо в счёте: deductions `ai_tools`, iva_saas |
+| U7 | НАЙДЕН источник | LGSS art. 308.1.c regla 2ª (7%; 3% для 305.2.b,e; computable = rendimiento neto + cuotas SS), BOE-A-2015-11724 (sources/boe/...RETA.txt); исправлен boe_id в `generic_7pct` (было BOE-A-2015-11430). FP 0,10%: Orden PJC/297/2026 art. 37.6 (итого ≈545,6 €/мес, eval q01d). Число смен базы в год — регламент, «не подтверждено источником» |
+| U8 | НАЙДЕН источник | RGAT art. 54 bis.6.d (50 000 €, valor de adquisición), 54 bis.7, art. 42 quater.5.d/6 (721: 50 000 €, 1.1-31.3, +20 000 € правило), Orden HFP/886/2023 art. 4 (исправлен номер: было 887). Файл kb/sources/boe/RGAT_arts_54bis_42quater.txt |
+| U9 | помечено | применимость LIS 12.3.e в EDS-simplificada — «не подтверждено источником» (RIRPF 30.1ª: таблица + нормы ERD): `laptop`, `monitor_peripherals`, `small_equipment_lt300`, `home_furniture_desk` |
+| U10 | помечено | QR/«VERI*FACTU» (RD 1007/2023 DF 1 -> RD 1619/2012 art. 6.5): «не подтверждено источником» |
+| U11 | уточнено | на 02.12.2026 resolución о convalidación нет (sources/boe/BOE-scan_convalidacion-RDL-2026_2026-12-02.txt); Cortes распущены (RD 806/2026, по преамбуле RDL); порядок/срок convalidación — «не подтверждено источником»: cambios_2027, `difficult_justification` |
+| U12 | сужено | `rc_insurance`: V1675-25 = архитектор после cese, подтверждает общий принцип |
+| U13 | помечено | включение зарубежного дохода до начала деятельности в 130 — «не подтверждено источником»: residencia (`sourced: false`) |
+
+Прочее: eval q04d, q01a переведены в `sourced: false`. Валидация: deductions.yaml (51 пункт) и eval/questions.yaml (59 общих вопросов) парсятся PyYAML.
+
+## E8 (lead, 2026-12-02)
+- topics/iva_servicios_cliente_no_ue.md rule 1: recipient NIF mandatory only in RD 1619/2012 art. 6.1.d cases; for a non-EU client optional (was: mandatory).

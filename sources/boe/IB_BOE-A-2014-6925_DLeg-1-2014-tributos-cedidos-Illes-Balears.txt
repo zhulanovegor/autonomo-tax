@@ -1,0 +1,561 @@
+# Consolidated text snapshot of BOE-A-2014-6925 (DLeg 1/2014 Illes Balears tributos cedidos - IRPF blocks). Source: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/<block>
+# Plain text, tags stripped; table rows rendered as 'cell | cell | ...'. Every version in force over time is kept with its fecha_vigencia.
+
+=== BLOCK a1 :: Artículo 1 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a1
+--- VERSION fecha_vigencia=2014-06-08 publicada_en=BOE-A-2014-6925 (2014-06-07)
+Artículo 1. Escala autonómica del impuesto aplicable a la base liquidable general.
+La escala autonómica del impuesto sobre la renta de las personas físicas aplicable a la base liquidable general será la siguiente:
+Base liquidable desde (euros) | Cuota íntegra (euros) | Resto de base liquidable hasta (euros) | Tipo aplicable (%)
+0,00 | 0,00 | 17.707,20 | 12
+17.707,20 | 2.124,86 | 15.300,00 | 14
+33.007,20 | 4.266,86 | 20.400,00 | 18,5
+53.407,20 | 8.040,86 | En adelante | 21,5
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1059 (2014-12-30)
+Artículo 1. Escala autonómica del impuesto aplicable a la base liquidable general.
+La escala autonómica del impuesto sobre la renta de las personas físicas aplicable a la base liquidable general será la siguiente:
+Base liquidable desde (euros) | Cuota íntegra (euros) | Resto de base liquidable hasta (euros) | Tipo aplicable (%)
+0 | 0 | 10.000,00 | 9,50
+10.000,00 | 950,00 | 8.000,00 | 11,75
+18.000,00 | 1.890,00 | 12.000,00 | 14,75
+30.000,00 | 3.660,00 | 18.000,00 | 17,75
+48.000,00 | 6.855,00 | 27.000,00 | 19,25
+75.000,00 | 12.052,50 | En adelante | 21,50
+Se modifica por la disposición final 2.1 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+--- VERSION fecha_vigencia=2015-12-31 publicada_en=BOE-A-2016-824 (2015-12-30)
+Artículo 1. Escala autonómica del impuesto aplicable a la base liquidable general.
+La escala autonómica del impuesto sobre la renta de las personas físicas aplicable a la base liquidable general es la siguiente:
+Base liquidable desde (euros) | Cuota íntegra (euros) | Resto de base liquidable hasta (euros) | Tipo aplicable (%)
+0 | 0 | 10.000 | 9,50
+10.000 | 950 | 8.000 | 11,75
+18.000 | 1.890 | 12.000 | 14,75
+30.000 | 3.660 | 18.000 | 17,75
+48.000 | 6.855 | 22.000 | 19,25
+70.000 | 11.090 | 20.000 | 22
+90.000 | 15.490 | 30.000 | 23
+120.000 | 22.390 | 55.000 | 24
+175.000 | 35.590 | En adelante | 25
+Se modifica por la disposición final 2.1 de la Ley 12/2015, de 29 de diciembre. Ref. BOE-A-2016-824.
+Se modifica por la disposición final 2.1 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+--- VERSION fecha_vigencia=2024-01-01 publicada_en=BOE-A-2024-1569 (2023-12-30)
+Artículo 1. Escala autonómica del impuesto aplicable a la base liquidable general.
+La escala autonómica del impuesto sobre la renta de las personas físicas aplicable a la base liquidable general es la siguiente:
+Base liquidable desde – Euros | Cuota íntegra – Euros | Resto de base liquidable hasta – Euros | Tipo aplicable – Porcentaje
+0 | 0 | 10.000 | 9
+10.000 | 900 | 8.000 | 11,25
+18.000 | 1.800 | 12.000 | 14,25
+30.000 | 3.510 | 18.000 | 17,50
+48.000 | 6.660 | 22.000 | 19
+70.000 | 10.840 | 20.000 | 21,75
+90.000 | 15.190 | 30.000 | 22,75
+120.000 | 22.015 | 55.000 | 23,75
+175.000 | 35.077,50 | En adelante | 24,75
+Se modifica por la disposición final 2.1 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se modifica por la disposición final 2.1 de la Ley 12/2015, de 29 de diciembre. Ref. BOE-A-2016-824.
+Se modifica por la disposición final 2.1 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+
+=== BLOCK a2 :: Artículo 2 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a2
+--- VERSION fecha_vigencia=2014-06-08 publicada_en=BOE-A-2014-6925 (2014-06-07)
+Artículo 2. Deducción autonómica para los declarantes con discapacidad física, psíquica o sensorial o con descendientes con esta condición.
+1. Por cada contribuyente y, en su caso, por cada miembro de la unidad familiar residente en las Illes Balears que tenga la consideración legal de persona con discapacidad física, psíquica o sensorial, se establecen las siguientes deducciones según la naturaleza y el grado de la minusvalía:
+a) Minusvalía física o sensorial de grado igual o superior al 33 % e inferior al 65 %: 80 euros.
+b) Minusvalía física o sensorial de grado igual o superior al 65 %: 150 euros.
+c) Minusvalía psíquica de grado igual o superior al 33 %: 150 euros.
+2. En el caso de que los cónyuges hayan optado por la tributación individual y tengan derecho al mínimo por descendientes regulado, en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, cada uno tendrá derecho a aplicarse íntegramente la deducción.
+3. Tendrán derecho a esta deducción aquellos contribuyentes para los que la cantidad resultante de la suma de su base imponible general y de su base imponible del ahorro, menos el mínimo del contribuyente y el mínimo por descendientes, no supere el importe de 12.000 euros en el caso de tributación individual y de 24.000 euros en el caso de tributación conjunta.
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1059 (2014-12-30)
+Artículo 2. Incremento del mínimo personal y familiar.
+Se incrementan en un 10 % los importes correspondientes a los mínimos del contribuyente, por descendientes y por discapacidad, que forman parte del mínimo personal y familiar, siguientes:
+a) El mínimo del contribuyente mayor de 65 años.
+b) El mínimo para el tercer descendiente y el mínimo por el cuarto y los siguientes descendientes.
+c) El mínimo por discapacidad.
+Se modifica por la disposición final 2.3 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+--- VERSION fecha_vigencia=2023-11-26 publicada_en=BOE-A-2023-24913 (2023-11-25)
+Artículo 2. Incremento del mínimo personal y familiar.
+Se incrementan en un 10 % los importes correspondientes a los mínimos del contribuyente, por descendientes y por discapacidad, que forman parte del mínimo personal y familiar, siguientes:
+a) El mínimo del contribuyente mayor de sesenta y cinco años y mayor de setenta y cinco años.
+b) El mínimo por el segundo, el mínimo por el tercero y el mínimo por el cuarto y siguientes descendientes.
+c) El mínimo por ascendientes.
+d) El mínimo por discapacidad.
+Se modifica por el art. 1 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se modifica por la disposición final 2.3 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+
+=== BLOCK a3bis :: Artículo 3 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a3bis
+--- VERSION fecha_vigencia=2016-12-31 publicada_en=BOE-A-2017-558 (2016-12-31)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears a favor de determinados colectivos.
+1. Los contribuyentes menores de 36 años, las personas con un grado de minusvalía física o sensorial igual o superior al 65 % o con un grado de minusvalía psíquica igual o superior al 33 %, y el padre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa podrán deducir, de la cuota íntegra autonómica, el 15 % de los importes satisfechos en el período impositivo, con un máximo de 300 euros anuales, siempre y cuando se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que se haya constituido el depósito de la fianza a la que se refiere el artículo 36.1 de la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, a favor del Instituto Balear de la Vivienda.
+c) Que, durante al menos la mitad del período impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 kilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda se encuentre ubicada fuera de las Illes Balears o en otra isla.
+d) Que el contribuyente no tenga derecho en el mismo período impositivo a ninguna deducción por inversión en vivienda habitual.
+2. En todo caso, la aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 30.000 euros en el caso de tributación conjunta y de 18.000 euros en el de tributación individual. En caso de tributación conjunta, solo podrán beneficiarse de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de les cuantías efectivamente satisfechas por estos.
+No obstante, en el caso de familias numerosas, los límites cuantitativos a que se refiere el párrafo anterior serán de 36.000 euros para el caso de tributación conjunta y de 24.000 euros para el caso de tributación individual.
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2018-01-01 publicada_en=BOE-A-2018-929 (2017-12-29)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears a favor de determinados colectivos.
+1. Los contribuyentes menores de 36 años, las personas con un grado de minusvalía física o sensorial igual o superior al 65% o con un grado de minusvalía psíquica igual o superior al 33%, y el padre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa podrán deducir, de la cuota íntegra autonómica, el 15% de los importes satisfechos en el período impositivo, con un máximo de 400 euros anuales, siempre y cuando se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que se haya constituido el depósito de la fianza a la que se refiere el artículo 36.1 de la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, a favor del Instituto Balear de la Vivienda.
+c) Que, durante al menos la mitad del período impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 kilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda se encuentre ubicada fuera de las Illes Balears o en otra isla.
+d) Que el contribuyente no tenga derecho en el mismo período impositivo a ninguna deducción por inversión en vivienda habitual.
+2. En todo caso, la aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 34.000 euros en el caso de tributación conjunta y de 20.000 euros en el de tributación individual. En caso de tributación conjunta, solo podrán beneficiarse de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de les cuantías efectivamente satisfechas por estos.
+No obstante, en el caso de familias numerosas, los límites cuantitativos a que se refiere el párrafo anterior serán de 40.000 euros para el caso de tributación conjunta y de 26.000 euros para el caso de tributación individual.
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2022-01-01 publicada_en=BOE-A-2022-807 (2021-12-30)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears a favor de determinados colectivos.
+1. Los contribuyentes menores de 36 años, las personas con un grado de minusvalía física o sensorial igual o superior al 65% o con un grado de minusvalía psíquica igual o superior al 33%, y el padre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las que prevé el artículo 7.7 de la citada Ley 8/2018, podrán deducir, de la cuota íntegra autonómica, el 15% de los importes satisfechos en el período impositivo, con un máximo de 400 euros anuales, siempre que se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que se haya constituido el depósito de la fianza a la que se refiere el artículo 36.1 de la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, a favor del Instituto Balear de la Vivienda.
+c) Que, durante al menos la mitad del período impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 kilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda se encuentre ubicada fuera de las Illes Balears o en otra isla.
+d) Que el contribuyente no tenga derecho en el mismo período impositivo a ninguna deducción por inversión en vivienda habitual.
+2. En todo caso, la aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 34.000 euros en el caso de tributación conjunta y de 20.000 euros en el de tributación individual. En caso de tributación conjunta, solo podrán beneficiarse de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de les cuantías efectivamente satisfechas por estos.
+No obstante, en el caso de cualquiera de las familias numerosas o monoparentales a que se refieren los artículos 6 y 7.7 de la Ley 8/2018 mencionada en el apartado anterior, los límites cuantitativos a que se refiere el párrafo anterior son de 40.000 euros para el caso de tributación conjunta y de 26.000 euros para el caso de tributación individual.
+Se modifica por la disposición final 2.1 y 2 de la Ley 5/2021, de 28 de diciembre. Ref. BOE-A-2022-807
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2022-03-31 publicada_en=BOE-A-2022-9389 (2022-03-31)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears a favor de determinados colectivos.
+1. Los contribuyentes menores de 36 años, las personas con un grado de minusvalía física o sensorial igual o superior al 65% o con un grado de minusvalía psíquica igual o superior al 33%, y el padre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las que prevé el artículo 7.7 de la citada Ley 8/2018, podrán deducir, de la cuota íntegra autonómica, el 15% de los importes satisfechos en el período impositivo, con un máximo de 400 euros anuales, siempre que se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que se haya constituido el depósito de la fianza a la que se refiere el artículo 36.1 de la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, a favor del Instituto Balear de la Vivienda.
+c) Que, durante al menos la mitad del período impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 kilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda se encuentre ubicada fuera de las Illes Balears o en otra isla.
+d) Que el contribuyente no tenga derecho en el mismo período impositivo a ninguna deducción por inversión en vivienda habitual.
+2. En todo caso, la aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 37.400 euros en el caso de tributación conjunta y de 22.000 euros en el de tributación individual. En caso de tributación conjunta, solo podrán beneficiarse de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de las cuantías efectivamente satisfechas por estos.
+No obstante, en el caso de cualesquiera de las familias numerosas o monoparentales a que hacen referencia los artículos 6 y 7.7 de la Ley 8/2018, mencionada en el apartado anterior, los límites cuantitativos a que se refiere el párrafo anterior son de 44.000 euros para el caso de tributación conjunta y de 28.600 euros para el caso de tributación individual.
+Se modifica el apartado 2 por la disposición final 2.2 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.1 y 2 de la Ley 5/2021, de 28 de diciembre. Ref. BOE-A-2022-807
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2022-12-31 publicada_en=BOE-A-2023-2980 (2022-12-31)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears a favor de determinados colectivos.
+1. Los contribuyentes menores de 36 años, las personas con un grado de minusvalía física o sensorial igual o superior al 65 % o con un grado de minusvalía psíquica igual o superior al 33%, y el padre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las que prevé el artículo 7.7 de la citada Ley 8/2018, podrán deducir, de la cuota íntegra autonómica, el 15% de los importes satisfechos en el período impositivo, con un máximo de 440 euros anuales, siempre que se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que se haya constituido el depósito de la fianza a la que se refiere el artículo 36.1 de la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, a favor del Instituto Balear de la Vivienda.
+c) Que, durante al menos la mitad del período impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 kilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda se encuentre ubicada fuera de las Illes Balears o en otra isla.
+d) Que el contribuyente no tenga derecho en el mismo período impositivo a ninguna deducción por inversión en vivienda habitual.
+2. En cualquier caso, la aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 52.800 euros en el caso de tributación conjunta y de 33.000 euros en el de tributación individual. En caso de tributación conjunta, sólo podrán beneficiarse de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de las cuantías efectivamente satisfechas por estos.
+Se modifica por la disposición final 4.2 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica el apartado 2 por la disposición final 2.2 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.1 y 2 de la Ley 5/2021, de 28 de diciembre. Ref. BOE-A-2022-807
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2023-11-26 publicada_en=BOE-A-2023-24913 (2023-11-25)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears.
+1. Los contribuyentes menores de treinta y seis años, y también los mayores de sesenta y cinco años que no ejerzan ninguna actividad laboral o profesional, que sean arrendatarios de una vivienda habitual en el territorio de las Illes Balears pueden deducir, de la cuota íntegra autonómica, el 15 % de los importes satisfechos en el periodo impositivo, con un máximo de 530 euros anuales, siempre que se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que, durante al menos la mitad del periodo impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 quilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda esté ubicada fuera de las Illes Balears o en otra isla, o genere, por el contribuyente o el resto de miembros de su unidad familiar, rendimientos del capital inmobiliario durante el mismo periodo impositivo.
+c) Que el contribuyente no tenga derecho en el mismo periodo impositivo a ninguna deducción por inversión en vivienda habitual.
+2. La aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 52.800 euros en el caso de tributación conjunta y de 33.000 euros en el de tributación individual. En caso de tributación conjunta, solo se pueden beneficiar de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de las cuantías efectivamente satisfechas por estos.
+3. Cuando el contribuyente sea menor de treinta años, tenga reconocido un grado de discapacidad igual o superior al 33 %, tenga derecho al mínimo por discapacidad de ascendientes o descendientes en el impuesto sobre la renta de las personas físicas, o sea el padre, la madre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las que prevé el artículo 7.7 de la Ley 8/2018 mencionada, pueden deducir el 20 % de los importes satisfechos en el periodo impositivo, con un máximo de 650 euros anuales, siempre que se cumplan los requisitos establecidos en el apartado 1 de este artículo, con los límites de renta a que se refiere el apartado 2 anterior.
+No obstante, en el supuesto de familias numerosas o monoparentales, los límites de renta a que se refiere el apartado 2 de este artículo se incrementarán un 20 %.
+Se modifica por el art. 2 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se modifica por la disposición final 4.2 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica el apartado 2 por la disposición final 2.2 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.1 y 2 de la Ley 5/2021, de 28 de diciembre. Ref. BOE-A-2022-807
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2025-07-25 publicada_en=BOE-A-2025-22028 (2025-07-24)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears.
+1. Los contribuyentes menores de treinta y seis años, y también los mayores de sesenta y cinco años que no ejerzan ninguna actividad laboral o profesional, que sean arrendatarios de una vivienda habitual en el territorio de las Illes Balears pueden deducir, de la cuota íntegra autonómica, el 15 % de los importes satisfechos en el periodo impositivo, con un máximo de 530 euros anuales, siempre que se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que, durante al menos la mitad del periodo impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 quilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda esté ubicada fuera de las Illes Balears o en otra isla, o genere, por el contribuyente o el resto de miembros de su unidad familiar, rendimientos del capital inmobiliario durante el mismo periodo impositivo.
+c) Que el contribuyente no tenga derecho en el mismo periodo impositivo a ninguna deducción por inversión en vivienda habitual.
+2. La aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 52.800 euros en el caso de tributación conjunta y de 33.000 euros en el de tributación individual. En caso de tributación conjunta, solo se pueden beneficiar de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de las cuantías efectivamente satisfechas por estos.
+3. Cuando el contribuyente sea menor de 30 años, tenga reconocido un grado de discapacidad igual o superior al 33%, tenga derecho al mínimo por discapacidad de ascendientes o descendientes en el impuesto sobre la renta de las personas físicas, o sea el padre, la madre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las previstas en el artículo 7.7 de la citada Ley 8/2018, o un trabajador autónomo que esté de alta en el régimen especial de trabajadores autónomos o por cuenta propia de la Seguridad Social que proceda un mínimo de 183 días a lo largo del periodo impositivo correspondiente, se podrá deducir el 20% de los importes satisfechos en el periodo impositivo, con un máximo de 650 euros anuales, o, en el caso de familias numerosas de categoría especial, siempre que se cumplan los requisitos establecidos en el apartado 1 de este artículo, con los límites de renta a que se refiere el apartado 2 anterior.
+Además, en el supuesto de familias numerosas o monoparentales de las previstas en el artículo 7.7 de la citada Ley 8/2018, los límites de renta a que se refiere el apartado 2 de este artículo se incrementarán en un 20% y, en el caso particular de familias numerosas de categoría especial, en un 30%.
+Se modifica el apartado 3 por la disposición final 2.1 de la Ley 6/2025, de 23 de julio. Ref. BOE-A-2025-22028
+Se modifica por el art. 2 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se modifica por la disposición final 4.2 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica el apartado 2 por la disposición final 2.2 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.1 y 2 de la Ley 5/2021, de 28 de diciembre. Ref. BOE-A-2022-807
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+--- VERSION fecha_vigencia=2026-06-14 publicada_en=BOE-A-2026-15579 (2026-06-13)
+Artículo 3 bis. Deducción autonómica por el arrendamiento de la vivienda habitual en el territorio de las Illes Balears.
+1. Los contribuyentes menores de treinta y seis años, y también los mayores de sesenta y cinco años que no ejerzan ninguna actividad laboral o profesional, que sean arrendatarios de una vivienda habitual en el territorio de las Illes Balears pueden deducir, de la cuota íntegra autonómica, el 15 % de los importes satisfechos en el periodo impositivo, con un máximo de 530 euros anuales, siempre que se cumplan los siguientes requisitos:
+a) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por este, y que la duración del contrato de arrendamiento sea igual o superior a un año.
+b) Que, durante al menos la mitad del periodo impositivo, ni el contribuyente ni ninguno de los miembros de su unidad familiar sean titulares, del pleno dominio o de un derecho real de uso o disfrute, de otra vivienda distante a menos de 70 quilómetros de la vivienda arrendada, excepto en los casos en que la otra vivienda esté ubicada fuera de las Illes Balears o en otra isla, o genere, por el contribuyente o el resto de miembros de su unidad familiar, rendimientos del capital inmobiliario durante el mismo periodo impositivo.
+c) Que el contribuyente no tenga derecho en el mismo periodo impositivo a ninguna deducción por inversión en vivienda habitual.
+2. La aplicación de esta deducción exige que la base imponible total del contribuyente no supere el importe de 52.800 euros en el caso de tributación conjunta y de 33.000 euros en el de tributación individual. En caso de tributación conjunta, solo se pueden beneficiar de esta deducción los contribuyentes integrados en la unidad familiar que cumplan las condiciones establecidas en el apartado anterior y por el importe de las cuantías efectivamente satisfechas por estos.
+3. Cuando el contribuyente sea menor de treinta años, tenga reconocido un grado de discapacidad igual o superior al 33 %, tenga derecho al mínimo por discapacidad de ascendientes o descendentes en el impuesto sobre la renta de las personas físicas, o sea el padre, la madre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, o una familia monoparental de las previstas en el artículo 7.7 de la citada Ley 8/2018, o un trabajador autónomo que esté dado de alta en el régimen especial de trabajadores autónomos o por cuenta propia de la Seguridad Social que proceda durante un mínimo de 183 días a lo largo del periodo impositivo correspondiente, se podrá deducir el 20 % de los importes satisfechos en el periodo impositivo, con un máximo de 650 euros anuales, siempre que se cumplan los requisitos establecidos en el apartado 1 de este artículo, con los límites de renta a que se refiere el apartado 2 anterior.
+Además, en el supuesto de familias numerosas o monoparentales de las previstas en el artículo 7.7 de la citada Ley 8/2018, los límites de renta a que se refiere el apartado 2 de este artículo se incrementarán en un 20 % y, en el caso particular de familias numerosas de categoría especial, en un 30 %.
+Se modifica el apartado 3 por la disposición final 67.1 de la Ley 4/2026, de 11 de junio. Ref. BOE-A-2026-15579#df-67
+Se modifica el apartado 3 por la disposición final 2.1 de la Ley 6/2025, de 23 de julio. Ref. BOE-A-2025-22028
+Se modifica por el art. 2 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se modifica por la disposición final 4.2 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica el apartado 2 por la disposición final 2.2 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.1 y 2 de la Ley 5/2021, de 28 de diciembre. Ref. BOE-A-2022-807
+Se modifica por la disposición final 2.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929
+Se añade por la disposición final 3.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558.
+
+=== BLOCK a6 :: Artículo 6 :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a6
+--- VERSION fecha_vigencia=2014-06-08 publicada_en=BOE-A-2014-6925 (2014-06-07)
+Artículo 6. Deducción autonómica en concepto de gastos en primas de seguros individuales de salud.
+1. Se establece una deducción del 15 % de los gastos satisfechos por el contribuyente durante el ejercicio en concepto de primas de seguros individuales de salud.
+2. Para poder aplicar esta deducción será necesario que se cumplan los requisitos y las condiciones que se indican a continuación.
+a) Los contribuyentes y los beneficiarios del seguro deberán tener residencia en las Illes Balears y cumplir alguna de las siguientes características personales:
+1.ª Ser miembro de una familia numerosa.
+2.ª Ser mayor de 65 años.
+3.ª Sufrir una discapacidad que implique un grado de minusvalía igual o superior al 65 %.
+b) El contribuyente no deberá haber obtenido, durante el ejercicio, rendimientos de actividades económicas sujetos al impuesto sobre la renta de las personas físicas.
+c) La suma de la base imponible general más la base imponible del ahorro, menos el mínimo del contribuyente y el mínimo por descendientes, no podrá superar la cuantía de 12.000 euros en caso de tributación individual y 25.000 euros en caso de tributación conjunta. No obstante, en el caso de familias numerosas, estos importes se elevarán a 24.000 euros en el caso de tributación individual y a 36.000 euros en el supuesto de tributación conjunta.
+d) Solo darán derecho a deducción los gastos de primas de seguros individuales destinadas única y exclusivamente a cubrir gastos de asistencia sanitaria. A estos efectos, no darán derecho a deducción las primas vinculadas únicamente a asistencia dental, ni tampoco las abonadas en concepto de seguros privados derivados del régimen de las mutualidades de funcionarios u otros colectivos.
+e) A los efectos de la aplicación de esta deducción, solo se podrán tener en cuenta los descendientes miembros de la familia numerosa que, a su vez, den derecho al mínimo por descendientes regulado en el artículo 58 de la Ley 35/2006. Y, en caso de que los cónyuges miembros ascendentes de la familia numerosa hayan optado por la tributación individual y tengan derecho a la reducción prevista, en concepto de mínimo por descendientes, en el artículo 58 de la Ley 35/2006, cada uno tendrá derecho a aplicarse la mitad de la deducción correspondiente a los gastos derivados de primas de seguro por miembros descendientes de la familia numerosa.
+f) En el supuesto de familia numerosa, se deberá tener reconocida administrativamente esta condición, en los términos establecidos en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+--- VERSION fecha_vigencia=2015-01-01 publicada_en=BOE-A-2015-1059 (2014-12-30)
+Artículo 6. Deducción autonómica en concepto de gastos en primas de seguros individuales de salud.
+1. Se establece una deducción del 15 % de los gastos satisfechos por el contribuyente durante el ejercicio en concepto de primas de seguros individuales de salud.
+2. Para poder aplicar esta deducción será necesario que se cumplan los requisitos y las condiciones que se indican a continuación.
+a) Los contribuyentes y los beneficiarios del seguro deberán tener residencia en las Illes Balears y cumplir alguna de las siguientes características personales:
+1.ª Ser miembro de una familia numerosa.
+2.ª Ser mayor de 65 años.
+3.ª Sufrir una discapacidad que implique un grado de minusvalía igual o superior al 65 %.
+b) El contribuyente no deberá haber obtenido, durante el ejercicio, rendimientos de actividades económicas sujetos al impuesto sobre la renta de las personas físicas.
+c) La base imponible total del contribuyente no podrá superar la cuantía de 12.500 euros en caso de tributación individual y 25.000 euros en caso de tributación conjunta. No obstante, en el caso de familias numerosas, estos importes se elevarán a 24.000 euros en caso de tributación individual y a 36.000 euros en caso de tributación conjunta.
+d) Solo darán derecho a deducción los gastos de primas de seguros individuales destinadas única y exclusivamente a cubrir gastos de asistencia sanitaria. A estos efectos, no darán derecho a deducción las primas vinculadas únicamente a asistencia dental, ni tampoco las abonadas en concepto de seguros privados derivados del régimen de las mutualidades de funcionarios u otros colectivos.
+e) A los efectos de la aplicación de esta deducción, solo se podrán tener en cuenta los descendientes miembros de la familia numerosa que, a su vez, den derecho al mínimo por descendientes regulado en el artículo 58 de la Ley 35/2006. Y, en caso de que los cónyuges miembros ascendentes de la familia numerosa hayan optado por la tributación individual y tengan derecho a la reducción prevista, en concepto de mínimo por descendientes, en el artículo 58 de la Ley 35/2006, cada uno tendrá derecho a aplicarse la mitad de la deducción correspondiente a los gastos derivados de primas de seguro por miembros descendientes de la familia numerosa.
+f) En el supuesto de familia numerosa, se deberá tener reconocida administrativamente esta condición, en los términos establecidos en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+Se modifica el apartado 2.c) por la disposición final 2.11 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+--- VERSION fecha_vigencia=2015-12-31 publicada_en=BOE-A-2016-824 (2015-12-30)
+Artículo 6. Deducción autonómica para los declarantes con discapacidad física, psíquica o sensorial o con descendientes con esta condición.
+1. Por cada contribuyente y, en su caso, por cada miembro de la unidad familiar residente en las Illes Balears que tenga la consideración legal de persona con discapacidad física, psíquica o sensorial, se establecen las siguientes deducciones según la naturaleza y el grado de la minusvalía:
+a) Minusvalía física o sensorial de grado igual o superior al 33 % e inferior al 65%: 80 euros.
+b) Minusvalía física o sensorial de grado igual o superior al 65 %: 150 euros.
+c) Minusvalía psíquica de grado igual o superior al 33 %: 150 euros.
+2. En caso de que los cónyuges hayan optado por la tributación individual y tengan derecho al mínimo por descendientes que regula el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, cada uno tiene derecho a aplicarse íntegramente la deducción.
+3. Tienen derecho a esta deducción los contribuyentes para los que la cuantía resultante de la suma de su base imponible general y de su base imponible del ahorro, menos el mínimo del contribuyente y el mínimo por descendientes, no supere el importe de 12.500 euros en el caso de tributación individual y de 25.000 euros en el caso de tributación conjunta.
+Se modifica por la disposición final 2.6 de la Ley 12/2015, de 29 de diciembre. Ref. BOE-A-2016-824.
+Se modifica el apartado 2.c) por la disposición final 2.11 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+--- VERSION fecha_vigencia=2022-03-31 publicada_en=BOE-A-2022-9389 (2022-03-31)
+Artículo 6. Deducción autonómica para los declarantes con discapacidad física, psíquica o sensorial o con descendientes con esta condición.
+1. Por cada contribuyente y, en su caso, por cada miembro de la unidad familiar residente en las Illes Balears que tenga la consideración legal de persona con discapacidad física, psíquica o sensorial, se establecen las siguientes deducciones según la naturaleza y el grado de la minusvalía:
+a) Minusvalía física o sensorial de grado igual o superior al 33 % e inferior al 65%: 80 euros.
+b) Minusvalía física o sensorial de grado igual o superior al 65 %: 150 euros.
+c) Minusvalía psíquica de grado igual o superior al 33 %: 150 euros.
+2. En caso de que los cónyuges hayan optado por la tributación individual y tengan derecho al mínimo por descendientes que regula el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, cada uno tiene derecho a aplicarse íntegramente la deducción.
+3. Tienen derecho a esta deducción los contribuyentes para los cuales la cuantía resultante de la suma de su base imponible general y de su base imponible del ahorro, menos el mínimo del contribuyente y el mínimo por descendientes, no supere el importe de 13.750 euros en el caso de tributación individual y de 27.500 euros en el caso de tributación conjunta.
+Se modifica el apartado 3 por la disposición final 2.9 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.6 de la Ley 12/2015, de 29 de diciembre. Ref. BOE-A-2016-824.
+Se modifica el apartado 2.c) por la disposición final 2.11 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+--- VERSION fecha_vigencia=2022-12-31 publicada_en=BOE-A-2023-2980 (2022-12-31)
+Artículo 6. Deducción autonómica para los declarantes con discapacidad física, psíquica o sensorial o con descendientes con esta condición.
+1. Por cada contribuyente y, en su caso, por cada miembro de la unidad familiar residente en las Illes Balears que tenga la consideración legal de persona con discapacidad física, psíquica o sensorial, se establecen las siguientes deducciones según la naturaleza y el grado de la minusvalía:
+a) Minusvalía física o sensorial de grado igual o superior al 33 % e inferior al 65 %: 88 euros.
+b) Minusvalía física o sensorial de grado igual o superior al 65 %: 165 euros.
+c) Minusvalía psíquica de grado igual o superior al 33 %: 165 euros.
+2. En caso de que los cónyuges hayan optado por la tributación individual y tengan derecho al mínimo por descendientes que regula el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, cada uno tiene derecho a aplicarse íntegramente la deducción.
+3. Tienen derecho a esta deducción los contribuyentes para quienes la cuantía resultante de la suma de su base imponible total no supere el importe de 33.000 euros en caso de tributación individual y de 52.800 euros en caso de tributación conjunta.
+Se modifican los apartados 1 y 3 por la disposición final 4.13 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica el apartado 3 por la disposición final 2.9 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se modifica por la disposición final 2.6 de la Ley 12/2015, de 29 de diciembre. Ref. BOE-A-2016-824.
+Se modifica el apartado 2.c) por la disposición final 2.11 de la Ley 13/2014, de 29 de diciembre. Ref. BOE-A-2015-1059.
+
+=== BLOCK a6-12 :: Artículo 6 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a6-12
+--- VERSION fecha_vigencia=2018-12-31 publicada_en=BOE-A-2019-996 (2018-12-29)
+Artículo 6 bis. Deducción por gastos relativos a los descendientes o acogidos menores de seis años por motivos de conciliación.
+1. Se establece una deducción del 40%, con un límite de 600 euros, del importe anual satisfecho por los gastos derivados de la prestación de los siguientes servicios a descendientes o acogidos menores de seis años:
+a) Estancias de niños de 0 a 3 años en escuelas infantiles o en guarderías.
+b) Servicio de custodia, servicio de comedor y actividades extraescolares de niños de 3 a 6 años en centros educativos.
+c) Contratación laboral de una persona para cuidar del menor.
+2. Para poder aplicar esta deducción se tienen que cumplir los requisitos siguientes:
+a) Que los contribuyentes desarrollen actividades por cuenta ajena o por cuenta propia generadoras de rendimientos del trabajo o de rendimientos de actividades económicas.
+b) Que la base imponible total no supere el importe de 30.000 euros en el caso de tributación individual y de 48.000 euros en el de tributación conjunta.
+c) Que el pago de los gastos que dan derecho a la deducción se haga mediante tarjeta de crédito o de débito, transferencia bancaria, cheque nominativo o ingreso en cuentas de entidades de crédito.
+3. En el supuesto de deducción de los gastos de la contratación de una persona empleada, esta tiene que estar dada de alta en el régimen especial para empleados del hogar de la Seguridad Social.
+4. Cuando dos contribuyentes tengan derecho a la aplicación de esta deducción y opten por la declaración individual, se tiene que prorratear entre ellos por partes iguales.
+5. Si todos los descendientes o acogidos dejan de ser menores de seis años a lo largo del año, el límite máximo de la deducción se tiene que prorratear por la suma del número de días en qué los descendientes o acogidos hayan sido menores de seis años durante el año natural. También se tiene que prorratear de la misma forma el límite máximo de la deducción si los descendientes han nacido o han sido adoptados a lo largo del año, o si los menores han sido acogidos a lo largo del año.
+Se añade por la disposición final 2.3 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996
+--- VERSION fecha_vigencia=2022-03-31 publicada_en=BOE-A-2022-9389 (2022-03-31)
+Artículo 6 bis. Deducción por gastos relativos a los descendientes o acogidos menores de seis años por motivos de conciliación.
+1. Se establece una deducción del 40%, con un límite de 600 euros, del importe anual satisfecho por los gastos derivados de la prestación de los siguientes servicios a descendientes o acogidos menores de seis años:
+a) Estancias de niños de 0 a 3 años en escuelas infantiles o en guarderías.
+b) Servicio de custodia, servicio de comedor y actividades extraescolares de niños de 3 a 6 años en centros educativos.
+c) Contratación laboral de una persona para cuidar del menor.
+2. Para poder aplicar esta deducción se tienen que cumplir los requisitos siguientes:
+a) Que los contribuyentes desarrollen actividades por cuenta ajena o por cuenta propia generadoras de rendimientos del trabajo o de rendimientos de actividades económicas.
+b) Que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el de tributación conjunta.
+c) Que el pago de los gastos que dan derecho a la deducción se haga mediante tarjeta de crédito o de débito, transferencia bancaria, cheque nominativo o ingreso en cuentas de entidades de crédito.
+3. En el supuesto de deducción de los gastos de la contratación de una persona empleada, esta tiene que estar dada de alta en el régimen especial para empleados del hogar de la Seguridad Social.
+4. Cuando dos contribuyentes tengan derecho a la aplicación de esta deducción y opten por la declaración individual, se tiene que prorratear entre ellos por partes iguales.
+5. Si todos los descendientes o acogidos dejan de ser menores de seis años a lo largo del año, el límite máximo de la deducción se tiene que prorratear por la suma del número de días en qué los descendientes o acogidos hayan sido menores de seis años durante el año natural. También se tiene que prorratear de la misma forma el límite máximo de la deducción si los descendientes han nacido o han sido adoptados a lo largo del año, o si los menores han sido acogidos a lo largo del año.
+Se modifica la letra b) del apartado 2 por la disposición final 2.10 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se añade por la disposición final 2.3 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996
+--- VERSION fecha_vigencia=2022-12-31 publicada_en=BOE-A-2023-2980 (2022-12-31)
+Artículo 6 bis. Deducción por gastos relativos a los descendientes o acogidos menores de seis años por motivos de conciliación.
+1. Se establece una deducción del 40 %, con un límite de 660 euros, del importe anual satisfecho por los gastos derivados de la prestación de los siguientes servicios a descendientes o acogidos menores de seis años:
+a) Estancias de niños y niñas de cero a tres años en escuelas infantiles o en guarderías.
+b) Servicio de custodia, servicio de comedor y actividades extraescolares de niños y niñas de tres a seis años en centros educativos.
+c) Contratación laboral de una persona para cuidar del menor.
+2. Para poder aplicar esta deducción se tienen que cumplir los requisitos siguientes:
+a) Que los contribuyentes desarrollen actividades por cuenta ajena o por cuenta propia generadoras de rendimientos del trabajo o de rendimientos de actividades económicas.
+b) Que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el de tributación conjunta.
+c) Que el pago de los gastos que dan derecho a la deducción se haga mediante tarjeta de crédito o de débito, transferencia bancaria, cheque nominativo o ingreso en cuentas de entidades de crédito.
+3. En el supuesto de deducción de los gastos de la contratación de una persona empleada, esta tiene que estar dada de alta en el régimen especial para empleados del hogar de la Seguridad Social.
+4. Cuando dos contribuyentes tengan derecho a la aplicación de esta deducción y opten por la declaración individual, se tiene que prorratear entre ellos por partes iguales.
+5. Si todos los descendientes o acogidos dejan de ser menores de seis años a lo largo del año, el límite máximo de la deducción se tiene que prorratear por la suma del número de días en qué los descendientes o acogidos hayan sido menores de seis años durante el año natural. También se tiene que prorratear de la misma forma el límite máximo de la deducción si los descendientes han nacido o han sido adoptados a lo largo del año, o si los menores han sido acogidos a lo largo del año.
+Se modifica el apartado 1 por la disposición final 4.14 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica la letra b) del apartado 2 por la disposición final 2.10 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se añade por la disposición final 2.3 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996
+--- VERSION fecha_vigencia=2023-11-26 publicada_en=BOE-A-2023-24913 (2023-11-25)
+Artículo 6 bis. Deducción por gastos relativos a los descendientes o acogidos menores de seis años por motivos de conciliación.
+1. Se establece una deducción del 40 %, con un límite de 660 euros, del importe anual satisfecho por los gastos derivados de la prestación de los siguientes servicios a descendientes o acogidos menores de seis años:
+a) Estancias de niños y niñas de cero a tres años en escuelas infantiles o en guarderías.
+b) Servicio de custodia, servicio de comedor y actividades extraescolares de niños y niñas de tres a seis años en centros educativos.
+c) Contratación laboral de una persona para cuidar del menor.
+2. Para poder aplicar esta deducción se tienen que cumplir los requisitos siguientes:
+a) Que los contribuyentes desarrollen actividades por cuenta ajena o por cuenta propia generadoras de rendimientos del trabajo o de rendimientos de actividades económicas.
+b) Que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el de tributación conjunta.
+c) Que el pago de los gastos que dan derecho a la deducción se haga mediante tarjeta de crédito o de débito, transferencia bancaria, cheque nominativo o ingreso en cuentas de entidades de crédito.
+3. En el supuesto de deducción de los gastos de la contratación de una persona empleada, esta tiene que estar dada de alta en el régimen especial para empleados del hogar de la Seguridad Social.
+4. Cuando dos contribuyentes tengan derecho a la aplicación de esta deducción y opten por la declaración individual, se tiene que prorratear entre ellos por partes iguales.
+5. Si todos los descendientes o acogidos dejan de ser menores de seis años a lo largo del año, el límite máximo de la deducción se tiene que prorratear por la suma del número de días en qué los descendientes o acogidos hayan sido menores de seis años durante el año natural. También se tiene que prorratear de la misma forma el límite máximo de la deducción si los descendientes han nacido o han sido adoptados a lo largo del año, o si los menores han sido acogidos a lo largo del año.
+6. Cuando el contribuyente sea menor de treinta y seis años, tenga reconocido un grado de discapacidad igual o superior al 33 %, tenga derecho al mínimo por discapacidad de ascendientes o descendientes en el impuesto sobre la renta de las personas físicas, o sea el padre, la madre o los padres que convivan con el hijo o los hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las que prevé el artículo 7.7 de la Ley 8/2018 mencionada, pueden deducir el 50 % de los importes satisfechos en el periodo impositivo, con un máximo de 900 euros anuales, siempre que se cumplan los requisitos establecidos en los apartados 1 y 2 de este artículo, y sin perjuicio de tener en cuenta así mismo lo establecido en los apartados 3, 4 y 5 anteriores.
+No obstante, en el supuesto de familias numerosas o monoparentales, los límites de renta a que se refiere la letra b) del apartado 2 de este artículo se incrementarán un 20 %.
+Se añade por el art. 6 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se modifica el apartado 1 por la disposición final 4.14 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica la letra b) del apartado 2 por la disposición final 2.10 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se añade por la disposición final 2.3 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996
+--- VERSION fecha_vigencia=2025-07-11 publicada_en=BOE-A-2025-15047 (2025-07-10)
+Artículo 6 bis. Deducción por gastos relativos a los descendientes o acogidos menores de seis años por motivos de conciliación.
+1. Se establece una deducción del 40 %, con un límite de 660 euros, del importe anual satisfecho por los gastos derivados de la prestación de los siguientes servicios a descendientes o acogidos menores de seis años:
+a) Estancias de niños y niñas de cero a tres años en escuelas infantiles o en guarderías.
+b) Servicio de custodia, servicio de comedor y actividades extraescolares de niños y niñas de tres a seis años en centros educativos.
+c) Contratación laboral de una persona para cuidar del menor.
+2. Para poder aplicar esta deducción se tienen que cumplir los requisitos siguientes:
+a) Que los contribuyentes desarrollen actividades por cuenta ajena o por cuenta propia generadoras de rendimientos del trabajo o de rendimientos de actividades económicas.
+b) Que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el de tributación conjunta.
+c) Que el pago de los gastos que dan derecho a la deducción se haga mediante tarjeta de crédito o de débito, transferencia bancaria, cheque nominativo o ingreso en cuentas de entidades de crédito.
+3. En el supuesto de deducción de los gastos de la contratación de una persona empleada, esta tiene que estar dada de alta en el régimen especial para empleados del hogar de la Seguridad Social.
+4. Cuando dos contribuyentes tengan derecho a la aplicación de esta deducción y opten por la declaración individual, se tiene que prorratear entre ellos por partes iguales.
+5. Si todos los descendientes o acogidos dejan de ser menores de seis años a lo largo del año, el límite máximo de la deducción se tiene que prorratear por la suma del número de días en qué los descendientes o acogidos hayan sido menores de seis años durante el año natural. También se tiene que prorratear de la misma forma el límite máximo de la deducción si los descendientes han nacido o han sido adoptados a lo largo del año, o si los menores han sido acogidos a lo largo del año.
+6. Cuando el contribuyente sea menor de 36 años, tenga reconocido un grado de discapacidad igual o superior al 33 %, tenga derecho al mínimo por discapacidad de ascendientes o descendientes en el impuesto sobre la renta de las personas físicas, o sea el padre, madre o padres que convivan con el hijo o hijos sometidos a la patria potestad y que integren una familia numerosa, en los términos que establece el artículo 6 de la Ley 8/2018, de 13 de julio, de apoyo a las familias, o una familia monoparental de las que prevé el artículo 7.7 de la citada Ley 8/2018, o un trabajador autónomo que esté de alta en el régimen especial de trabajadores autónomos o por cuenta propia de la Seguridad Social que corresponda un mínimo de 183 días a lo largo del periodo impositivo correspondiente, se puede deducir el 50 % de los importes satisfechos en el periodo impositivo, con un máximo de 900 euros anuales, siempre que se cumplan los requisitos establecidos en los apartados 1 y 2 de este artículo, y sin perjuicio de tener en cuenta asimismo lo establecido en los apartados 3, 4 y 5 anteriores.
+Sin embargo, en el supuesto de familias numerosas o monoparentales, los límites de renta a que se refiere la letra b) del apartado 2 de este artículo se incrementarán un 20 %, y, en el caso particular de familias numerosas de categoría especial, un 30 %.
+Se modifica el apartado 6 por la disposición final 3 de la Ley 3/2025, de 4 de julio. Ref. BOE-A-2025-15047#df-3
+Se añade por el art. 6 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se modifica el apartado 1 por la disposición final 4.14 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-2980
+Se modifica la letra b) del apartado 2 por la disposición final 2.10 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+Se añade por la disposición final 2.3 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996
+
+=== BLOCK a6-13 :: Artículo 6 ter :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a6-13
+--- VERSION fecha_vigencia=2022-03-31 publicada_en=BOE-A-2022-9389 (2022-03-31)
+Artículo 6 ter. Deducción por acogida de personas desplazadas por el conflicto de Ucrania.
+1. Durante el ejercicio fiscal de 2022 se establece una deducción por la acogida de personas desplazadas desde Ucrania en los siguientes términos:
+a) El periodo mínimo de acogida para poder aplicar la deducción es de tres meses.
+b) El importe de la deducción por persona acogida es de 150 euros.
+c) El límite máximo de deducción por contribuyente es de 600 euros.
+d) Cuando dos contribuyentes tengan derecho a la aplicación de esta deducción y opten por la declaración individual, se prorratearán entre ellos, a partes iguales, tanto el importe como el límite máximo de la deducción.
+e) Entre las personas acogidas y las personas acogedoras no puede haber una relación de parentesco, ni por consanguinidad ni por afinidad, de hasta el segundo grado.
+f) La aplicación de esta deducción requiere la obtención de un certificado del órgano competente en la gestión y el control de estas acogidas, en el cual conste el número de personas acogidas y la duración de la acogida, de acuerdo con lo que disponga el Ministerio de Inclusión, Seguridad Social y Migraciones.
+Se añade por la disposición final 2.11 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+--- VERSION fecha_vigencia=2023-11-26 publicada_en=BOE-A-2023-24913 (2023-11-25)
+Artículo 6 ter. Deducción por nacimiento.
+1. Por cada nacimiento de un hijo o una hija en el periodo impositivo que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 800 euros.
+b) Por el segundo hijo o hija: 1.000 euros.
+c) Por el tercer hijo o hija: 1.200 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.400 euros.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo nacido, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendientes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. La aplicación de esta deducción requiere que se verifiquen los siguientes requisitos:
+a) Que el contribuyente haya sido residente fiscal en las Illes Balears el ejercicio anterior al del nacimiento.
+b) Que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el caso de tributación conjunta.
+No obstante, en el caso de las familias numerosas o de las familias monoparentales previstas en el artículo 7.7 de la ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a que se refiere la letra b) anterior se incrementarán un 20 %.
+4. Cuando concurran dos contribuyentes con derecho a la deducción y no opten por la tributación conjunta, el importe se prorrateará entre estos a partes iguales.
+5. En el caso de que el número de hijos de cada contribuyente dé lugar a la aplicación de un importe diferente, ambos se aplicarán la deducción que corresponda en función del número de hijos preexistente. Si se da esta circunstancia y la declaración es conjunta, la deducción será la suma de la que correspondería a cada uno si la declaración fuera individual.
+6. Los contribuyentes con derecho a la aplicación de esta deducción podrán solicitar a la consejería competente en materia de hacienda, en los términos que se establezcan mediante una orden de la persona titular de la citada consejería, el abono anticipado de esta deducción, que será, si corresponde, objeto de regularización en el momento de presentar la declaración del impuesto.
+7. En el caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de forma que no se pueda aplicar esta deducción en la cuantía total, el contribuyente podrá solicitar a la consejería competente en materia de hacienda el abono de la diferencia entre la deducción aplicada a la declaración y el importe de la deducción que le corresponda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería.
+8. Esta deducción será incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la Comunidad Autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que, en su caso, resulte de la deducción a que se refiere este artículo tendrá la consideración de prestación pública por nacimiento a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifica por el art. 7 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se añade por la disposición final 2.11 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+--- VERSION fecha_vigencia=2024-01-01 publicada_en=BOE-A-2024-1569 (2023-12-30)
+Artículo 6 ter. Deducción por nacimiento.
+1. Por cada nacimiento de un hijo o una hija en el periodo impositivo que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 800 euros.
+b) Por el segundo hijo o hija: 1.000 euros.
+c) Por el tercer hijo o hija: 1.200 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.400 euros.
+La aplicación de estas deducciones no puede dar como resultado una cuota líquida negativa, sin perjuicio de lo que prevén los apartados 6, 7 y 9 de este artículo.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo nacido, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendientes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. La aplicación de esta deducción requiere que se verifiquen los siguientes requisitos:
+a) Que el contribuyente haya sido residente fiscal en las Illes Balears el ejercicio anterior al del nacimiento.
+b) Que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el caso de tributación conjunta.
+No obstante, en el caso de las familias numerosas o de las familias monoparentales previstas en el artículo 7.7 de la ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a que se refiere la letra b) anterior se incrementarán un 20 %.
+4. Cuando concurran dos contribuyentes con derecho a la deducción y no opten por la tributación conjunta, el importe se prorrateará entre estos a partes iguales.
+5. De acuerdo con el apartado anterior, en el caso de que el número de hijos de cada contribuyente dé lugar a la aplicación de un importe diferente, cada uno se aplicará la mitad de la deducción que le corresponda en función del número de hijos preexistente.
+Si se da esta circunstancia y la declaración es conjunta, la deducción será la suma de la que correspondería a cada uno si la declaración fuera individual.
+6. Los contribuyentes con derecho a la aplicación de esta deducción pueden solicitar a la consejería competente en materia de hacienda, en los términos que se establezcan mediante una orden de la persona titular de dicha consejería, el abono anticipado de esta deducción, que será, en su caso, objeto de regularización en el momento de presentar la declaración del impuesto.
+El eventual exceso del importe del pago anticipado respecto del límite a la deducción que prevé el último párrafo del apartado 1 tiene la consideración de renta a los efectos de lo que dispone el apartado 9, ambos de este artículo.
+7. En el caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de manera que no se pueda aplicar esta deducción en la cuantía total, el contribuyente puede solicitar a la consejería competente en materia de hacienda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería, el abono del importe que no se haya podido deducir, que tiene la consideración de renta a los efectos de lo que dispone el apartado 9 de este artículo.
+8. Esta deducción será incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la Comunidad Autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que pueda resultar de lo que prevén los apartados 6 y 7 de este artículo tiene la consideración de prestación pública por nacimiento a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifican los apartados 1, 5 a 7 y 9 por la disposición final 2.3 a 5 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se modifica por el art. 7 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se añade por la disposición final 2.11 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+--- VERSION fecha_vigencia=2024-12-13 publicada_en=BOE-A-2025-720 (2024-12-13)
+Artículo 6 ter. Deducción por nacimiento.
+1. Por cada nacimiento de un hijo o una hija en el periodo impositivo que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 800 euros.
+b) Por el segundo hijo o hija: 1.000 euros.
+c) Por el tercer hijo o hija: 1.200 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.400 euros.
+La aplicación de estas deducciones no puede dar como resultado una cuota líquida negativa, sin perjuicio de lo que prevén los apartados 6, 7 y 9 de este artículo.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo nacido, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendientes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. La aplicación de esta deducción requiere que se verifiquen los siguientes requisitos:
+a) Que el contribuyente haya sido residente fiscal en las Illes Balears el ejercicio anterior al del nacimiento.
+b) Que la base imponible total no supere el importe de 52.800 euros en el caso de tributación individual y de 84.480 euros en el de tributación conjunta.
+Sin embargo, en el caso de familias numerosas, o de las familias monoparentales previstas en el artículo 7.7 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a los que hace referencia la letra b) anterior se incrementarán un 20 %.
+Asimismo, los contribuyentes que superen los límites de renta mencionados en esta letra b) tendrán derecho a aplicar el 50 % de la deducción correspondiente.
+4. Cuando concurran dos contribuyentes con derecho a la deducción y no opten por la tributación conjunta, el importe se prorrateará entre estos a partes iguales.
+5. De acuerdo con el apartado anterior, en el caso de que el número de hijos de cada contribuyente dé lugar a la aplicación de un importe diferente, cada uno se aplicará la mitad de la deducción que le corresponda en función del número de hijos preexistente.
+Si se da esta circunstancia y la declaración es conjunta, la deducción será la suma de la que correspondería a cada uno si la declaración fuera individual.
+6. Los contribuyentes con derecho a la aplicación de esta deducción pueden solicitar a la consejería competente en materia de hacienda, en los términos que se establezcan mediante una orden de la persona titular de dicha consejería, el abono anticipado de esta deducción, que será, en su caso, objeto de regularización en el momento de presentar la declaración del impuesto.
+El eventual exceso del importe del pago anticipado respecto del límite a la deducción que prevé el último párrafo del apartado 1 tiene la consideración de renta a los efectos de lo que dispone el apartado 9, ambos de este artículo.
+7. En el caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de manera que no se pueda aplicar esta deducción en la cuantía total, el contribuyente puede solicitar a la consejería competente en materia de hacienda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería, el abono del importe que no se haya podido deducir, que tiene la consideración de renta a los efectos de lo que dispone el apartado 9 de este artículo.
+8. Esta deducción será incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la Comunidad Autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que pueda resultar de lo que prevén los apartados 6 y 7 de este artículo tiene la consideración de prestación pública por nacimiento a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifica la letra b) del apartado 3 por la disposición final 11.2 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#df-11
+Se modifican los apartados 1, 5 a 7 y 9 por la disposición final 2.3 a 5 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se modifica por el art. 7 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se añade por la disposición final 2.11 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+--- VERSION fecha_vigencia=2025-07-25 publicada_en=BOE-A-2025-22028 (2025-07-24)
+Artículo 6 ter. Deducción por nacimiento.
+1. Por cada nacimiento de un hijo o una hija en el periodo impositivo que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 800 euros.
+b) Por el segundo hijo o hija: 1.000 euros.
+c) Por el tercer hijo o hija: 1.200 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.400 euros.
+La aplicación de estas deducciones no puede dar como resultado una cuota líquida negativa, sin perjuicio de lo que prevén los apartados 6, 7 y 9 de este artículo.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo nacido, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendientes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. La aplicación de esta deducción requiere que se verifiquen los siguientes requisitos:
+a) Que el contribuyente haya sido residente fiscal en las Illes Balears el ejercicio anterior al del nacimiento.
+b) Que la base imponible total no supere el importe de 52.800 euros en el caso de tributación individual y de 84.480 euros en el de tributación conjunta.
+Sin embargo, en el caso de familias numerosas, o de las familias monoparentales previstas en el artículo 7.7 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a los que hace referencia la letra b) anterior se incrementarán un 20 %.
+Asimismo, los contribuyentes que superen los límites de renta mencionados en esta letra b) tendrán derecho a aplicar el 50 % de la deducción correspondiente.
+4. Cuando concurran dos progenitores con derecho ambos o solo uno de ellos a la deducción, y no opten por la tributación conjunta entre ellos, el importe de la deducción que corresponda a cada uno de los que tienen derecho a la deducción será del 50% de este importe.
+5. De acuerdo con el apartado anterior, en caso de que el número de hijos de cada progenitor dé lugar a la aplicación de un importe diferente, cada uno se aplicará la mitad de la deducción que le corresponda en función del número de hijos preexistente.
+Si se verifica la circunstancia prevista en el párrafo anterior de este apartado y la declaración es conjunta, la deducción será la suma de la que correspondería a cada progenitor si la declaración fuera individual.
+6. Los contribuyentes con derecho a la aplicación de esta deducción pueden solicitar a la consejería competente en materia de hacienda, en los términos que se establezcan mediante una orden de la persona titular de dicha consejería, el abono anticipado de esta deducción, que será, en su caso, objeto de regularización en el momento de presentar la declaración del impuesto.
+El eventual exceso del importe del pago anticipado respecto del límite a la deducción que prevé el último párrafo del apartado 1 tiene la consideración de renta a los efectos de lo que dispone el apartado 9, ambos de este artículo.
+7. En el caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de manera que no se pueda aplicar esta deducción en la cuantía total, el contribuyente puede solicitar a la consejería competente en materia de hacienda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería, el abono del importe que no se haya podido deducir, que tiene la consideración de renta a los efectos de lo que dispone el apartado 9 de este artículo.
+8. Esta deducción será incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la Comunidad Autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que pueda resultar de lo que prevén los apartados 6 y 7 de este artículo tiene la consideración de prestación pública por nacimiento a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifican los apartados 4 y 5 por la disposición final 2.4 de la Ley 6/2025, de 23 de julio. Ref. BOE-A-2025-22028
+Se modifica la letra b) del apartado 3 por la disposición final 11.2 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#df-11
+Se modifican los apartados 1, 5 a 7 y 9 por la disposición final 2.3 a 5 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se modifica por el art. 7 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se añade por la disposición final 2.11 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+--- VERSION fecha_vigencia=2026-06-14 publicada_en=BOE-A-2026-15579 (2026-06-13)
+Artículo 6 ter. Deducción por nacimiento.
+1. Por cada nacimiento de un hijo o una hija en el periodo impositivo que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 900 euros.
+b) Por el segundo hijo o hija: 1.200 euros.
+c) Por el tercer hijo o hija: 1.500 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.800 euros.
+La aplicación de estas deducciones no puede dar como resultado una cuota líquida negativa, sin perjuicio de lo que prevén los apartados 6, 7 y 9 de este artículo.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo nacido, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendientes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. La aplicación de esta deducción requiere que se verifiquen los siguientes requisitos:
+a) Que el contribuyente haya sido residente fiscal en las Illes Balears el ejercicio anterior al del nacimiento.
+b) Que la base imponible total no supere el importe de 52.800 euros en el caso de tributación individual y de 84.480 euros en el de tributación conjunta.
+Sin embargo, en el caso de familias numerosas, o de las familias monoparentales previstas en el artículo 7.7 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a los que hace referencia la letra b) anterior se incrementarán un 20 %.
+Asimismo, los contribuyentes que superen los límites de renta mencionados en esta letra b) tendrán derecho a aplicar el 50 % de la deducción correspondiente.
+4. Cuando concurran dos progenitores con derecho ambos o solo uno de ellos a la deducción, y no opten por la tributación conjunta entre ellos, el importe de la deducción que corresponda a cada uno de los que tienen derecho a la deducción será del 50% de este importe.
+5. De acuerdo con el apartado anterior, en caso de que el número de hijos de cada progenitor dé lugar a la aplicación de un importe diferente, cada uno se aplicará la mitad de la deducción que le corresponda en función del número de hijos preexistente.
+Si se verifica la circunstancia prevista en el párrafo anterior de este apartado y la declaración es conjunta, la deducción será la suma de la que correspondería a cada progenitor si la declaración fuera individual.
+6. Los contribuyentes con derecho a la aplicación de esta deducción pueden solicitar a la consejería competente en materia de hacienda, en los términos que se establezcan mediante una orden de la persona titular de dicha consejería, el abono anticipado de esta deducción, que será, en su caso, objeto de regularización en el momento de presentar la declaración del impuesto.
+El eventual exceso del importe del pago anticipado respecto del límite a la deducción que prevé el último párrafo del apartado 1 tiene la consideración de renta a los efectos de lo que dispone el apartado 9, ambos de este artículo.
+7. En el caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de manera que no se pueda aplicar esta deducción en la cuantía total, el contribuyente puede solicitar a la consejería competente en materia de hacienda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería, el abono del importe que no se haya podido deducir, que tiene la consideración de renta a los efectos de lo que dispone el apartado 9 de este artículo.
+8. Esta deducción será incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la Comunidad Autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que pueda resultar de lo que prevén los apartados 6 y 7 de este artículo tiene la consideración de prestación pública por nacimiento a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifica el apartado 1 por la disposición final 67.11 de la Ley 4/2026, de 11 de junio. Ref. BOE-A-2026-15579#df-67
+Se modifican los apartados 4 y 5 por la disposición final 2.4 de la Ley 6/2025, de 23 de julio. Ref. BOE-A-2025-22028
+Se modifica la letra b) del apartado 3 por la disposición final 11.2 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#df-11
+Se modifican los apartados 1, 5 a 7 y 9 por la disposición final 2.3 a 5 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se modifica por el art. 7 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+Se añade por la disposición final 2.11 del Decreto-ley 4/2022, de 30 de marzo de 2022. Ref. BOE-A-2022-9389#df-2
+
+=== BLOCK a6-14 :: Artículo 6 quater :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a6-14
+--- VERSION fecha_vigencia=2023-11-26 publicada_en=BOE-A-2023-24913 (2023-11-25)
+Artículo 6 quater. Deducción por adopción.
+1. Por cada adopción en el periodo impositivo de un hijo o una hija que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 800 euros.
+b) Por el segundo hijo o hija: 1.000 euros.
+c) Por el tercer hijo o hija: 1.200 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.400 euros.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo adoptado, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendentes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. Cuando concurran dos contribuyentes con derecho a la deducción y no opten por la tributación conjunta, el importe se prorrateará entre estos a partes iguales.
+4. En el supuesto de que el número de hijos de cada contribuyente dé lugar a la aplicación de un importe diferente, ambos se aplicarán la deducción que corresponda en función del número de hijos preexistente. Si se da esta circunstancia y la declaración es conjunta, la deducción será la suma de la que correspondería a cada uno si la declaración fuera individual.
+5. La aplicación de esta deducción exigirá que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el caso de tributación conjunta.
+No obstante, en el caso de las familias numerosas, o de las familias monoparentales previstas en el artículo 7.7 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a que hace referencia el párrafo anterior tendrán que incrementarse en un 20 %.
+6. En el supuesto de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de forma que no se pueda aplicar esta deducción en la cuantía total, el contribuyente podrá solicitar a la consejería competente en materia de hacienda el abono de la diferencia entre la deducción aplicada a la declaración y el importe de la deducción que le corresponda, en los términos que se fijen mediante una orden de la persona titular de dicha consejería.
+7. La deducción solo se aplicará en el periodo impositivo en que se haya inscrito la adopción en el Registro Civil.
+8. Esta deducción no será aplicable en el caso de la adopción del hijo biológico del consorte.
+Asimismo, esta deducción será incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la Comunidad Autónoma de las Illes Balears por causa de adopción.
+9. La renta imputable al contribuyente que, en su caso, resulte de la deducción a que se refiere este artículo tendrá la consideración de prestación pública por adopción a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se añade por el art. 8 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+--- VERSION fecha_vigencia=2024-01-01 publicada_en=BOE-A-2024-1569 (2023-12-30)
+Artículo 6 quater. Deducción por adopción.
+1. Por cada adopción en el periodo impositivo de un hijo o una hija que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 800 euros.
+b) Por el segundo hijo o hija: 1.000 euros.
+c) Por el tercer hijo o hija: 1.200 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.400 euros.
+La aplicación de estas deducciones no puede dar como resultado una cuota líquida negativa, sin perjuicio de lo que prevén los apartados 6 y 9 de este artículo.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo adoptado, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendentes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. Cuando concurran dos contribuyentes con derecho a la deducción y no opten por la tributación conjunta, el importe se prorrateará entre estos a partes iguales.
+4. De acuerdo con el apartado anterior, en caso de que el número de hijos de cada contribuyente dé lugar a la aplicación de un importe diferente, cada uno se aplicará la mitad de la deducción que les corresponda en función del número de hijos preexistente.
+Si se da esta circunstancia y la declaración es conjunta, la deducción será la suma de la que correspondería a cada uno si la declaración fuera individual.
+5. La aplicación de esta deducción exigirá que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el caso de tributación conjunta.
+No obstante, en el caso de las familias numerosas, o de las familias monoparentales previstas en el artículo 7.7 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a que hace referencia el párrafo anterior tendrán que incrementarse en un 20 %.
+6. En caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de manera que no se pueda aplicar esta deducción en la cuantía total, el contribuyente puede solicitar a la consejería competente en materia de hacienda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería, el abono del importe que no se haya podido deducir, que tiene la consideración de renta a los efectos de lo que dispone el apartado 9.
+7. La deducción solo se aplicará en el periodo impositivo en que se haya inscrito la adopción en el Registro Civil.
+8. Esta deducción no es aplicable en el caso de la adopción del hijo del cónyuge o de la pareja de hecho.
+Asimismo, esta deducción es incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la comunidad autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que pueda resultar de lo que prevé el apartado 6 de este artículo tiene la consideración de prestación pública por adopción a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifican los apartados 1, 4, 6, 8 y 9 por la disposición final 2.6 a 9 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se añade por el art. 8 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+--- VERSION fecha_vigencia=2026-06-14 publicada_en=BOE-A-2026-15579 (2026-06-13)
+Artículo 6 quater. Deducción por adopción.
+1. Por cada adopción en el periodo impositivo de un hijo o una hija que dé derecho a la aplicación del mínimo por descendientes previsto en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio, los contribuyentes podrán deducir de la cuota íntegra autonómica las siguientes cantidades:
+a) Por el primer hijo o hija: 900 euros.
+b) Por el segundo hijo o hija: 1.200 euros.
+c) Por el tercer hijo o hija: 1.500 euros.
+d) Por el cuarto hijo o hija y siguientes: 1.800 euros.
+La aplicación de estas deducciones no puede dar como resultado una cuota líquida negativa, sin perjuicio de lo que prevén los apartados 6 y 9 de este artículo.
+2. A efectos de determinar el derecho a esta deducción y el número de orden del hijo adoptado, se tendrán en cuenta los hijos que convivan con el contribuyente y para los cuales se pueda aplicar el mínimo por descendentes mencionado en el apartado anterior en la fecha de devengo del impuesto, y se computarán tanto los hijos naturales como los adoptivos.
+3. Cuando concurran dos contribuyentes con derecho a la deducción y no opten por la tributación conjunta, el importe se prorrateará entre estos a partes iguales.
+4. De acuerdo con el apartado anterior, en caso de que el número de hijos de cada contribuyente dé lugar a la aplicación de un importe diferente, cada uno se aplicará la mitad de la deducción que les corresponda en función del número de hijos preexistente.
+Si se da esta circunstancia y la declaración es conjunta, la deducción será la suma de la que correspondería a cada uno si la declaración fuera individual.
+5. La aplicación de esta deducción exigirá que la base imponible total no supere el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el caso de tributación conjunta.
+No obstante, en el caso de las familias numerosas, o de las familias monoparentales previstas en el artículo 7.7 de la Ley 8/2018, de 31 de julio, de apoyo a las familias, los límites de renta a que hace referencia el párrafo anterior tendrán que incrementarse en un 20 %.
+6. En caso de que esta deducción concurra con otras deducciones autonómicas, esta se aplicará en primer lugar.
+Si hay insuficiencia de cuota, de manera que no se pueda aplicar esta deducción en la cuantía total, el contribuyente puede solicitar a la consejería competente en materia de hacienda, en los términos que se fijen mediante una orden de la persona titular de la citada consejería, el abono del importe que no se haya podido deducir, que tiene la consideración de renta a los efectos de lo que dispone el apartado 9.
+7. La deducción solo se aplicará en el periodo impositivo en que se haya inscrito la adopción en el Registro Civil.
+8. Esta deducción no es aplicable en el caso de la adopción del hijo del cónyuge o de la pareja de hecho.
+Asimismo, esta deducción es incompatible con la percepción de ayudas y prestaciones públicas concedidas u otorgadas por la comunidad autónoma de las Illes Balears por causa de nacimiento.
+9. La renta imputable al contribuyente que pueda resultar de lo que prevé el apartado 6 de este artículo tiene la consideración de prestación pública por adopción a los efectos del artículo 7.h) de la Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas.
+Se modifica el apartado 1 por la disposición final 67.12 de la Ley 4/2026, de 11 de junio. Ref. BOE-A-2026-15579#df-67
+Se modifican los apartados 1, 4, 6, 8 y 9 por la disposición final 2.6 a 9 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+Se añade por el art. 8 de la Ley 11/2023, de 23 de noviembre. Ref. BOE-A-2023-24913
+
+=== BLOCK a7-13 :: Artículo 7 bis :: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2014-6925/texto/bloque/a7-13
+--- VERSION fecha_vigencia=2024-01-01 publicada_en=BOE-A-2024-1569 (2023-12-30)
+Artículo 7 bis. Deducción para el fomento de la autoocupación.
+Los contribuyentes que causen alta por primera vez en el Censo de Empresarios, Profesionales y Retenedores, previsto en el Real decreto 1065/2007, de 27 de julio, por el que se aprueba el Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de desarrollo de las normas comunes de los procedimientos de aplicación de los tributos, podrán aplicar una deducción en la cuota íntegra del impuesto sobre la renta de las personas físicas de 1.000 euros.
+La deducción se practicará en el período impositivo en que se produzca el alta en el citado censo y serán requisitos necesarios para su aplicación que la actividad se desarrolle principalmente en el territorio de la comunidad autónoma de las Illes Balears y que el contribuyente se mantenga en este censo durante al menos un año desde el alta.
+Se añade por la disposición final 2.11 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+--- VERSION fecha_vigencia=2024-12-13 publicada_en=BOE-A-2025-720 (2024-12-13)
+Artículo 7 bis. Deducción para el fomento de la autoocupación.
+Los contribuyentes que causen alta por primera vez en el Censo de Empresarios, Profesionales y Retenedores, previsto en el Real decreto 1065/2007, de 27 de julio, por el que se aprueba el Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de desarrollo de las normas comunes de los procedimientos de aplicación de los tributos, podrán aplicar una deducción en la cuota íntegra del impuesto sobre la renta de las personas físicas de 1.000 euros.
+La deducción se practicará en el período impositivo en que se produzca el alta en el citado censo y serán requisitos necesarios para su aplicación que la actividad se desarrolle principalmente en el territorio de la comunidad autónoma de las Illes Balears y que el contribuyente se mantenga en este censo durante al menos un año desde el alta.
+En caso de tributación conjunta, la deducción mencionada en el párrafo anterior se aplicará íntegramente por cada uno de los miembros de la unidad familiar que, en su caso, generen el derecho en el mismo periodo impositivo.
+Para poder aplicarse esta deducción, la base imponible total del contribuyente no puede superar el importe de 33.000 euros en el caso de tributación individual y de 52.800 euros en el de tributación conjunta.
+Se añaden dos nuevos párrafos por la disposición final 11.5 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#df-11
+Se añade por la disposición final 2.11 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569
+

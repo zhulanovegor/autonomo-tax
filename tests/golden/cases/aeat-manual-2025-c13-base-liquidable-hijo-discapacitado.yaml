@@ -1,0 +1,15 @@
+id: aeat-manual-2025-c13-base-liquidable-hijo-discapacitado
+source: {doc: "Manual práctico Renta 2025 — Cap. 13, Caso práctico: aportaciones a plan de pensiones y patrimonio protegido (hijo)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c13-determinacion-renta-contribuyente-sujeta-gravamen/caso-practico.html", locator: "Solución, apartado 1"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "state_only"
+  base_imponible_general: 30000
+  aportacion_plan_pensiones_discapacidad: 20000
+  limite_reduccion_discapacidad: 24250
+expected:
+  base_liquidable_general: 10000
+tolerance: 0.01
+quote: "Base liquidable general (30.000 - 20.000) = 10.000"
+notes: "Reducción por aportaciones a planes de pensiones de personas con discapacidad con límite 24.250."
+skip_reason: "out of scope: feature not modelled (pension-plan / patrimonio protegido reductions arts. 51-54, art. 64 alimentos, artistic-activity reduction) — not relevant for this profile"

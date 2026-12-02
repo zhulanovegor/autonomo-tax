@@ -1,0 +1,436 @@
+# Generated 2026-12-02 by rules-agent-regional from the saved BOE snapshots in sources/boe/ (AR_*.txt and BOE-A-2006-20764).
+# Every quote was machine-checked as an exact substring of source.file (whitespace-normalised, version in force at 31 Dec of the year).
+# Region: Aragón (ar). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2025
+area: irpf_ar
+params:
+  irpf.ar.general_scale:
+    value:
+    - up_to: 13072.5
+      rate: 0.095
+    - up_to: 21210
+      rate: 0.12
+    - up_to: 36960
+      rate: 0.15
+    - up_to: 52500
+      rate: 0.185
+    - up_to: 60000
+      rate: 0.205
+    - up_to: 80000
+      rate: 0.23
+    - up_to: 90000
+      rate: 0.24
+    - up_to: 130000
+      rate: 0.25
+    - up_to: null
+      rate: 0.255
+    unit: brackets
+    source:
+      boe_id: BOA-d-2005-90006
+      article: art. 110-1 (redacción art. 64.1 Ley 17/2023, efectos 1-1-2023)
+      url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1
+      file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+      block: a1
+      version: '2023-12-29'
+      quote: |-
+        0,00 | 0,00 | 13.072,50 | 9,50
+        13.072,50 | 1.241,89 | 8.137,50 | 12,00
+        21.210,00 | 2.218,39 | 15.750,00 | 15,00
+        36.960,00 | 4.580,89 | 15.540,00 | 18,50
+        52.500,00 | 7.455,79 | 7.500,00 | 20,50
+        60.000,00 | 8.993,29 | 20.000,00 | 23,00
+        80.000,00 | 13.593,29 | 10.000,00 | 24,00
+        90.000,00 | 15.993,29 | 40.000,00 | 25,00
+        130.000,00 | 25.993,29 | en adelante | 25,50
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "DLeg 1/2005 art.110-1 fresh (version 2023-12-29, last); cuotas 1.241,89/2.218,39/4.580,89/7.455,79/8.993,29/13.593,29/15.993,29/25.993,29 recomputed exact; bounds and rates match"}
+    note: Versión 2023-12-29 (Ley 17/2023 de Aragón, de medidas tributarias; con efectos desde 1-1-2023). Sin modificaciones posteriores publicadas en el BOE a 2026-12-02. El id BOE de la norma es BOA-d-2005-90006 (DLeg 1/2005 de Aragón).
+  irpf.ar.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "LIRPF art.76 v2024-12-22 fresh (BOE API); cuotas 0/570/5.190/22.440/35.940 recomputed exact; bounds/rates match; same text in force 2025-2027"}
+    note: 'Autonomic savings scale is fixed by state law for all common-regime regions (no regional savings scale exists: art. 76 LIRPF applies to every common-regime community). State (art. 66) + autonomic (art. 76) = 19/21/23/27/30%.'
+  irpf.ar.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 57 (valor estatal aplicado por defecto: art. 56.3 LIRPF)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a57
+      version: '2015-01-01'
+      quote: |-
+        1. El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.
+        2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "No own minimos in fresh consolidated text (grep) and AEAT Manual Renta 2025 c14 does not list Aragon among the 10 CCAA with own minimos -> state art.57 (5.550/1.150/1.400) correct"}
+    note: 'Sin mínimos propios en el texto refundido consolidado de la región (no se localizó ninguno): se aplican los importes estatales (art. 56.3 LIRPF permite incrementarlos o disminuirlos solo si la Comunidad los ha aprobado). over_65 / over_75 are the ADDITIONAL amounts (over_75 is added on top of over_65).'
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: 3. El mínimo personal y familiar será el resultado de sumar el mínimo del contribuyente y los mínimos por descendientes, ascendientes y discapacidad a que se refieren los artículos 57, 58, 59 y 60 de esta Ley, incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+  irpf.ar.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 58.1 and 58.2 (valor estatal aplicado por defecto: art. 56.3 LIRPF)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a58
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a58
+      version: '2015-01-01'
+      quote: |-
+        2.400 euros anuales por el primero.
+        2.700 euros anuales por el segundo.
+        4.000 euros anuales por el tercero.
+        4.500 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - 2. Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 2.800 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "State art.58 values (2.400/2.700/4.000/4.500, +2.800 <3) fresh; Aragon has no own minimos -> correct"}
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: 3. El mínimo personal y familiar será el resultado de sumar el mínimo del contribuyente y los mínimos por descendientes, ascendientes y discapacidad a que se refieren los artículos 57, 58, 59 y 60 de esta Ley, incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    note: 'Sin mínimos propios en el texto refundido consolidado de la región (no se localizó ninguno): se aplican los importes estatales (art. 56.3 LIRPF permite incrementarlos o disminuirlos solo si la Comunidad los ha aprobado).'
+  irpf.ar.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 59.1 and 59.2 (valor estatal aplicado por defecto: art. 56.3 LIRPF)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a59
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a59
+      version: '2015-01-01'
+      quote: 1. El mínimo por ascendientes será de 1.150 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.400 euros anuales.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "State art.59 values (1.150, +1.400 >75) fresh; Aragon has no own minimos -> correct"}
+    note: 'Sin mínimos propios en el texto refundido consolidado de la región (no se localizó ninguno): se aplican los importes estatales (art. 56.3 LIRPF permite incrementarlos o disminuirlos solo si la Comunidad los ha aprobado). over_75 is the ADDITIONAL amount on top of over_65.'
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: 3. El mínimo personal y familiar será el resultado de sumar el mínimo del contribuyente y los mínimos por descendientes, ascendientes y discapacidad a que se refieren los artículos 57, 58, 59 y 60 de esta Ley, incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+  irpf.ar.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 60.1 (valor estatal aplicado por defecto: art. 56.3 LIRPF)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a60
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a60
+      version: '2015-01-01'
+      quote: 1. El mínimo por discapacidad del contribuyente será de 3.000 euros anuales cuando sea una persona con discapacidad y 9.000 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.000 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "State art.60 values (3.000/9.000, +3.000) fresh; Aragon has no own minimos -> correct"}
+    note: 'Sin mínimos propios en el texto refundido consolidado de la región (no se localizó ninguno): se aplican los importes estatales (art. 56.3 LIRPF permite incrementarlos o disminuirlos solo si la Comunidad los ha aprobado). Amounts for the taxpayer (art. 60.1); the same amounts apply per disabled ascendant/descendant (art. 60.2). assistance is an additional amount.'
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 56.3
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: 3. El mínimo personal y familiar será el resultado de sumar el mínimo del contribuyente y los mínimos por descendientes, ascendientes y discapacidad a que se refieren los artículos 57, 58, 59 y 60 de esta Ley, incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+  irpf.ar.deductions:
+    value:
+    - id: ar_ded_nacimiento_adopcion_tercer_hijo
+      name: Nacimiento o adopción del tercer hijo o sucesivos
+      amount_or_pct:
+        per_child: 500
+        per_child_reduced_income: 600
+      limit: null
+      income_limit:
+        individual: 21000
+        joint: 35000
+        measure: base imponible general + base imponible del ahorro - mínimo del contribuyente - mínimo por descendientes (solo para el importe de 600)
+      conditions:
+      - Solo en el período en que se produce el nacimiento o adopción
+      - Corresponde al contribuyente con quien conviven los hijos; si conviven con más de uno, se prorratea por partes iguales
+      article: art. 110-2
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-2
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1-2
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a1-2
+        version: '2015-01-01'
+        quote: a) La deducción será de 500 euros por cada nacimiento o adopción del tercer o sucesivos hijos, aplicándose únicamente en el período impositivo en que dicho nacimiento o adopción se produzca.
+        quote_more:
+        - b) No obstante, esta deducción será de 600 euros cuando la cantidad resultante de la suma de la base imponible general y la base imponible del ahorro, menos el mínimo del contribuyente y el mínimo por descendientes, no sea superior a 35.000 euros en declaración conjunta y 21.000 euros en declaración individual.
+    - id: ar_ded_hijo_discapacidad
+      name: Nacimiento o adopción de un hijo con discapacidad >= 33 %
+      amount_or_pct:
+        per_child: 200
+      limit: null
+      income_limit: null
+      conditions:
+      - Grado de discapacidad referido al devengo y reconocido por resolución de servicios sociales
+      - Compatible con la deducción del art. 110-2
+      article: art. 110-3
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-3
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1-3
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a1-3
+        version: '2015-01-01'
+        quote: El nacimiento o adopción de un hijo con un grado de discapacidad igual o superior al 33 por 100 otorgará el derecho a una deducción de 200 euros, compatible con la prevista en el artículo anterior.
+    - id: ar_ded_adopcion_internacional
+      name: Adopción internacional de niños
+      amount_or_pct:
+        per_child: 600
+      limit: null
+      income_limit: null
+      conditions:
+      - Se entiende producida en el período en que se dicta la resolución judicial constituyendo la adopción
+      - Compatible con 110-2, 110-3 y 110-16
+      article: art. 110-4
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-4
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1104
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a1104
+        version: '2015-01-01'
+        quote: los contribuyentes podrán deducir 600 euros por cada hijo adoptado en el período impositivo.
+    - id: ar_ded_cuidado_personas_dependientes
+      name: Cuidado de personas dependientes (ascendiente > 75 años o ascendiente/descendiente con discapacidad >= 65 %) que conviven al menos la mitad del período
+      amount_or_pct:
+        per_taxpayer: 150
+      limit: null
+      income_limit:
+        individual: 21000
+        joint: 35000
+        measure: base imponible general + del ahorro - mínimo del contribuyente - mínimo por descendientes
+        dependent_income_max: 8000
+      conditions:
+      - Convivencia al menos la mitad del período impositivo
+      - Persona dependiente con rentas anuales no superiores a 8.000 euros
+      article: art. 110-5
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-5
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1105
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a1105
+        version: '2014-01-26'
+        quote: 'otorgará el derecho a una deducción de 150 euros sobre la cuota íntegra autonómica del impuesto, conforme al siguiente régimen:'
+        quote_more:
+        - c) La cantidad resultante de la suma de la base imponible general y la base imponible del ahorro, menos el mínimo del contribuyente y el mínimo por descendientes, no puede ser superior a 35.000 euros en declaración conjunta y 21.000 euros en declaración individual.
+        - b) No procederá la deducción si la persona dependiente tiene rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+    - id: ar_ded_alquiler_vivienda_habitual_dacion_en_pago
+      name: Arrendamiento de vivienda habitual vinculado a determinadas operaciones de dación en pago (arrendatarios)
+      amount_or_pct:
+        pct: 0.1
+        base_max: 4800
+      limit:
+        base_max_eur: 4800
+      income_limit:
+        individual: 15000
+        joint: 25000
+        measure: base imponible general + base imponible del ahorro
+      conditions:
+      - Arrendamiento vinculado a dación en pago (art. 121-10 del texto refundido)
+      - Fianza depositada ante el órgano competente en vivienda de Aragón
+      - Vivienda habitual según normativa estatal vigente a 31-12-2012
+      article: art. 110-12
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-12
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a11012
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a11012
+        version: '2015-01-01'
+        quote: los arrendatarios podrán deducirse el 10 por 100 de las cantidades satisfechas durante el ejercicio correspondiente, por el arrendamiento de la vivienda habitual, con una base máxima de deducción de 4.800 euros anuales
+        quote_more:
+        - a) Que la suma de la base imponible general y de la base imponible del ahorro no sea superior a la cuantía de 15.000 euros en el supuesto de declaración individual o de 25.000 euros en el supuesto de declaración conjunta.
+    - id: ar_ded_nacimiento_primer_segundo_hijo_municipios_rurales
+      name: Nacimiento o adopción del primer y/o segundo hijo (residentes en municipios aragoneses < 10.000 habitantes)
+      amount_or_pct:
+        first_child: 100
+        second_child: 150
+        first_child_reduced_income: 200
+        second_child_reduced_income: 300
+      limit: null
+      income_limit:
+        individual: 23000
+        joint: 35000
+        measure: base imponible general + base imponible del ahorro (importes 200 y 300)
+      conditions:
+      - Residencia en el año del nacimiento y el anterior en municipios aragoneses con población de derecho inferior a 10.000 habitantes
+      - Incompatible con 110-3 respecto del mismo hijo
+      article: art. 110-16
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-16
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a11016
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a11016
+        version: '2015-01-01'
+        quote: a) La deducción será de 100 euros por el nacimiento o adopción del primer hijo y de 150 euros por el segundo, aplicándose únicamente en el período impositivo en que dicho nacimiento o adopción se produzca.
+        quote_more:
+        - No obstante, esta deducción será de 200 y 300 euros, respectivamente, cuando la cantidad resultante de la suma de la base imponible general y la base imponible del ahorro no sea superior a 35.000 euros en declaración conjunta y 23.000 euros en declaración individual.
+        - 2. La deducción solo podrá aplicarse por aquellos contribuyentes que hayan residido en el año del nacimiento y en el anterior en municipios aragoneses cuya población de derecho sea inferior a 10.000 habitantes.
+    - id: ar_ded_guarderia_menores_3_anos
+      name: Gastos de guardería o centro de educación infantil de hijos menores de 3 años
+      amount_or_pct:
+        pct: 0.15
+        cap_per_child: 250
+        cap_per_child_year_turns_3: 125
+      limit:
+        cap_eur_per_child: 250
+      income_limit:
+        individual: 35000
+        joint: 50000
+        measure: base liquidable general + base liquidable del ahorro (estrictamente inferior); base imponible del ahorro <= 4.000 en cualquier modalidad
+        savings_base_max: 4000
+      conditions:
+      - Solo descendientes que den derecho al mínimo por descendientes (art. 58 LIRPF)
+      - Centro autorizado por el Departamento de Educación
+      - Prorrateo por partes iguales si los hijos conviven con más de un contribuyente
+      article: art. 110-17
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-17
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a11017
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a11017
+        version: '2015-01-01'
+        quote: 1. Los contribuyentes podrán deducir el 15 por 100 de las cantidades satisfechas en el periodo impositivo por los gastos de custodia de hijos menores de 3 años en guarderías o centros de educación infantil, con un máximo de 250 euros por cada hijo inscrito en dichas guarderías o centros.
+        quote_more:
+        - b) Que la suma de la base liquidable general y de la base liquidable del ahorro sea inferior a 35.000 euros en declaraciones individuales, e inferior a 50.000 euros en declaraciones conjuntas, siempre que la base imponible del ahorro, sea cual sea la modalidad de declaración, no supere 4.000 euros.
+        - 3. El límite de la misma, en el período impositivo en el que el niño cumpla los 3 años de edad, será de 125 euros.
+    - id: ar_ded_formacion_autonomia_menores_discapacidad
+      name: Gastos en formación para la autonomía y la vida independiente de descendientes menores con discapacidad >= 65 %
+      amount_or_pct:
+        pct: 0.25
+        max_per_descendant_familia_numerosa: 300
+      limit:
+        cap_eur_per_descendant: 300
+      income_limit:
+        familia_numerosa_individual: 30000
+        familia_numerosa_joint: 40000
+        otros_individual: 12500
+        otros_joint: 25000
+        measure: base imponible general + base imponible del ahorro; el máximo por descendiente baja por tramos de renta (ver art. 110-22.2)
+      conditions:
+      - Solo descendientes que dan derecho al mínimo por descendientes (art. 58 LIRPF)
+      - Minorada por ayudas públicas percibidas
+      - Factura o medio de prueba admitido en Derecho
+      article: art. 110-22
+      source:
+        boe_id: BOA-d-2005-90006
+        article: art. 110-22
+        url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1-38
+        file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+        block: a1-38
+        version: '2024-01-01'
+        quote: '2. El importe de la deducción será el 25 % de las cantidades satisfechas con los siguientes límites y condiciones:'
+        quote_more:
+        - '2.1 En las declaraciones conjuntas: a) En el supuesto de contribuyentes que formen parte de una “familia numerosa” y la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no supere los 40.000 euros: hasta un máximo de 300 euros por descendiente.'
+        - 'b) En el supuesto de contribuyentes no integrados en una “familia numerosa” y la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no supere los 25.000 euros:'
+        - '2.2 En las declaraciones individuales: a) En el supuesto de contribuyentes que formen parte de una “familia numerosa” y la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no supere los 30.000 euros: hasta un máximo de 300 euros por descendiente.'
+        - 'b) En el supuesto de contribuyentes no integrados en una “familia numerosa” y la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro no supere los 12.500 euros:'
+    unit: list
+    source:
+      boe_id: BOA-d-2005-90006
+      article: catálogo de deducciones autonómicas (ver cada item); fuente del primer item
+      url: https://www.boe.es/buscar/act.php?id=BOA-d-2005-90006#a1-2
+      file: sources/boe/AR_BOA-d-2005-90006_DLeg-1-2005-tributos-cedidos-Aragon.txt
+      block: a1-2
+      version: '2015-01-01'
+      quote: a) La deducción será de 500 euros por cada nacimiento o adopción del tercer o sucesivos hijos, aplicándose únicamente en el período impositivo en que dicho nacimiento o adopción se produzca.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent-regional
+      'on': 2026-12-02
+    verified2: {by: rules-verifier-a, on: 2026-12-02, result: ok, note: "All 7 items (110-2,110-3,110-4,110-5,110-12,110-16,110-17,110-22) compared with fresh text at 31-12: amounts, income limits and caps equal; no later versions of these articles"}
+    note: 'Solo se catalogan las deducciones relevantes al perfil. Aragón no tiene deducción de alquiler de vivienda habitual general (solo la ligada a dación en pago, art. 110-12), ni de familia numerosa, ni deducción específica de autónomos/inicio de actividad (art. 110-8/110-9 son de inversores). Guardería: art. 110-17. Sin cambios del IRPF autonómico publicados en el BOE para 2025-2026 (Ley 3/2025 de Aragón solo toca ISD/ITP).'

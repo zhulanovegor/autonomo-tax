@@ -1,0 +1,23 @@
+id: aeat-manual-2025-minimo-ej2-vc-individual
+source: {doc: "Manual práctico Renta 2025 — Cap. 14, Ejemplo 2 (Comunitat Valenciana): tributación individual, hijo con rentas >1.800", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/ejemplos-practicos/ejemplo-2.html", locator: "Solución 1"}
+year: 2025
+tool: irpf_annual
+inputs:
+  region: "vc"
+  tributacion: "individual"
+  contribuyente: 
+    edad: "<65"
+  hijos: 
+    - edad: 18
+    - edad: 12
+    - edad: 6
+      rentas_capital_mobiliario: 4050
+      declara_individualmente: true
+  reparto_descendientes: "50%_cada_progenitor_excepto_hijo_3"
+expected:
+  minimo_personal_familiar_estatal: 8100
+  minimo_personal_familiar_autonomico: 8910
+tolerance: 1.0
+quote: "Total mínimo personal y familiar | 8.100 (estatal) | 8.910 (autonómico)"
+notes: "VC incrementa 10%: contribuyente 6.105, descendientes 2.640 y 2.970 (50% = 1.320+1.485). Hijo 3 (6 años) con rentas >1.800 que declara aparte no da mínimo (0). Mínimo estatal descendientes 1.200+1.350."
+skip_reason: null

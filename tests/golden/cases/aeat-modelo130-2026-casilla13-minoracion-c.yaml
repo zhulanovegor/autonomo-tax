@@ -1,0 +1,13 @@
+id: aeat-modelo130-2026-casilla13-minoracion-c
+source: {doc: "Modelo 130 — Instrucciones de cumplimentación, casilla 13", url: "https://sede.agenciatributaria.gob.es/Sede/impuestos-tasas/impuesto-sobre-renta-personas-fisicas/modelo-130-irpf______esionales-estimacion-directa-fraccionado_/instrucciones.html", locator: "Casilla 13 (tabla de minoración)"}
+year: 2026
+tool: modelo_130
+inputs:
+  rendimientos_netos_ejercicio_anterior: 11000
+  trimestre: "cualquiera"
+expected:
+  minoracion_casilla_13: 50
+tolerance: 0.01
+quote: "Entre 10.000,01 y 11.000 | 50"
+notes: "Tabla de reglas, no ejemplo trabajado: minoración del pago fraccionado art. 110.3.c RIRPF según rendimientos netos del ejercicio anterior (previos a reducciones). Clave no estándar minoracion_casilla_13 (se resta en casilla 14 = casilla 12 - casilla 13). Año 2026 (instrucciones E2026)."
+skip_reason: null

@@ -1,0 +1,436 @@
+# Generated 2026-12-02 by regional-rules-agent from the saved snapshots in sources/boe/ (CM_*.txt).
+# Every quote must be an exact substring of source.file (whitespace-normalised) in the version in force at 31 Dec of the year (see data/rules/README.md).
+# Region: Castilla-La Mancha (cm). Profile: autónomo, EDS. Contract: docs/CONTRACT.md section 8.
+year: 2026
+area: irpf_cm
+params:
+  irpf.cm.general_scale:
+    value:
+    - up_to: 12450
+      rate: 0.095
+    - up_to: 20200
+      rate: 0.12
+    - up_to: 35200
+      rate: 0.15
+    - up_to: 60000
+      rate: 0.185
+    - up_to: null
+      rate: 0.225
+    unit: brackets
+    source:
+      boe_id: BOE-A-2014-1368
+      article: art. 13 bis Ley 8/2013 CLM (escala autonómica)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a13bis
+      file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+      block: a13bis
+      version: '2015-01-01'
+      quote: |-
+        0 | 0 | 12.450,00 | 9,50
+        12.450,00 | 1.182,75 | 7.750,00 | 12,00
+        20.200,00 | 2.112,75 | 15.000,00 | 15,00
+        35.200,00 | 4.362,75 | 24.800,00 | 18,50
+        60.000,00 | 8.950,75 | En adelante | 22,50
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Re-fetched from BOE API: art. 13 bis a13bis v2015-01-01. Quote present in fresh text of version in force at 31-12-2026; every bound/rate in value equals the table; cuotas íntegras recomputed cumulatively at all bounds: OK."
+    note: Escala sin cambios desde 2015 (versión 2015-01-01, Ley 9/2014 CLM).
+  irpf.cm.savings_scale:
+    value:
+    - up_to: 6000
+      rate: 0.095
+    - up_to: 50000
+      rate: 0.105
+    - up_to: 200000
+      rate: 0.115
+    - up_to: 300000
+      rate: 0.135
+    - up_to: null
+      rate: 0.15
+    unit: brackets
+    source:
+      boe_id: BOE-A-2006-20764
+      article: art. 76 (escala autonómica del ahorro, norma estatal)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a76
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a76
+      version: '2024-12-22'
+      quote: |-
+        0 | 0 | 6.000 | 9,5
+        6.000,00 | 570 | 44.000 | 10,5
+        50.000,00 | 5.190 | 150.000 | 11,5
+        200.000,00 | 22.440 | 100.000 | 13,5
+        300.000,00 | 35.940 | En adelante | 15
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Fresh LIRPF art. 76 (a76) v2024-12-22 (Ley 7/2024 DF 7.2, efectos 1-1-2025) is the version in force at 31-12-2026; quote present; bounds/rates equal; cuotas recomputed (570/5.190/22.440/35.940): OK."
+    note: 'Escala autonómica del ahorro fijada por ley estatal (art. 76 LIRPF), igual para todas las CCAA de régimen común: la CA no tiene escala propia del ahorro. Estatal (art. 66) + autonómica (art. 76) = 19/21/23/27/30 %.'
+  irpf.cm.min_taxpayer:
+    value:
+      base: 5550
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 57
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a57
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a57
+      version: '2015-01-01'
+      quote: |-
+        1. El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.
+        2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.150 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.400 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Castilla-La Mancha fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Sin importes propios en la norma autonómica consolidada de Castilla-La Mancha (Ley 8/2013): se aplican los importes estatales (irpf.state.min_taxpayer). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cm.min_descendants:
+    value:
+      first: 2400
+      second: 2700
+      third: 4000
+      fourth_plus: 4500
+      under_3_extra: 2800
+    unit: EUR/year per descendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 58.1 and 58.2
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a58
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a58
+      version: '2015-01-01'
+      quote: |-
+        2.400 euros anuales por el primero.
+        2.700 euros anuales por el segundo.
+        4.000 euros anuales por el tercero.
+        4.500 euros anuales por el cuarto y siguientes.
+      quote_more:
+      - 2. Cuando el descendiente sea menor de tres años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 2.800 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Castilla-La Mancha fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Sin importes propios en la norma autonómica consolidada de Castilla-La Mancha (Ley 8/2013): se aplican los importes estatales (irpf.state.min_descendants). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cm.min_ascendants:
+    value:
+      over_65: 1150
+      over_75: 1400
+    unit: EUR/year per ascendant
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 59.1 and 59.2
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a59
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a59
+      version: '2015-01-01'
+      quote: 1. El mínimo por ascendientes será de 1.150 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+      quote_more:
+      - 2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.400 euros anuales.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Castilla-La Mancha fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Sin importes propios en la norma autonómica consolidada de Castilla-La Mancha (Ley 8/2013): se aplican los importes estatales (irpf.state.min_ascendants). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cm.min_disability:
+    value:
+      d33: 3000
+      d65: 9000
+      assistance: 3000
+    unit: EUR/year
+    source:
+      boe_id: BOE-A-2006-20764
+      article: 'art. 56.3 LIRPF (la CA no ha aprobado importes propios: se aplican los estatales de los arts. 57-60)'
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a56
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a56
+      version: '2010-01-01'
+      quote: incrementados o disminuidos a efectos de cálculo del gravamen autonómico en los importes que, de acuerdo con lo establecido en la Ley 22/2009, por el que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía, hayan sido aprobados por la Comunidad Autónoma.
+    also_sources:
+    - boe_id: BOE-A-2006-20764
+      article: art. 60.1
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a60
+      file: sources/boe/BOE-A-2006-20764_LIRPF-Ley-35-2006.txt
+      block: a60
+      version: '2015-01-01'
+      quote: 1. El mínimo por discapacidad del contribuyente será de 3.000 euros anuales cuando sea una persona con discapacidad y 9.000 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+      quote_more:
+      - Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.000 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "No own amounts in Castilla-La Mancha fresh consolidated text (searched all blocks for mínimo del contribuyente/descendientes/ascendientes/discapacidad). State LIRPF a56 v2010-01-01 (art. 56.3) and a57-a60 v2015-01-01 are the versions in force at 31-12-2026: quotes present; values equal."
+    note: 'Sin importes propios en la norma autonómica consolidada de Castilla-La Mancha (Ley 8/2013): se aplican los importes estatales (irpf.state.min_disability). Art. 56.3 LIRPF: el mínimo es el estatal, incrementado o disminuido solo si la CA ha aprobado importes distintos; no hay tal aprobación en el texto consolidado de la CA.'
+  irpf.cm.deductions:
+    value:
+    - id: cm_ded_alquiler_vivienda_habitual_menores_36
+      name: Arrendamiento de vivienda habitual por menores de 36 años
+      amount_or_pct:
+        pct: 0.15
+        cap: 500
+        rural:
+          pct: 0.2
+          cap: 612
+      limit:
+        cap_eur: 500
+        cap_rural_eur: 612
+      income_limit:
+        individual: 12500
+        joint: 25000
+        measure: base imponible general + ahorro, menos el mínimo por descendientes (art. 9.3.b)
+      conditions:
+      - menor de 36 años a la fecha de devengo
+      - consignar NIF del arrendador
+      - 'rural: municipio de hasta 2.500 habitantes, o de 2.500 a 10.000 a más de 30 km de un municipio de más de 50.000'
+      - incompatible con 9 bis, 9 ter, 9 quáter, 9 quinquies (art. 13.3.f)
+      article: art. 9 Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 9.1 y 9.2 Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a9
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a9
+        version: '2026-03-31'
+        quote: 1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual en Castilla-La Mancha durante el período impositivo, con un máximo de 500 euros.
+        quote_more:
+        - 2. La anterior deducción podrá llegar hasta el 20 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual durante el período impositivo, con un máximo de 612 euros,
+        - a) Que el contribuyente sea menor de treinta y seis años a la fecha del devengo del impuesto. b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 12.500 euros en tributación individual y 25.000 euros en tributación conjunta.
+    - id: cm_ded_nacimiento_adopcion
+      name: Nacimiento o adopción de hijos
+      amount_or_pct:
+        one_child: 100
+        two_children: 500
+        three_or_more: 900
+      limit: null
+      income_limit:
+        individual: 27000
+        joint: 36000
+        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+      conditions:
+      - hijos que generen derecho al mínimo por descendientes
+      - por hijos nacidos o adoptados en el periodo impositivo
+      article: art. 1 Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 1 Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a1
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a1
+        version: '2013-11-30'
+        quote: a) 100 euros en el caso de partos o adopciones de un hijo. b) 500 euros en el caso de partos o adopciones de dos hijos. c) 900 euros en el caso de partos o adopciones de tres o más hijos.
+    - id: cm_ded_guarderia
+      name: Gastos de guardería (hijos < 3 años)
+      amount_or_pct:
+        pct: 0.3
+        cap_per_child: 500
+        cap_year_child_turns_3: 250
+      limit:
+        cap_eur_per_child: 500
+      income_limit:
+        individual: 27000
+        joint: 36000
+        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+      conditions:
+      - guardería o centro de educación infantil autorizado por la consejería de educación
+      - minorar becas y ayudas públicas
+      - meses completos; hijos que den derecho al mínimo por descendientes
+      article: art. 3 bis Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 3 bis.1 Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a3-5
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a3-5
+        version: '2023-02-01'
+        quote: 1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 30 por ciento de las cantidades satisfechas en el periodo impositivo por los gastos de custodia de hijas o hijos menores de 3 años en guarderías o centros de educación infantil, con un máximo de 500 euros por cada hija o hijo inscrito en dichas guarderías o centros.
+        quote_more:
+        - 3. El límite de la misma, en el período impositivo en el que la hija o el hijo cumpla los 3 años de edad, será de 250 euros.
+    - id: cm_ded_familia_numerosa
+      name: Familia numerosa
+      amount_or_pct:
+        general: 200
+        special: 400
+        general_with_disability_65: 300
+        special_with_disability_65: 900
+      limit: null
+      income_limit:
+        individual: 27000
+        joint: 36000
+        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+      conditions:
+      - condición de familia numerosa reconocida a fecha de devengo (Ley 40/2003)
+      - incompatible con la deducción de alquiler para familias numerosas (9 ter)
+      article: art. 2 Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 2 Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a2
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a2
+        version: '2013-11-30'
+        quote: 'a) Familias numerosas de categoría general: 200 euros. b) Familias numerosas de categoría especial: 400 euros'
+        quote_more:
+        - 2. Las deducciones serán de 300 y 900 euros, respectivamente, cuando alguno de los cónyuges o descendientes a los que sea de aplicación el mínimo personal y familiar del impuesto, tenga acreditado un grado de discapacidad igual o superior al 65 por ciento y generen el derecho a la aplicación del mínimo por discapacidad establecido en la Ley 35/2006, de 28 de noviembre.
+    - id: cm_ded_discapacidad_contribuyente
+      name: Discapacidad del contribuyente (>= 65 %)
+      amount_or_pct:
+        per_taxpayer: 300
+      limit: null
+      income_limit:
+        individual: 27000
+        joint: 36000
+        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+      conditions:
+      - grado de discapacidad >= 65 % y derecho al mínimo por discapacidad del contribuyente
+      - incompatible con la 9 quinquies y con el art. 5 respecto de la misma persona
+      article: art. 4 Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 4 Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a4
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a4
+        version: '2013-11-30'
+        quote: Los contribuyentes que tengan un grado de discapacidad acreditado igual o superior al 65 por ciento y tengan derecho a la aplicación del mínimo por discapacidad del contribuyente, previsto en la Ley 35/2006, de 28 de noviembre, podrán deducirse de la cuota íntegra autonómica la cantidad de 300 euros.
+    - id: cm_ded_discapacidad_ascendientes_descendientes
+      name: Discapacidad de ascendientes o descendientes (>= 65 %)
+      amount_or_pct:
+        per_relative: 300
+      limit: null
+      income_limit:
+        individual: 27000
+        joint: 36000
+        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+      conditions:
+      - por cada ascendiente o descendiente con discapacidad >= 65 % que genere derecho al mínimo por discapacidad
+      article: art. 5 Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 5 Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a5
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a5
+        version: '2013-11-30'
+        quote: Los contribuyentes podrán deducirse de la cuota íntegra autonómica la cantidad de 300 euros por cada ascendiente o descendiente, con un grado de discapacidad acreditado igual o superior al 65 por ciento
+    - id: cm_ded_traslado_residencia_actividad_rural
+      name: Traslado de la residencia habitual por motivos laborales (cuenta ajena o actividades económicas) a zonas rurales / despoblación
+      amount_or_pct:
+        per_year_two_years: 500
+      limit:
+        cap: parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas
+      income_limit:
+        base_liquidable_individual: 22946
+        base_liquidable_joint: 31485
+      conditions:
+      - municipio de las zonas del art. 12 de la Ley 2/2021 CLM de despoblación
+      - se aplica el año del cambio de residencia y el siguiente
+      - permanecer en la nueva residencia el año del traslado y los tres siguientes
+      article: art. 12 quater Ley 8/2013 CLM
+      source:
+        boe_id: BOE-A-2014-1368
+        article: art. 12 quater Ley 8/2013 CLM
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a1-6
+        file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+        block: a1-6
+        version: '2021-06-01'
+        quote: 1. El contribuyente podrá deducirse 500 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia, así como en el siguiente, por los gastos ocasionados al trasladar la residencia habitual por motivos laborales
+        quote_more:
+        - a) La base liquidable del periodo impositivo en el que se hubieran comenzado a aplicar las deducciones aludidas en el punto anterior, deberá ser inferior a 22.946 euros en tributación individual o a 31.485 euros en tributación conjunta.
+    unit: list
+    source:
+      boe_id: BOE-A-2014-1368
+      article: arts. 1-5, 9, 12 quater y 13 Ley 8/2013 CLM (deducciones)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a9
+      file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+      block: a9
+      version: '2026-03-31'
+      quote: Artículo 9. Deducción por arrendamiento de vivienda habitual por menores de 36 años.
+    also_sources:
+    - boe_id: BOE-A-2014-1368
+      article: art. 13.2 Ley 8/2013 CLM (límite de renta)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a13
+      file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
+      block: a13
+      version: '2026-03-31'
+      quote: 2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 2 bis, 3 bis, 4, 5 y 6 de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 27.000 euros en tributación individual o a 36.000 euros en tributación conjunta.
+    effective_from: 2026-01-01
+    effective_to: 2026-12-31
+    status: in_force
+    verified:
+      by: regional-rules-agent
+      'on': 2026-12-02
+    verified2:
+      by: rules-verifier-b
+      'on': 2026-12-02
+      result: ok
+      note: "Ley 8/2013 arts. 1,2,3 bis,4,5,9,12 quater,13: every item quote/quote_more present in fresh text of the version in force at 31-12-2026; every number in value (amounts, %, caps, income limits) found in the item quotes and equal to the text. Art. 9 version 2026-03-31 (Ley 1/2026 art. 18.Uno, 500 EUR) confirmed; art. 13 adds 3.g (12/12 ter incompatibility) irrelevant to catalogued items."
+    note: 'Deducciones autonómicas de Castilla-La Mancha (Ley 8/2013 de Medidas Tributarias, arts. 1-5, 9, 12 quater, 13): solo las relevantes. Límite de renta (art. 13.2): arts. 1, 2, 2 bis, 3 bis, 4, 5 y 6 solo si base imponible (general + ahorro) <= 27.000 EUR individual / 36.000 EUR conjunta; el art. 9 tiene su propio límite (12.500 / 25.000 menos mínimo por descendientes). CLM no tiene deducción específica de autónomos/inicio de actividad (art. 12 sexies: inversión en acciones de nuevas entidades, no catalogada); el art. 12 quater cubre traslados laborales (cuenta ajena o actividades económicas) a zonas rurales.'
+    todo: Otras deducciones (9 bis-9 quinquies alquiler especial, 12 bis rural, 12 octies ahorro-vivienda, libros, idiomas, monoparental, mayores de 75, acogimiento, donaciones) no catalogadas.

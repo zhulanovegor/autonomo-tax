@@ -1,0 +1,187 @@
+# Generated 2026-12-02 by rules-agent from the saved BOE snapshots in sources/boe/.
+# Every quote was machine-checked as an exact substring of source.file (whitespace-trimmed lines) when this file was generated.
+# Region: Comunitat Valenciana (vc). Profile: autónomo, EDS, IVA régimen general. See data/rules/README.md.
+year: 2025
+area: calendar
+params:
+  calendar.deadlines:
+    value:
+    - form: '130'
+      period: 4T 2024
+      from: 2025-01-01
+      to: 2025-01-30
+      note: Declaración (o negativa) trimestral de pago fraccionado IRPF. If the last day is a Saturday/Sunday/holiday the deadline rolls to the next business day (not computed here).
+      status: in_force
+      source:
+        boe_id: BOE-A-2007-6820
+        article: art. 111.1.b) RIRPF
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a111
+        file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007_pago-fraccionado-opciones.txt
+        block: a111
+        version: '2007-04-01'
+        quote: b) Cuarto trimestre, entre el día 1 y el 30 del mes de enero.
+    - form: '130'
+      period: 1T 2025
+      from: 2025-04-01
+      to: 2025-04-20
+      note: Pago fraccionado IRPF. Domiciliation possible up to ~5 days earlier (AEAT calendar; not a BOE rule here).
+      status: in_force
+      source:
+        boe_id: BOE-A-2007-6820
+        article: art. 111.1.a) RIRPF
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a111
+        file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007_pago-fraccionado-opciones.txt
+        block: a111
+        version: '2007-04-01'
+        quote: a) Los tres primeros trimestres, entre el día 1 y el 20 de los meses de abril, julio y octubre.
+    - form: '130'
+      period: 2T 2025
+      from: 2025-07-01
+      to: 2025-07-20
+      note: Pago fraccionado IRPF. Domiciliation possible up to ~5 days earlier (AEAT calendar; not a BOE rule here).
+      status: in_force
+      source:
+        boe_id: BOE-A-2007-6820
+        article: art. 111.1.a) RIRPF
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a111
+        file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007_pago-fraccionado-opciones.txt
+        block: a111
+        version: '2007-04-01'
+        quote: a) Los tres primeros trimestres, entre el día 1 y el 20 de los meses de abril, julio y octubre.
+    - form: '130'
+      period: 3T 2025
+      from: 2025-10-01
+      to: 2025-10-20
+      note: Pago fraccionado IRPF. Domiciliation possible up to ~5 days earlier (AEAT calendar; not a BOE rule here).
+      status: in_force
+      source:
+        boe_id: BOE-A-2007-6820
+        article: art. 111.1.a) RIRPF
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a111
+        file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007_pago-fraccionado-opciones.txt
+        block: a111
+        version: '2007-04-01'
+        quote: a) Los tres primeros trimestres, entre el día 1 y el 20 de los meses de abril, julio y octubre.
+    - form: '303'
+      period: 4T 2024
+      from: 2025-01-01
+      to: 2025-01-30
+      note: IVA autoliquidación trimestral (régimen general).
+      status: in_force
+      source:
+        boe_id: BOE-A-1992-28925
+        article: art. 71.4 RIVA (4T)
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925#a71
+        file: sources/boe/BOE-A-1992-28925_RIVA-RD-1624-1992.txt
+        block: a71
+        version: '2024-12-22'
+        quote: Sin embargo, la declaración-liquidación correspondiente al último período del año deberá presentarse durante los treinta primeros días naturales del mes de enero.
+    - form: '303'
+      period: 1T 2025
+      from: 2025-04-01
+      to: 2025-04-20
+      note: IVA autoliquidación trimestral (régimen general).
+      status: in_force
+      source:
+        boe_id: BOE-A-1992-28925
+        article: art. 71.4 RIVA
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925#a71
+        file: sources/boe/BOE-A-1992-28925_RIVA-RD-1624-1992.txt
+        block: a71
+        version: '2024-12-22'
+        quote: presentarse durante los veinte primeros días naturales del mes siguiente al correspondiente período de liquidación trimestral.
+    - form: '303'
+      period: 2T 2025
+      from: 2025-07-01
+      to: 2025-07-20
+      note: IVA autoliquidación trimestral (régimen general).
+      status: in_force
+      source:
+        boe_id: BOE-A-1992-28925
+        article: art. 71.4 RIVA
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925#a71
+        file: sources/boe/BOE-A-1992-28925_RIVA-RD-1624-1992.txt
+        block: a71
+        version: '2024-12-22'
+        quote: presentarse durante los veinte primeros días naturales del mes siguiente al correspondiente período de liquidación trimestral.
+    - form: '303'
+      period: 3T 2025
+      from: 2025-10-01
+      to: 2025-10-20
+      note: IVA autoliquidación trimestral (régimen general).
+      status: in_force
+      source:
+        boe_id: BOE-A-1992-28925
+        article: art. 71.4 RIVA
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925#a71
+        file: sources/boe/BOE-A-1992-28925_RIVA-RD-1624-1992.txt
+        block: a71
+        version: '2024-12-22'
+        quote: presentarse durante los veinte primeros días naturales del mes siguiente al correspondiente período de liquidación trimestral.
+    - form: '390'
+      period: ejercicio 2024
+      from: 2025-01-01
+      to: 2025-01-30
+      note: Declaración-resumen anual IVA (some taxpayers are exempt per Orden; check).
+      status: in_force
+      source:
+        boe_id: BOE-A-2009-18472
+        article: art. 8 Orden EHA/3111/2009
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-2009-18472#a8
+        file: sources/boe/BOE-A-2009-18472_Orden-EHA-3111-2009-modelo-390.txt
+        block: a8
+        version: '2012-12-22'
+        quote: La declaración-resumen anual del Impuesto sobre el Valor Añadido deberá presentarse en los treinta primeros días naturales del mes de enero siguiente al año al que se refiere la declaración
+    - form: '100'
+      period: IRPF ejercicio 2024
+      from: 2025-04-02
+      to: 2025-06-30
+      note: Domiciliación bancaria hasta el 25-06-2025 (2.º plazo hasta 30-06).
+      status: in_force
+      source:
+        boe_id: BOE-A-2025-5049
+        article: art. 8.1 Orden HAC/242/2025
+        url: https://www.boe.es/buscar/doc.php?id=BOE-A-2025-5049
+        file: sources/boe/BOE-A-2025-5049_Orden-HAC-IRPF-ejercicio-2024.txt
+        quote: El plazo de presentación del borrador de declaración y de las declaraciones del Impuesto sobre la Renta de las Personas Físicas, cualquiera que sea su resultado, será el comprendido entre los días 2 de abril y 30 de junio de 2025, ambos inclusive.
+    - form: '720'
+      period: ejercicio 2024
+      from: 2025-01-01
+      to: 2025-03-31
+      note: Declaración informativa de bienes y derechos en el extranjero (only if obliged; thresholds per Orden, not modelled).
+      status: in_force
+      source:
+        boe_id: BOE-A-2013-954
+        article: art. 7 Orden HAP/72/2013 (plazo de presentación del modelo 720)
+        url: https://www.boe.es/buscar/doc.php?id=BOE-A-2013-954
+        file: sources/boe/BOE-A-2013-954_Orden-HAP-72-2013-modelo-720.txt
+        quote: La presentación del modelo 720, «Declaración informativa sobre bienes y derechos situados en el extranjero», se realizará entre el 1 de enero y el 31 de marzo del año siguiente a aquel al que se refiera la información a suministrar.
+    - form: '721'
+      period: ejercicio 2024
+      from: 2025-01-01
+      to: 2025-03-31
+      note: Declaración informativa de monedas virtuales en el extranjero (only if obliged).
+      status: in_force
+      source:
+        boe_id: BOE-A-2023-17429
+        article: art. 4 Orden HFP/886/2023 (plazo de presentación del modelo 721)
+        url: https://www.boe.es/buscar/doc.php?id=BOE-A-2023-17429
+        file: sources/boe/BOE-A-2023-17429_Orden-HFP-886-2023-modelo-721.txt
+        quote: La presentación del modelo 721, «Declaración informativa sobre monedas virtuales situadas en el extranjero», se realizará entre el 1 de enero y el 31 de marzo del año siguiente a aquel al que se refiera la información a suministrar.
+    unit: list
+    source:
+      boe_id: BOE-A-2007-6820
+      article: art. 111 RIRPF (plazos 130)
+      url: https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a111
+      file: sources/boe/BOE-A-2007-6820_RIRPF-RD-439-2007_pago-fraccionado-opciones.txt
+      block: a111
+      version: '2007-04-01'
+      quote: a) Los tres primeros trimestres, entre el día 1 y el 20 de los meses de abril, julio y octubre.
+    effective_from: 2025-01-01
+    effective_to: 2025-12-31
+    status: in_force
+    verified:
+      by: rules-agent
+      'on': 2026-12-02
+    verified2: {by: rules-verifier, on: 2026-12-02, result: ok, note: "all rows checked: art.111 RIRPF (130: 1-20 Apr/Jul/Oct, 1-30 Jan), art.71.4 RIVA (303), Orden EHA/3111/2009 art.8 (390), Orden HAC/242/2025 (IRPF 2-4 to 30-6-2025), 720/721 1-1..31-3 all quotes present in fresh text"}
+    note: 'Calendar convention: this file lists filing deadlines that FALL IN calendar year 2025 (so it includes the 4T of 2024 filed in January, the 720/721 for 2024 and the IRPF campaign for 2024). No weekend/holiday roll-over is applied.'

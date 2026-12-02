@@ -1,0 +1,104 @@
+SOURCE: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c07-rendimientos-actividades-economicas-estimacion-directa/fase-1-determinacion-rendimiento-neto/cuadro-resumen-determinacion-rendimiento-neto.html
+
+ Cuadro-resumen: Determinación del rendimiento neto (Ingresos - Gastos)
+ | 
+Estimación directa (modalidad normal) | 
+Estimación directa (modalidad simplificada) | 
+Cuadro-resumen: Determinación del rendimiento neto (Ingresos - Gastos)
+Ingresos
+ | 
+(+) Ingresos de explotación
+(+) Ingresos financieros derivados del aplazamiento o fraccionamiento de operaciones realizadas en desarrollo de la actividad.
+(+) Ingresos de subvenciones corrientes
+(+) Imputaciones de ingresos por subvenciones de capital
+(+) Autoconsumo de bienes y servicios
+(+) IVA devengado (por ejemplo, recargo de equivalencia y recargo de agricultura, ganadería y pesca)
+(+) Otros ingresos
+(+) Transmisión elementos patrimoniales que hayan gozado libertad amortización: exceso amortización deducida respecto amortización deducible.
+(+) Variación de existencias (solo si hay un aumento de existencias al final del ejercicio)
+ | 
+(+) Ingresos de explotación
+(+) Ingresos financieros derivados del aplazamiento o fraccionamiento de operaciones realizadas en desarrollo de la actividad.
+(+) Ingresos de subvenciones corrientes
+(+) Imputaciones de ingresos por subvenciones de capital
+(+) Autoconsumo de bienes y servicios
+(+) IVA devengado (por ejemplo, recargo de equivalencia y recargo de agricultura, ganadería y pesca)
+(+) Otros ingresos
+(+) Transmisión elementos patrimoniales que hayan gozado libertad amortización: exceso amortización deducida respecto amortización deducible.
+(+) Variación de existencias (solo si hay un aumento de existencias al final del ejercicio)
+ | 
+Gastos
+ | 
+(-) Compra de mercaderías
+(-) Variación de existencia de mercaderías (solo si hay una disminución de existencias al final del ejercicio)
+(-) Otros consumos de explotación
+(-) Sueldos y salarios
+(-) Seguridad Social a cargo de la empresa
+(-) Seguridad Social o aportaciones a mutualidades alternativas del titular de la actividad
+(-) Indemnizaciones
+(-) Dietas y asignaciones de viaje del personal asalariado
+(-) Aportaciones a sistemas de previsión social constituidos a favor de trabajadores
+(-) Otros gastos de personal
+(-) Gastos de manutención del titular en el desarrollo de su actividad
+(-) Arrendamientos y cánones
+(-) Reparaciones y conservación
+(-) Suministro (luz, agua, gas, telefonía e Internet)
+(-) Otros suministros
+(-) Servicios de profesionales independientes
+(-) Primas de seguro
+(-) Otros servicios exteriores
+(-) Gastos financieros
+(-) IVA soportado (por ejemplo, recargo de equivalencia y recargo de agricultura, ganadería y pesca)
+(-) Otros tributos fiscalmente deducibles
+(-) Dotaciones del ejercicio para amortización del inmovilizado material
+(-) Dotaciones del ejercicio para amortización del inmovilizado inmaterial
+(-) Pérdidas por insolvencia de deudores
+(-) Incentivos fiscales al mecenazgo: convenios de colaboración en actividades de interés general
+(-) Incentivos fiscales al mecenazgo: gastos en actividades de interés general
+(-) Otros gastos fiscalmente deducibles (excepto provisiones)
+ | 
+(-) Compra de mercaderías
+(-) Variación de existencia de mercaderías (solo si hay una disminución de existencias al final del ejercicio)
+(-) Otros consumos de explotación
+(-) Sueldos y salarios
+(-) Seguridad Social a cargo de la empresa
+(-) Seguridad Social o aportaciones a mutualidades alternativas del titular de la actividad
+(-) Indemnizaciones
+(-) Dietas y asignaciones de viaje del personal asalariado
+(-) Aportaciones a sistemas de previsión social constituidos a favor de trabajadores
+(-) Otros gastos de personal
+(-) Gastos de manutención del titular en el desarrollo de su actividad
+(-) Arrendamientos y cánones
+(-) Reparaciones y conservación
+(-) Suministro (luz, agua, gas, telefonía e Internet)
+(-) Otros suministros
+(-) Servicios de profesionales independientes
+(-) Primas de seguro
+(-) Otros servicios exteriores
+(-) Gastos financieros
+(-) IVA soportado (por ejemplo, recargo de equivalencia y recargo de agricultura, ganadería y pesca)
+(-) Otros tributos fiscalmente deducibles
+(-) Dotaciones del ejercicio para amortización del inmovilizado material
+(-) Dotaciones del ejercicio para amortización del inmovilizado inmaterial
+(-) Pérdidas por insolvencia de deudores
+(-) Incentivos fiscales al mecenazgo: convenios de colaboración en actividades de interés general
+(-) Incentivos fiscales al mecenazgo: gastos en actividades de interés general
+(-) Otros gastos fiscalmente deducibles (excepto provisiones)
+ | 
+Provisiones
+ | 
+(-) Provisiones fiscalmente deducibles
+ | 
+(-) Conjunto de provisiones deducibles y gastos de difícil justificación (5% sobre la diferencia positiva entre ingresos y gastos anteriores con un máximo de 2.000 euros)
+ | 
+= RENDIMIENTO NETO
+ | 
+Generar PDF
+Cerrar
+La generación del PDF puede tardar varios minutos dependiendo de la cantidad de información.
+Seleccione la información que desee incluir en el PDF:
+Página actual
+Apartado actual y subapartados
+Todo el documento
+Puede cancelar la generación del PDF en cualquier momento.
+CancelarContinuar
