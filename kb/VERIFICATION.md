@@ -2,7 +2,7 @@
 
 Method: every DGT id cited in kb/ (deductions.yaml, topics/*.md, eval/questions.yaml) was re-fetched fresh from PETETE (POST /consultas/do/search by NUM-CONSULTA, then GET /consultas/do/document). Stored KB excerpts were not used. Laws were re-fetched from the BOE open-data API (consolidated text, latest `version` of each block). RDL 43/2026 was read from the BOE daily XML (BOE-A-2026-24701; the consolidated API has no standalone entry for it, but its changes already appear in consolidated LIRPF DA 67, RD 1007/2023 DF 4, RIVA 71, RIRPF 109/110).
 
-Totals: 32 distinct DGT ids cited in KB content. 32/32 exist in PETETE, and all 22 dates stored in deductions.yaml equal the PETETE "Fecha salida". Support: 28 supports (incl. 2 with minor caveats), 3 partially, 1 contradicts the way the KB uses it (V5569-26). Extra: V1234-25 (README example only, irrelevant: LIRPF art. 17 study aid) exists; V1274-25 sits in kb/sources/dgt but is cited nowhere (it is relevant to art. 93 and supports V2477-24).
+Totals: 33 distinct DGT ids cited in KB content (V6187-26 added 2026-12-12 in the weekly update, fetched fresh from PETETE). 33/33 exist in PETETE, and all 22 dates stored in deductions.yaml equal the PETETE "Fecha salida". Support: 29 supports (incl. 2 with minor caveats), 3 partially, 1 contradicts the way the KB uses it (V5569-26). Extra: V1234-25 (README example only, irrelevant: LIRPF art. 17 study aid) exists; V1274-25 sits in kb/sources/dgt but is cited nowhere (it is relevant to art. 93 and supports V2477-24).
 
 ## 1. DGT table
 
@@ -38,6 +38,7 @@ Totals: 32 distinct DGT ids cited in KB content. 32/32 exist in PETETE, and all 
 | V5303-16 | yes | 14/12/2016 | LIVA 69, 70, 84, 164; LGT 106; TRLIRNR | factura obligatory also for non-sujetas (RD 1619/2012 art. 2); foreign supplier invoice format by supplier's State | partially | invoice-format rule is stated for suppliers in ANOTHER MEMBER STATE only; KB extends to US (U5) |
 | V5350-26 | yes | 28/07/2026 | LIRPF 32 | second activity in same year gets no start reduction | supports | |
 | V5368-26 | yes | 28/07/2026 | LIRPF 32.3 | non-resident with PE, later resident: no "start" in IRPF year | supports | case = earlier activity in SPAIN via PE, not activity abroad |
+| V6187-26 | yes | 30/11/2026 | LIRPF 32.3 | >50% of income from former (foreign) employer of the previous year: no start reduction | supports | fetched 2026-12-12 (weekly update); answers only the 50% rule, not the foreign-activity "start" question |
 | V5569-26 | yes | 16/09/2026 | LIRPF 29; RIRPF 22 | KB: turismo deduction "no / 0%"; "even with exclusive use need exclusive afectación and outside 22.4 exceptions" | CONTRADICTS KB verdict | DGT: turismo registered and used exclusively in the activity IS afecto and deductible; any private use = nothing. See E1 |
 | V5672-26 | yes | 30/09/2026 | LIRPF 28 | rent of housing near client (Rome) not deductible: no correlation | supports | |
 
