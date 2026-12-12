@@ -243,14 +243,14 @@ params:
         cap_eur: 500
         cap_rural_eur: 612
       income_limit:
-        individual: 12500
-        joint: 25000
-        measure: base imponible general + ahorro, menos el mínimo por descendientes (art. 9.3.b)
+        individual: 15750
+        joint: 31500
+        measure: base imponible general + ahorro, menos el mínimo por descendientes (art. 9.3.b redacción Ley 10/2026)
       conditions:
       - menor de 36 años a la fecha de devengo
       - consignar NIF del arrendador
       - 'rural: municipio de hasta 2.500 habitantes, o de 2.500 a 10.000 a más de 30 km de un municipio de más de 50.000'
-      - incompatible con 9 bis, 9 ter, 9 quáter, 9 quinquies (art. 13.3.f)
+      - incompatible con 9 bis, 9 ter, 9 quáter, 9 quinquies (art. 13.3.f) y con 12 decies (art. 13.3.h, Ley 10/2026)
       article: art. 9 Ley 8/2013 CLM
       source:
         boe_id: BOE-A-2014-1368
@@ -262,7 +262,6 @@ params:
         quote: 1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual en Castilla-La Mancha durante el período impositivo, con un máximo de 500 euros.
         quote_more:
         - 2. La anterior deducción podrá llegar hasta el 20 por ciento de las cantidades satisfechas por el arrendamiento de la vivienda que constituya o vaya a constituir su residencia habitual durante el período impositivo, con un máximo de 612 euros,
-        - a) Que el contribuyente sea menor de treinta y seis años a la fecha del devengo del impuesto. b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 12.500 euros en tributación individual y 25.000 euros en tributación conjunta.
     - id: cm_ded_nacimiento_adopcion
       name: Nacimiento o adopción de hijos
       amount_or_pct:
@@ -271,9 +270,9 @@ params:
         three_or_more: 900
       limit: null
       income_limit:
-        individual: 27000
-        joint: 36000
-        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+        individual: 34020
+        joint: 45360
+        measure: suma de base imponible general y del ahorro (art. 13.2 redacción Ley 10/2026; no aplica a arts. 9-9 quinquies)
       conditions:
       - hijos que generen derecho al mínimo por descendientes
       - por hijos nacidos o adoptados en el periodo impositivo
@@ -287,7 +286,7 @@ params:
         version: '2013-11-30'
         quote: a) 100 euros en el caso de partos o adopciones de un hijo. b) 500 euros en el caso de partos o adopciones de dos hijos. c) 900 euros en el caso de partos o adopciones de tres o más hijos.
     - id: cm_ded_guarderia
-      name: Gastos de guardería (hijos < 3 años)
+      name: Gastos en escuelas infantiles (antes «guardería»; hijos < 3 años)
       amount_or_pct:
         pct: 0.3
         cap_per_child: 500
@@ -295,24 +294,22 @@ params:
       limit:
         cap_eur_per_child: 500
       income_limit:
-        individual: 27000
-        joint: 36000
-        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+        individual: 34020
+        joint: 45360
+        measure: suma de base imponible general y del ahorro (art. 13.2 redacción Ley 10/2026; no aplica a arts. 9-9 quinquies)
       conditions:
-      - guardería o centro de educación infantil autorizado por la consejería de educación
+      - escuela infantil: centro autorizado por la Consejería de educación que imparte el primer ciclo de educación infantil (menores de 3 años) (art. 3 bis.4 redacción Ley 10/2026)
       - minorar becas y ayudas públicas
       - meses completos; hijos que den derecho al mínimo por descendientes
       article: art. 3 bis Ley 8/2013 CLM
       source:
         boe_id: BOE-A-2014-1368
-        article: art. 3 bis.1 Ley 8/2013 CLM
+        article: art. 3 bis.3 Ley 8/2013 CLM (apartado no modificado; apartado 1 y 4 en also_sources, Ley 10/2026)
         url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a3-5
         file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
         block: a3-5
         version: '2023-02-01'
-        quote: 1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 30 por ciento de las cantidades satisfechas en el periodo impositivo por los gastos de custodia de hijas o hijos menores de 3 años en guarderías o centros de educación infantil, con un máximo de 500 euros por cada hija o hijo inscrito en dichas guarderías o centros.
-        quote_more:
-        - 3. El límite de la misma, en el período impositivo en el que la hija o el hijo cumpla los 3 años de edad, será de 250 euros.
+        quote: 3. El límite de la misma, en el período impositivo en el que la hija o el hijo cumpla los 3 años de edad, será de 250 euros.
     - id: cm_ded_familia_numerosa
       name: Familia numerosa
       amount_or_pct:
@@ -322,9 +319,9 @@ params:
         special_with_disability_65: 900
       limit: null
       income_limit:
-        individual: 27000
-        joint: 36000
-        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+        individual: 34020
+        joint: 45360
+        measure: suma de base imponible general y del ahorro (art. 13.2 redacción Ley 10/2026; no aplica a arts. 9-9 quinquies)
       conditions:
       - condición de familia numerosa reconocida a fecha de devengo (Ley 40/2003)
       - incompatible con la deducción de alquiler para familias numerosas (9 ter)
@@ -345,9 +342,9 @@ params:
         per_taxpayer: 300
       limit: null
       income_limit:
-        individual: 27000
-        joint: 36000
-        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+        individual: 34020
+        joint: 45360
+        measure: suma de base imponible general y del ahorro (art. 13.2 redacción Ley 10/2026; no aplica a arts. 9-9 quinquies)
       conditions:
       - grado de discapacidad >= 65 % y derecho al mínimo por discapacidad del contribuyente
       - incompatible con la 9 quinquies y con el art. 5 respecto de la misma persona
@@ -366,9 +363,9 @@ params:
         per_relative: 300
       limit: null
       income_limit:
-        individual: 27000
-        joint: 36000
-        measure: suma de base imponible general y del ahorro (art. 13.2; no aplica a arts. 9-9 quinquies)
+        individual: 34020
+        joint: 45360
+        measure: suma de base imponible general y del ahorro (art. 13.2 redacción Ley 10/2026; no aplica a arts. 9-9 quinquies)
       conditions:
       - por cada ascendiente o descendiente con discapacidad >= 65 % que genere derecho al mínimo por discapacidad
       article: art. 5 Ley 8/2013 CLM
@@ -387,8 +384,9 @@ params:
       limit:
         cap: parte autonómica de la cuota íntegra procedente de rendimientos del trabajo y de actividades económicas
       income_limit:
-        base_liquidable_individual: 22946
-        base_liquidable_joint: 31485
+        individual: 34020
+        joint: 45360
+        measure: suma de base imponible general y del ahorro (art. 13.2 redacción Ley 10/2026, que incluye el art. 12 quáter; la Ley 10/2026 suprime el límite propio de base liquidable de 22.946 / 31.485 EUR)
       conditions:
       - municipio de las zonas del art. 12 de la Ley 2/2021 CLM de despoblación
       - se aplica el año del cambio de residencia y el siguiente
@@ -402,8 +400,6 @@ params:
         block: a1-6
         version: '2021-06-01'
         quote: 1. El contribuyente podrá deducirse 500 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia, así como en el siguiente, por los gastos ocasionados al trasladar la residencia habitual por motivos laborales
-        quote_more:
-        - a) La base liquidable del periodo impositivo en el que se hubieran comenzado a aplicar las deducciones aludidas en el punto anterior, deberá ser inferior a 22.946 euros en tributación individual o a 31.485 euros en tributación conjunta.
     unit: list
     source:
       boe_id: BOE-A-2014-1368
@@ -414,23 +410,68 @@ params:
       version: '2026-03-31'
       quote: Artículo 9. Deducción por arrendamiento de vivienda habitual por menores de 36 años.
     also_sources:
-    - boe_id: BOE-A-2014-1368
-      article: art. 13.2 Ley 8/2013 CLM (límite de renta)
-      url: https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368#a13
-      file: sources/boe/CM_BOE-A-2014-1368_Ley-8-2013-CLM-medidas-tributarias.txt
-      block: a13
-      version: '2026-03-31'
-      quote: 2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 2 bis, 3 bis, 4, 5 y 6 de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible, entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 27.000 euros en tributación individual o a 36.000 euros en tributación conjunta.
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Dieciséis Ley 10/2026 CLM (nueva redacción del art. 13.2 Ley 8/2013 CLM: límite de renta común) y letras h) e i) del art. 13.3'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: '2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 2 bis, 3 bis, 4, 5, 6, 12 quáter, 12 quinquies, 12 octies y 12 decies, de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible,'
+      quote_more:
+      - 'entendiendo como tal la suma de la base imponible general y la del ahorro, no sea superior a 34.020 euros en tributación individual o a 45.360 euros en tributación conjunta.'
+      - 'h) Las previstas en los artículos 9, 9 bis, 9 ter, 9 quáter, 9 quinquies y 12 decies. i) Las previstas en los artículos 12 ter y 12 decies'
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Cinco Ley 10/2026 CLM (nueva redacción del art. 9.3 Ley 8/2013 CLM)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: '3. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos: a) Que el contribuyente sea menor de 36 años a la fecha del devengo del impuesto. b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes no supere la cuantía de 15.750 euros en tributación individual y 31.500 euros en tributación conjunta.'
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Dos Ley 10/2026 CLM (nueva redacción del art. 3 bis.1 y 3 bis.4 Ley 8/2013 CLM)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: '1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 30 por ciento de las cantidades satisfechas en el periodo impositivo por los gastos en escuelas infantiles autorizadas, por hijas o hijos menores de 3 años, con un máximo de 500 euros por cada hija o hijo inscrito en dichos centros.'
+      quote_more:
+      - 'se entenderá como escuela infantil todo centro autorizado por la Consejería competente en materia de educación que tenga por objeto impartir el primer ciclo de educación infantil, de niñas y niños menores de 3 años'
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Doce Ley 10/2026 CLM (nueva redacción del art. 12 quáter.1 Ley 8/2013 CLM; se suprime la letra sobre base liquidable < 22.946 / 31.485 EUR)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: '1. El contribuyente podrá deducirse 500 euros en la cuota íntegra autonómica en el periodo impositivo en el que se produzca el cambio de residencia, así como en el siguiente, por los gastos ocasionados al trasladar la residencia habitual por motivos laborales'
+      quote_more:
+      - 'a) El importe de la deducción no podrá exceder de la parte autonómica de la cuota íntegra procedente de los rendimientos del trabajo y de las actividades económicas del ejercicio en que resulte aplicable la deducción.'
+      - 'c) Para consolidar el derecho a la deducción, es preciso que el contribuyente permanezca en la nueva residencia habitual durante el año en que se produce el traslado y los tres siguientes.'
+    - boe_id: DOCM-q-2026-90299
+      article: 'disposición final segunda Ley 10/2026 CLM (entrada en vigor y aplicación de las deducciones del IRPF al periodo impositivo iniciado el 1-1-2026)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: 'La presente ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de Castilla-La Mancha, con excepción de las deducciones fiscales sobre el Impuesto sobre la Renta de las Personas Físicas previstas en su artículo 2, que se aplicarán a hechos imponibles producidos a partir del periodo impositivo iniciado el 1 de enero de 2026.'
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Quince Ley 10/2026 CLM (nuevo art. 12 decies; no catalogada, solo informativa)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: 'Los contribuyentes menores de 36 años que integren en la base imponible general el importe correspondiente a una subvención o cualquier otra ayuda pública otorgada por la Junta de Comunidades de Castilla-La Mancha, para la adquisición o alquiler de vivienda habitual, se podrán aplicar una deducción en la cuota íntegra autonómica del impuesto.'
+      quote_more:
+      - 'El importe de la deducción será el resultado de aplicar los tipos medios de gravamen al importe de la subvención o ayuda pública en la base liquidable.'
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Trece Ley 10/2026 CLM (nueva redacción del art. 12 quinquies, ayuda doméstica; no catalogada, solo informativa)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: 'Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 20 por ciento del importe satisfecho en el período impositivo por cuenta del empleador o empleadora a la Seguridad Social correspondiente a la cotización anual de un empleado o empleada del hogar familiar'
+      quote_more:
+      - 'El límite de esta deducción es de 150 euros.'
+    - boe_id: DOCM-q-2026-90299
+      article: 'art. 2.Uno Ley 10/2026 CLM (nuevo art. 3.6 Ley 8/2013 CLM, deducción adicional por hijo con discapacidad >= 65 %; no catalogada, solo informativa)'
+      url: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+      file: sources/boe/CM_DOCM-q-2026-90299_Ley-10-2026-CLM-IRPF-deducciones.txt
+      quote: '6. Los contribuyentes que tengan derecho a aplicarse cualquiera de las deducciones previstas en los apartados anteriores, podrá aplicarse una deducción adicional de 100 euros por cada uno de los hijos o descendientes con un grado de discapacidad acreditado igual o superior al 65 por ciento.'
     effective_from: 2027-01-01
     effective_to: null
     status: in_force
     verified:
-      by: regional-rules-agent
-      'on': 2026-12-02
+      by: rules-update-builder
+      'on': 2026-12-12
     verified2:
-      by: rules-verifier-b
-      'on': 2026-12-02
+      by: rules-update-verifier
+      'on': 2026-12-12
       result: ok
-      note: "Ley 8/2013 arts. 1,2,3 bis,4,5,9,12 quater,13: every item quote/quote_more present in fresh text of the version in force at 31-12-2027; every number in value (amounts, %, caps, income limits) found in the item quotes and equal to the text. Art. 9 version 2026-03-31 (Ley 1/2026 art. 18.Uno, 500 EUR) confirmed; art. 13 adds 3.g (12/12 ter incompatibility) irrelevant to catalogued items."
-    note: 'Deducciones autonómicas de Castilla-La Mancha (Ley 8/2013 de Medidas Tributarias, arts. 1-5, 9, 12 quater, 13): solo las relevantes. Límite de renta (art. 13.2): arts. 1, 2, 2 bis, 3 bis, 4, 5 y 6 solo si base imponible (general + ahorro) <= 27.000 EUR individual / 36.000 EUR conjunta; el art. 9 tiene su propio límite (12.500 / 25.000 menos mínimo por descendientes). CLM no tiene deducción específica de autónomos/inicio de actividad (art. 12 sexies: inversión en acciones de nuevas entidades, no catalogada); el art. 12 quater cubre traslados laborales (cuenta ajena o actividades económicas) a zonas rurales.  Año 2027: no hay norma autonómica específica para 2027 publicada todavía; se usa la versión consolidada vigente a 2026-12-02 (abierta, sin fecha de fin). Una ley de presupuestos / medidas fiscales posterior puede cambiarla antes del devengo de 2027.'
-    todo: Otras deducciones (9 bis-9 quinquies alquiler especial, 12 bis rural, 12 octies ahorro-vivienda, libros, idiomas, monoparental, mayores de 75, acogimiento, donaciones) no catalogadas.
+      note: "Ley 10/2026 CLM (DOCM-q-2026-90299) re-fetched from the official BOE PDF (q42191-42240.pdf): art. 2.Dieciseis (art. 13.2: 34.020/45.360), 2.Cinco (art. 9.3.b: 15.750/31.500 menos minimo por descendientes), 2.Dos (art. 3 bis: 30 %, 500 EUR), 2.Doce (art. 12 quater.1 sin limite de base liquidable), DF 2a (aplicacion desde el periodo impositivo iniciado el 1-1-2026) match the values; every DOCM quote present verbatim; deduction amounts/percentages of catalogued items unchanged; no scale/minimos change in the law."
+    note: 'Deducciones autonómicas de Castilla-La Mancha (Ley 8/2013 de Medidas Tributarias, arts. 1-5, 9, 12 quater, 13): solo las relevantes. Ley 10/2026 CLM (DOCM-q-2026-90299, art. 2; entra en vigor el 11-12-2026; DF 2ª: las deducciones del IRPF se aplican al periodo impositivo iniciado el 1-1-2026, es decir al ejercicio 2026 en adelante; el ejercicio 2025 no cambia) modificó: (1) límite de renta común, art. 13.2: arts. 1, 2, 2 bis, 3 bis, 4, 5, 6, 12 quáter, 12 quinquies, 12 octies y 12 decies solo si base imponible (general + ahorro) <= 34.020 EUR individual / 45.360 EUR conjunta (antes 27.000 / 36.000; art. 12 quáter antes tenía límite propio de base liquidable 22.946 / 31.485, suprimido); (2) art. 9.3.b: 15.750 / 31.500 EUR (antes 12.500 / 25.000) menos el mínimo por descendientes; (3) art. 3 bis: pasa a llamarse «escuelas infantiles», mismos 30 % y 500 EUR (apartado 3, 250 EUR el año en que cumple 3 años, no modificado). Los importes de los puntos 1-3 se citan del texto de la propia Ley 10/2026 (sources/boe/CM_DOCM-q-2026-90299_...): el texto consolidado de BOE-A-2014-1368 aún no la incorpora (estado «Desactualizado» el 2026-12-12), así que la versión consolidada vigente que figura en los demás quotes es anterior. CLM no tiene deducción específica de autónomos/inicio de actividad (art. 12 sexies: inversión en acciones de nuevas entidades, no catalogada); el art. 12 quater cubre traslados laborales (cuenta ajena o actividades económicas) a zonas rurales.'
+    todo: 'Otras deducciones (9 bis-9 quinquies alquiler especial, 12 bis rural, 12 octies ahorro-vivienda, libros, idiomas, monoparental, mayores de 75, acogimiento, donaciones) no catalogadas. Ley 10/2026 CLM además creó/modificó, sin catalogar (fuera del alcance del contrato §8, ver also_sources): art. 12 decies (ayudas de la Junta para adquirir/alquilar vivienda, menores de 36 años), art. 3.6 (deducción adicional 100 EUR por hijo con discapacidad >= 65 %), art. 12 quinquies (ayuda doméstica 20 %, máx. 150 EUR) y límites de renta de arts. 7, 8, 9 bis-9 quinquies, 12 y 12 ter. Cuando el BOE consolide la Ley 10/2026 en BOE-A-2014-1368, volver a verificar contra los bloques consolidados y, si procede, pasar los quotes del snapshot de la ley al texto consolidado.'

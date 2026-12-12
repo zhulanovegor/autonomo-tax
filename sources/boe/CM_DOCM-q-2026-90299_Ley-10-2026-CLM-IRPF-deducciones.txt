@@ -1,0 +1,202 @@
+# Text extract of DOCM-q-2026-90299 (Ley 10/2026, de 3 de diciembre, de Medidas Tributarias, Administrativas y de Simplificación de Castilla-La Mancha; DOCM núm. 236, 10-12-2026, pp. 42191-42240). Source: https://www.boe.es/buscar/act.php?id=DOCM-q-2026-90299
+# The BOE item (https://www.boe.es/diario_boe/xml.php?id=DOCM-q-2026-90299) carries metadata only (empty <texto>), and the consolidated text of Ley 8/2013 (BOE-A-2014-1368) had not yet incorporated this law on 2026-12-12 (blocks last updated 2026-03-30; estado_consolidacion = Desactualizado).
+# Text taken from the PDF published by BOE: https://www.boe.es/ccaa/docm/2026/236/q42191-42240.pdf (plain-text extraction; page headers/footers dropped; line breaks of the PDF kept, whitespace is normalised by the verifier). Only the passages relevant to IRPF and to the entry into force / effects are kept, verbatim. Snapshot date 2026-12-12.
+## Exposición de motivos (extracto, IRPF)
+El artículo 2 modifica la Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha, en tres
+tributos. Esta modificación tiene una clara orientación y objetivo social, de estímulo económico y de ayuda a las
+empresas.
+En primer lugar, con respecto al Impuesto sobre la Renta de las Personas Físicas (IRPF), se han incrementado
+los límites de renta máxima en las dieciocho deducciones que establecen este requisito. El incremento de este
+límite de renta máxima es de un 26 por ciento (Incremento salarios 2013/2024 INE), lo que supone la posibilidad de
+incrementar el número de contribuyentes que se puedan aplicar determinadas deducciones y que por un aumento
+en sus ingresos se veían impedidos para su aplicación.
+En este mismo impuesto, se crean tres nuevas deducciones en la cuota íntegra autonómica. La primera de ellas
+supone una deducción adicional en las deducciones ya establecidas por gastos de adquisición de libros de texto,
+por la enseñanza de idiomas u otros gastos relacionados con la educación, cuando las/os hijas/os o descendientes
+tuvieran una discapacidad acreditada igual o superior al 65 por ciento. En otra de ellas se podrán deducir los
+contribuyentes un 20 % de los gastos de cotización a la Seguridad Social por tener contratada una persona empleada
+de hogar. Y finalmente, se establece una deducción para las subvenciones y ayudas públicas que conceda la Junta
+de Comunidades de Castilla-La Mancha en materia de vivienda para personas menores de 36 años.
+
+## Artículo 2. Modificación de la Ley 8/2013 (apartados Uno a Dieciséis: deducciones IRPF y normas comunes)
+Artículo 2. Modificación de la Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha.
+La Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha, se modifica en los siguientes
+términos:
+Uno. Se modifica el apartado 2 y se añade un nuevo apartado 6 al artículo 3 que tendrán la siguiente redacción:
+“2. La cantidad total a deducir por los gastos señalados en el apartado anterior no excederá de las cuantías máximas
+que se indican a continuación:
+a) Declaraciones conjuntas:
+1º Los contribuyentes que no tengan la condición legal de familia numerosa, para los que la cantidad resultante
+de la suma de la base imponible general y de la base imponible del ahorro menos el mínimo por descendientes se
+encuentre comprendida en los tramos que se indican a continuación, podrán deducirse hasta las siguientes cuantías:
+Hasta 15.120,00 euros: 200 euros por hijo.
+Entre 15.120,01 y 25.200,00 euros: 100 euros por hijo.
+Entre 25.200,01 y 31.500,00 euros: 75 euros por hijo.
+2º Los contribuyentes que tengan la condición legal de familia numerosa, para los que la cantidad resultante de
+la suma de la base imponible general y de la base imponible del ahorro menos el mínimo por descendientes se
+encuentre comprendida en el tramo que se indica a continuación, podrán deducirse hasta las siguientes cuantías:
+Hasta 50.400 euros: 300 euros por hijo.
+b) Declaraciones individuales:
+1º Los contribuyentes que no tengan la condición legal de familia numerosa, para los que la cantidad resultante de la
+suma de la base imponible general y la base imponible del ahorro menos el mínimo por descendientes se encuentre
+comprendida en los tramos que se indican a continuación, podrán deducirse hasta las siguientes cuantías:
+Hasta 8.190 euros: 100 euros por hijo.
+Entre 8.190,01 y 12.600,00 euros: 75 euros por hijo.
+Entre 12.600,01 y 15.750,00 euros: 50 euros por hijo.
+2º Los contribuyentes que tengan la condición legal de familia numerosa, para los que la cantidad resultante de la
+suma de la base imponible general y la base imponible del ahorro menos el mínimo por descendientes se encuentre
+comprendida en el tramo que se indica a continuación, podrán deducirse la siguiente cuantía:
+Hasta 37.800 euros: 150 euros por hijo.”
+“6. Los contribuyentes que tengan derecho a aplicarse cualquiera de las deducciones previstas en los apartados
+anteriores, podrá aplicarse una deducción adicional de 100 euros por cada uno de los hijos o descendientes con un
+grado de discapacidad acreditado igual o superior al 65 por ciento.”
+Dos. Se modifican la denominación del artículo 3 bis que pasará a denominarse “Deducción por gastos en escuelas
+infantiles” y los apartados 1 y 4 que quedan redactados de la siguiente forma:
+“1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 30 por ciento de las cantidades satisfechas
+en el periodo impositivo por los gastos en escuelas infantiles autorizadas, por hijas o hijos menores de 3 años, con
+un máximo de 500 euros por cada hija o hijo inscrito en dichos centros.
+Para la aplicación de la presente deducción solo se tendrán en cuenta aquellas hijas o aquellos hijos que den
+derecho a la aplicación del mínimo por descendientes en el artículo 58 de la Ley 35/2006, de 28 de noviembre.
+De las cantidades satisfechas se deben minorar el importe de las becas o ayudas obtenidas de cualquier
+Administración Pública que cubran todos o parte de los gastos. Esta minoración se aplicará de forma individual para
+cada hija o hijo que se beneficie de las becas o ayudas.
+A estos efectos se entenderán por gastos las cantidades satisfechas a escuelas infantiles autorizadas por la
+preinscripción y matrícula de dichos menores, la asistencia, en horario general y ampliado, y la alimentación, siempre
+que se hayan producido por meses completos y no tuvieran la consideración de rendimientos del trabajo en especie
+exentos por aplicación de lo dispuesto en las letras b) o d) del apartado 3 del artículo 42 de la Ley 35/2006, de 28
+de noviembre.”
+“4. A los efectos de aplicación de esta deducción, se entenderá como escuela infantil todo centro autorizado por la
+Consejería competente en materia de educación que tenga por objeto impartir el primer ciclo de educación infantil,
+de niñas y niños menores de 3 años”.
+Tres. Se modifica el apartado 5 del artículo 7, que queda redactado de la siguiente forma:
+“5. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que la suma de la base imponible general y la del ahorro del contribuyente no sea superior a 15.750 euros en
+tributación individual o a 31.500 euros en tributación conjunta.
+b) Que se acredite, por la Consejería competente en la materia, la formalización del acogimiento, así como que
+el contribuyente no ha recibido ayudas de la Administración de la Junta de Comunidades de Castilla-La Mancha
+vinculadas con el acogimiento”.
+Cuatro. Se modifica el apartado 4 del artículo 8 que queda redactado de la siguiente forma:
+“4. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que la suma de la base imponible general y la del ahorro del contribuyente no sea superior a 15.750 euros en
+tributación individual o a 31.500 euros en tributación conjunta.
+b) Que se acredite, por la Consejería competente en la materia, que ni el contribuyente ni la persona acogida
+han recibido ayudas de la Administración de la Junta de Comunidades de Castilla-La Mancha vinculadas con el
+acogimiento”.
+Cinco. Se modifica el apartado 3 del artículo 9 que queda redactado de la siguiente forma:
+“3. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que el contribuyente sea menor de 36 años a la fecha del devengo del impuesto.
+b) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes
+no supere la cuantía de 15.750 euros en tributación individual y 31.500 euros en tributación conjunta.
+c) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de
+identificación fiscal del arrendador de la vivienda”.
+Seis. Se modifica el apartado 1 del artículo 9 bis que queda redactado de la siguiente forma:
+“1. Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 15 por 100 de las cantidades satisfechas
+durante el ejercicio correspondiente por el arrendamiento de la vivienda habitual situada en Castilla-La Mancha y que
+constituya su residencia habitual, con un máximo de 500 euros, siempre que se cumplan los siguientes requisitos:
+a) Que el contrato de arrendamiento esté vinculado a una operación de adjudicación de la vivienda habitual en pago
+de la totalidad de la deuda pendiente del préstamo o crédito garantizados mediante hipoteca de la citada vivienda.
+b) Que la suma de la base imponible general y de la base imponible del ahorro del contribuyente menos el mínimo
+por descendientes no supere la cuantía de 15.750 euros en tributación individual o de 31.500 euros en tributación
+conjunta.
+c) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de
+identificación fiscal del arrendador de la vivienda”.
+Siete. Se modifica el apartado 2 del artículo 9 ter que queda redactado de la siguiente forma:
+“2. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes
+no supere la cuantía de 15.750 euros en tributación individual y 31.500 euros en tributación conjunta.
+b) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de
+identificación fiscal del arrendador de la vivienda.
+c) Que a la fecha del devengo del impuesto tenga reconocida la condición de familia numerosa y se esté en posesión
+del título acreditativo de dicha condición.”
+Ocho. Se modifica el apartado 2 del artículo 9 quáter que queda redactado de la siguiente forma:
+“2. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes
+no supere la cuantía de 15.750 euros en tributación individual y 31.500 euros en tributación conjunta.
+b) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de
+identificación fiscal del arrendador de la vivienda”.
+Nueve. Se modifica el apartado 2 del artículo 9 quinquies que queda redactado de la siguiente forma:
+“2. Para la aplicación de la deducción será necesario que se cumplan los siguientes requisitos:
+a) Que la suma de la base imponible general y la del ahorro del contribuyente menos el mínimo por descendientes
+no supere la cuantía de 15.750 euros en tributación individual y 31.500 euros en tributación conjunta.
+b) Que en la autoliquidación del Impuesto sobre la Renta de las Personas Físicas se consigne el número de
+identificación fiscal del arrendador de la vivienda”.
+Diez. Se modifica el artículo 12 que queda redactado de la siguiente forma:
+“Los contribuyentes menores de 40 años podrán deducirse de la cuota íntegra autonómica las cantidades satisfechas
+durante el período impositivo en concepto de intereses por la financiación ajena concertada para la adquisición de
+la primera vivienda habitual, siempre que el préstamo o crédito sea a interés variable, con los siguientes límites:
+a) 150 euros, para los contribuyentes cuya suma de la base imponible general y de la base imponible del ahorro del
+periodo impositivo no sea superior a 15.750 euros en tributación individual o a 31.500 euros en tributación conjunta.
+b) 100 euros, para los contribuyentes cuya suma de la base imponible general y de la base imponible del ahorro del
+periodo impositivo no sea superior a 34.020 euros en tributación individual o a 45.360 euros en tributación conjunta”.
+Once. Se modifica el apartado 2 del artículo 12 ter que queda redactado de la siguiente forma:
+“2. La base de esta deducción estará constituida por las cantidades satisfechas para la adquisición o rehabilitación
+de la vivienda, incluidos los gastos originados que hayan corrido a cargo del adquirente y, en el caso de financiación
+ajena, la amortización, los intereses, el coste de los instrumentos de cobertura del riesgo de tipo de interés variable
+de los préstamos hipotecarios regulados en el artículo decimonoveno de la Ley 36/2003, de 11 de noviembre, de
+medidas de reforma económica, y demás gastos derivados de la misma. En caso de aplicación de los citados
+instrumentos de cobertura, los intereses satisfechos por el contribuyente se minorarán en las cantidades obtenidas
+por la aplicación del citado instrumento.
+La base máxima total de la deducción será de 240.000 euros, o el importe de adquisición o rehabilitación de la
+vivienda que da origen a la deducción si este fuera menor, minorado por los importes recibidos de la Junta de
+Comunidades de Castilla-La Mancha en concepto de subvenciones por la adquisición o rehabilitación de la vivienda.
+A su vez, la base máxima a aplicar en cada ejercicio será de 12.000 euros”.
+Doce. Se modifica el apartado 1 del artículo 12 quáter que queda redactado de la siguiente forma:
+“1. El contribuyente podrá deducirse 500 euros en la cuota íntegra autonómica en el periodo impositivo en el que se
+produzca el cambio de residencia, así como en el siguiente, por los gastos ocasionados al trasladar la residencia
+habitual por motivos laborales a un municipio de Castilla-La Mancha de los incluidos en las zonas a que se refiere el
+artículo 12 de la Ley 2/2021, de 7 de mayo, de Medidas Económicas, Sociales y Tributarias frente a la Despoblación
+y para el Desarrollo del Medio Rural en Castilla-La Mancha, en las siguientes circunstancias:
+a) El importe de la deducción no podrá exceder de la parte autonómica de la cuota íntegra procedente de los
+rendimientos del trabajo y de las actividades económicas del ejercicio en que resulte aplicable la deducción.
+b) En el supuesto de tributación conjunta, la deducción de 500 euros se aplicará, en cada uno de los periodos
+impositivos en que sea aplicable la deducción, por cada uno de los contribuyentes que traslade su residencia en
+los términos anteriormente comentados, con el límite de la parte autonómica de la cuota íntegra procedente de
+rendimientos del trabajo y de actividades económicas que corresponda a los contribuyentes que generen derecho
+a la aplicación de la deducción.
+c) Para consolidar el derecho a la deducción, es preciso que el contribuyente permanezca en la nueva residencia
+habitual durante el año en que se produce el traslado y los tres siguientes.”
+Trece. Se modifica el artículo 12 quinquies que queda redactado de la siguiente forma:
+“Artículo 12 quinquies. Deducción por ayuda doméstica.
+Los contribuyentes podrán deducirse de la cuota íntegra autonómica el 20 por ciento del importe satisfecho en el
+período impositivo por cuenta del empleador o empleadora a la Seguridad Social correspondiente a la cotización anual
+de un empleado o empleada del hogar familiar, minorado por el importe de las subvenciones y ayudas percibidas
+de la Comunidad de Castilla-La Mancha u otra Administración pública por el mismo concepto, siempre que sus
+funciones sean desempeñadas en el domicilio que constituya la vivienda habitual del empleador o empleadora, y
+que la afiliación de la persona empleada conste inscrita en el Sistema Especial del Régimen General de la Seguridad
+Social de Empleados del Hogar dentro del territorio de Castilla-La Mancha. El límite de esta deducción es de 150
+euros.
+En el caso de que se opte por declaración individual sólo se podrán deducir por una persona empleada, pudiendo
+prorratearse entre los miembros de la unidad familiar el importe de la deducción.
+Para la aplicación de esta deducción el contribuyente ha de encontrarse en alguno de los dos supuestos siguientes:
+a) Que el contribuyente o, en su caso, su cónyuge o pareja inscrita en cualquier registro de parejas de hecho
+tengan uno o más hijos y los dos perciban rentas del trabajo o rendimientos de actividades económicas, o bien sea
+una familia monoparental con uno o más hijos en la que el progenitor perciba rentas del trabajo o rendimientos de
+actividades económicas. Esta deducción se podrá aplicar íntegramente hasta el periodo impositivo en el que los
+hijos cumplan 13 años.
+b) Que el contribuyente o, en su caso, su cónyuge o pareja inscrita en cualquier registro de parejas de hecho, sea
+de edad igual o superior a setenta y cinco años.”
+Catorce. Se suprime el apartado 5 del artículo 12 octies y el apartado 6 se renumera como apartado 5.
+Quince. Se añade un nuevo artículo 12 decies que tendrá la siguiente redacción:
+“Artículo 12 decies. Deducción por la obtención de ayudas o subvenciones otorgadas por la Junta de Comunidades
+de Castilla-La Mancha para la adquisición o alquiler de vivienda.
+Los contribuyentes menores de 36 años que integren en la base imponible general el importe correspondiente a
+una subvención o cualquier otra ayuda pública otorgada por la Junta de Comunidades de Castilla-La Mancha, para
+la adquisición o alquiler de vivienda habitual, se podrán aplicar una deducción en la cuota íntegra autonómica del
+impuesto.
+El importe de la deducción será el resultado de aplicar los tipos medios de gravamen al importe de la subvención o
+ayuda pública en la base liquidable.”
+Dieciséis. Se modifica el apartado 2 del artículo 13 y se añaden dos nuevas letras h) e i) al apartado 3 que tendrán
+la siguiente redacción:
+“2. La aplicación de las deducciones a que se refieren los artículos 1, 2, 2 bis, 3 bis, 4, 5, 6, 12 quáter, 12 quinquies,
+12 octies y 12 decies, de esta ley sólo podrá realizarse por aquellos contribuyentes cuya base imponible, entendiendo
+como tal la suma de la base imponible general y la del ahorro, no sea superior a 34.020 euros en tributación individual
+o a 45.360 euros en tributación conjunta.”
+“h) Las previstas en los artículos 9, 9 bis, 9 ter, 9 quáter, 9 quinquies y 12 decies.
+i) Las previstas en los artículos 12 ter y 12 decies”.
+
+## Disposición final segunda. Entrada en vigor
+Disposición final segunda. Entrada en vigor.
+La presente ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de Castilla-La Mancha, con
+excepción de las deducciones fiscales sobre el Impuesto sobre la Renta de las Personas Físicas previstas en su
+artículo 2, que se aplicarán a hechos imponibles producidos a partir del periodo impositivo iniciado el 1 de enero de
+2026.
